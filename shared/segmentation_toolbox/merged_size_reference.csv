@@ -1,0 +1,1967 @@
+study,finding_type,region,laterality,value_mm,op,source,evidence
+valid_3_a,nodule,,right,6.0,exact,ours,"he right, nodular images with a size of 6x2.5 mm, superpos"
+valid_4_b,lymph_node,,,10.0,max,ours,Lymph nodes with a short axis reaching 1 cm in the me
+valid_4_b,focal_lesion,right adrenal gland,right,28.0,exact,both,"In the right adrenal gland genus, the 28x17 mm lesion su"
+valid_7_a,lymph_node,,,9.0,exact,ours,Lymph nodes with a short diameter of 9 mm are obser
+valid_7_a,nodule,left lung upper lobe,right,5.0,exact,both,A ground-glass-like 5 mm diameter
+valid_7_a,nodule,left lung upper lobe,left,6.0,exact,both,A 6x4 mm nodule is
+valid_7_a,nodule,,,5.0,exact,ours,There is a 5x2 mm nodule sl
+valid_7_a,nodule,pleura,left,8.0,exact,both,There is a subpleural 8x5 mm nodule in
+valid_7_a,focal_lesion,,,3.5,exact,ours,A density compatible with a 3.5 mm diameter
+valid_7_a,cyst,,,2.0,exact,ours,"hilum, another density of approximately 2 mm is observ"
+valid_7_a,other,gallbladder,,3.5,exact,radgenome,calculus [3.5 mm]
+valid_7_a,focal_lesion,liver vessel,,2.0,exact,radgenome,density [2 mm]
+valid_7_b,nodule,upper lobe,both,7.0,exact,ours,"in both lungs, the largest of which is 7 mm in diamet"
+valid_7_b,nodule,upper lobe,both,6.0,exact,ours,"t lung upper lobe anterior segment, and 6 mm in diamet"
+valid_8_a,lymph_node,,,5.0,max,ours,nodes with a short axis measuring up to 5 mm in the me
+valid_8_a,other,upper lobe,right,4.0,exact,ours,The largest measured 4 mm in the up
+valid_9_a,nodule,right lung upper lobe,both,3.5,exact,both,ic pulmonary nodules with a diameter of 3.5 mm were obse
+valid_10_a,nodule,right lung,right,5.0,exact,both,"right, a nonspecific nodular density of 5x3 mm is observ"
+valid_12_a,lymph_node,,left,10.0,lt,ours,ph nodes with a short axis smaller than 1 cm were obse
+valid_12_a,lymph_node,,,10.0,lt,ours,"In addition, lymph nodes measuring 1 cm in the sh"
+valid_12_a,nodule,right lung,right,8.0,exact,both,"hymal nodules, the largest of which was 8 mm in diamet"
+valid_12_a,pleural_effusion,,bilateral,24.0,exact,ours,"s, pleural effusion with a thickness of 24 mm on the ri"
+valid_12_a,pleural_effusion,,bilateral,37.0,exact,ours,h a thickness of 24 mm on the right and 37 mm on the le
+valid_12_a,other,gallbladder,,6.0,exact,both,A few dense 6 mm diameter
+valid_14_a,lymph_node,,,14.0,exact,ours,"erved in the subcarinal area, measuring 14 mm in short"
+valid_17_a,nodule,middle lobe,right,8.5,exact,ours,"irregular contours and a patchy size of 8.5x6.2 mm (nodule?,"
+valid_19_a,aorta,heart ascending aorta,,40.0,exact,both,The diameter of the ascending aorta is 40 mm and shows
+valid_19_a,pleural_effusion,pleura,left,20.0,exact,both,effusion area with loculation measuring 2 cm at its th
+valid_19_a,nodule,upper lobe,right,4.5,exact,ours,nspecific parenchymal nodules measuring 4.5 mm in diamet
+valid_19_a,nodule,upper lobe,right,5.0,exact,ours,in the upper lobe of the right lung and 5 mm in diamet
+valid_19_a,other,gallbladder,,14.0,exact,both,"ns that entered the examination area, a 14 mm diameter"
+valid_21_a,nodule,right lung lower lobe,right,6.0,exact,both,right lung and the longest diameter is 6 mm.
+valid_22_a,lymph_node,,,15.0,max,ours,A few lymph nodes measuring up to 15 mm are obser
+valid_22_a,consolidation,lower lobe,both,21.0,exact,ours,ty consistent with the consolidation of 21 mm in the ba
+valid_25_a,lymph_node,,right,10.0,max,ours,"Lymph nodes with a short axis reaching 10 mm, the larg"
+valid_25_a,nodule,pleura,both,32.0,exact,both,"ns are observed, the larger of which is 32 mm in diamet"
+valid_26_a,aorta,,,30.0,exact,ours,"The aortic arch calibration is 30 mm, slightly"
+valid_27_a,other,mediastinal tissue,right,14.0,exact,both,"mediastinum, with a narrow diameter of 14 mm in the up"
+valid_27_a,aorta,,,47.0,exact,ours,e AP diameter of the ascending aorta is 4.7 cm and wider
+valid_27_a,pericardial_effusion,heart tissue,,27.0,exact,both,Pericardial effusion measuring 2.7 cm in its th
+valid_27_a,pleural_effusion,,bilateral,25.0,exact,ours,e bilateral pleural effusions measuring 2.5 cm in the th
+valid_27_a,pleural_effusion,,bilateral,18.0,exact,ours,m in the thickest part on the right and 1.8 cm in the th
+valid_27_a,cyst,right lung lower lobe,right,43.0,exact,both,is a slightly thick-walled air cyst of 4.3 cm in the la
+valid_27_b,pleural_effusion,pleura,,28.0,exact,both,The pleural effusion measured 28 mm at its th
+valid_27_b,pericardial_effusion,heart tissue,,24.0,exact,both,Pericardial effusion measured 24 mm at its th
+valid_28_a,pulmonary_artery,,,33.0,exact,ours,Pulmonary trunk calibration is 33 mm.
+valid_28_a,pulmonary_artery,pulmonary artery,left,29.0,exact,both,The left pulmonary artery is 29 mm.
+valid_28_a,pulmonary_artery,pulmonary artery,right,28.0,exact,both,The right pulmonary artery is 28 mm.
+valid_28_a,aorta,aorta,,33.0,exact,both,Arch aortic calibration is 33 mm.
+valid_31_a,pleural_effusion,pleura,left,25.0,exact,both,"the left lung, an appearance measuring 25 mm in its th"
+valid_33_a,effusion,thoracic cavity,right,15.0,exact,both,There is an effusion measuring 15 mm in thickn
+valid_33_a,lymph_node,,,10.0,exact,ours,"monary window, the largest of which was 10 mm in size,"
+valid_33_a,lymph_node,,,14.0,exact,ours,owing a slight dimensional reduction of 14 mm in the pr
+valid_38_a,focal_lesion,left breast,left,13.0,exact,both,A 13x9 mm oval-shap
+valid_38_a,aorta,heart ascending aorta,,39.0,exact,both,with an anterior-posterior diameter of 39 mm.
+valid_38_a,aorta,aorta,,30.0,exact,both,ior diameter of the descending aorta is 30 mm above nor
+valid_39_a,nodule,,right,8.0,exact,ours,"nodules, the largest of which is about 8 mm in diamet"
+valid_39_a,nodule,right lung lower lobe,right,3.0,exact,both,e 2 adjacent nodules with a diameter of 3 mm.
+valid_39_a,nodule,,left,6.0,exact,ours,A subpleural 6x3 mm nodule is
+valid_41_a,focal_lesion,,both,32.0,exact,ours,ior right lobe and peripherally located 32x21 mm in size.
+valid_41_a,other,right kidney,bilateral,13.0,exact,both,nd superposed on each other (total size 13 mm) and loca
+valid_42_a,nodule,right lung lower lobe,right,6.0,exact,both,A 6 mm diameter
+valid_43_a,aorta,heart ascending aorta,,42.0,exact,both,The ascending aorta calibration is 42 mm.
+valid_43_a,aorta,aorta,,39.0,exact,both,The aortic arch calibration is 39 mm.
+valid_43_a,lymph_node,,,18.0,exact,ours,the largest in the subcarinal area and 18x9 mm in size.
+valid_44_a,pulmonary_artery,pulmonary artery,,34.0,exact,both,The main pulmonary artery diameter was 34 mm and wider
+valid_46_a,aorta,heart ascending aorta,,45.0,exact,both,The ascending aorta measures 45 mm in anteri
+valid_46_a,pulmonary_artery,pulmonary artery,,31.0,exact,both,The main pulmonary artery diameter was 31 mm and wider
+valid_47_a,other,left kidney,left,7.5,exact,both,Two angiomyolipomas with 4.5 and 7.5 mm diameters
+valid_48_a,nodule,thyroid gland,right,3.0,exact,both,al rim calcification with a diameter of 3 mm is observ
+valid_48_a,lymph_node,right lower,bilateral,5.0,exact,ours,Several lymph nodes with a diameter of 5 mm are obser
+valid_50_a,nodule,upper lobe,both,6.0,exact,ours,e several nonspecific nodules measuring 6 mm in size i
+valid_50_a,nodule,upper lobe,both,5.0,exact,ours,per lobe apical segment on the left and 5 mm in the la
+valid_55_a,lymph_node,,,6.0,exact,ours,arance with a diameter of approximately 6 mm is observ
+valid_55_a,lymph_node,,,10.0,lt,ours,mph nodes with short axes not exceeding 1 cm are obser
+valid_57_a,lymph_node,,,20.0,exact,ours,"bcarinal area, the largest of which was 20x14 mm in size i"
+valid_57_a,pleural_effusion,,right,16.0,max,ours,Effusion and pleural thickenings up to 16 mm on the ri
+valid_57_a,pleural_effusion,,right,6.0,exact,ours,hickenings up to 16 mm on the right and 6 mm on the le
+valid_58_a,lymph_node,,,5.0,max,ours,nal axillary short axis measuring up to 5 mm.
+valid_58_a,other,,,14.0,max,ours,"he largest of which were measured up to 14 mm, were eva"
+valid_59_a,aorta,heart ascending aorta,,44.0,exact,both,The diameter of the ascending aorta is 44 mm and shows
+valid_59_a,nodule,right lung lower lobe,both,5.8,exact,both,"be superior segment, with a diameter of 5.8 mm."
+valid_59_a,focal_lesion,left kidney,left,10.0,exact,both,A hypodense lesion with a diameter of 1 cm was obser
+valid_60_a,lymph_node,,bilateral,11.0,exact,ours,Multiple FDG positive lymph nodes with 11 mm diameter
+valid_60_a,nodule,left lung lower lobe,both,12.0,exact,both,Multiple metastic nodules of 10x12 mm are obser
+valid_60_a,nodule,thoracic cavity,right,20.0,exact,both,"tastatic lesions, the largest measuring 16x20 mm, within t"
+valid_60_b,effusion,thoracic cavity,left,33.0,exact,both,"ithorax, an effusion with a diameter of 33 mm is observ"
+valid_60_c,lymph_node,,bilateral,11.0,exact,ours,A few lymph nodes with a diameter of 11 mm are obser
+valid_60_c,other,,,25.0,exact,ours,A 2.5 cm in the pr
+valid_60_c,nodule,left lung lower lobe,both,12.0,exact,both,"erved in both lungs, and the largest is 10x12 mm in size i"
+valid_62_a,cyst,left kidney,left,39.0,exact,both,An exophytic cortical cyst of 39 mm in diamet
+valid_63_a,lymph_node,,,8.0,max,ours,ph nodes with a short diameter of up to 8 mm were obse
+valid_63_a,pleural_effusion,pleura,,10.0,exact,both,pleural effusion reaching approximately 1 cm in thickn
+valid_63_a,nodule,lung,both,4.0,exact,both,"ied, the largest reaching approximately 4 mm in diamet"
+valid_63_a,focal_lesion,,left,10.0,exact,ours,with angiomyolipoma with a diameter of 10 mm was obser
+valid_63_a,other,left kidney,,10.0,exact,radgenome,angiomyolipoma [10 mm]
+valid_63_b,lymph_node,,,17.0,exact,ours,Lymph nodes measuring 17x11mm in size w
+valid_63_b,pulmonary_artery,,right,36.0,exact,ours,"ameter of the main pulmonary artery was 36mm, the diam"
+valid_63_b,pulmonary_artery,,right,28.0,exact,ours,"meter of the right pulmonary artery was 28mm, and the"
+valid_63_b,pulmonary_artery,,right,25.0,exact,ours,"ameter of the left pulmonary artery was 25mm, showing"
+valid_63_b,pleural_effusion,pleura,right,6.0,exact,both,minimal pleural effusion area measuring 6 mm in thickn
+valid_64_a,focal_lesion,,right,32.0,max,ours,the largest of which is measured up to 32 mm.
+valid_67_a,nodule,right middle,right,12.0,exact,ours,"lobe, which are evaluated in favor of a 12x6 mm subpleura"
+valid_70_a,other,,,17.5,exact,ours,Accessory spleen with a diameter of 17.5 mm was obser
+valid_71_b,nodule,pleura,right,3.0,exact,both,"e is a stable nodule with a diameter of 3 mm, subpleur"
+valid_71_b,nodule,upper lobe,left,2.0,exact,ours,A 2 mm diameter
+valid_71_b,nodule,,,2.0,exact,ours,A subpleural nodule with a diameter of 2 mm is observ
+valid_71_b,nodule,,,3.0,exact,ours,There is a stable subpleural 3 mm diameter
+valid_71_b,nodule,,,3.0,exact,ours,"ain, a stable nodule with a diameter of 3 mm is observ"
+valid_72_a,aorta,aorta,,42.0,exact,both,cending aorta diameter has increased by 42 mm.
+valid_72_a,pleural_effusion,,right,35.0,exact,ours,Pleural effusion with a diameter of 3.5 cm at its th
+valid_72_a,pleural_effusion,,right,20.0,exact,ours,st point on the right and approximately 2 cm on the le
+valid_77_a,aorta,,,14.0,exact,ours,"bcarinal area, the largest of which was 14x6 mm in the pr"
+valid_77_a,lymph_node,,,10.0,exact,ours,"s lymph nodes, the largest of which are 10x7 mm in size,"
+valid_79_a,pulmonary_artery,,,28.0,exact,ours,ameter of the main pulmonary artery was 28 mm and was a
+valid_80_a,nodule,lung,both,3.5,exact,both,"in both lungs, the largest of which is 3.5 mm, adjacent"
+valid_83_a,nodule,middle lobe,right,16.0,exact,ours,A 16x9 mm nodular l
+valid_83_a,nodule,right lung upper lobe,right,10.0,exact,both,right lung upper lobe and its size was 10 mm (series 3
+valid_86_a,nodule,thyroid,both,14.0,max,both,Several nodules up to 14 mm in size a
+valid_86_a,nodule,right lung upper lobe,right,7.0,exact,both,"There is a nodule measuring 7 mm in size,"
+valid_86_a,cyst,liver,right,14.0,max,both,One hypodense cyst with a size of 14 mm measured
+valid_87_a,nodule,lung,both,5.0,lt,both,nspecific parenchymal nodules less than 5 mm in diamet
+valid_89_a,nodule,right lung lower lobe,right,4.0,exact,both,nodule with a diameter of approximately 4 mm is observ
+valid_90_a,lymph_node,,,5.0,max,ours,nodes with a short axis measuring up to 5 mm are obser
+valid_90_a,focal_lesion,upper lobe,both,51.0,max,ours,"walled cavitary lesions measuring up to 51 mm in size,"
+valid_90_b,other,lower lobe,left,18.0,max,ours,"be, a consolidated area measuring up to 18 mm in size,"
+valid_94_a,pericardial_effusion,heart tissue,,20.0,max,both,Pericardial effusion reaching 2 cm in its th
+valid_95_a,lymph_node,,,12.0,exact,ours,"bcarinal area, and the others are about 12x9 mm in size."
+valid_95_a,lymph_node,,right,10.0,exact,ours,A 10x8 mm lymph nod
+valid_95_a,nodule,,left,3.0,exact,ours,low-density nodules with a diameter of 3 mm at the ba
+valid_96_a,effusion,heart,,6.0,exact,both,An effusion measuring 6 mm in the de
+valid_96_b,nodule,pleura,right,4.0,exact,both,A subpleural 4 mm nonspecif
+valid_97_a,nodule,pleura,both,7.0,exact,both,"ric dimensions, the largest of which is 7 mm in diamet"
+valid_97_a,lymph_node,,left,10.0,exact,ours,"ajor fissure, a lesion of approximately 10x5.5 mm in size a"
+valid_99_a,focal_lesion,liver,,22.0,exact,both,"ge, a hypodense lesion of approximately 22x16 mm in size,"
+valid_100_a,nodule,thyroid gland,right,32.0,exact,both,A 32 mm diameter
+valid_100_a,pulmonary_artery,,right,43.0,exact,ours,"ameter of the main pulmonary artery was 43 mm, the diam"
+valid_100_a,pulmonary_artery,,right,33.0,exact,ours,"meter of the right pulmonary artery was 33 mm, and the"
+valid_100_a,pulmonary_artery,,right,35.0,exact,ours,"ameter of the left pulmonary artery was 35 mm, showing"
+valid_100_a,lymph_node,,,22.0,exact,ours,Multiple lymph nodes measuring 22 mm in the sh
+valid_100_a,other,liver,right,10.0,exact,both,hymal calcifications with a diameter of 1 cm were obse
+valid_101_a,nodule,right lung upper lobe,both,6.0,exact,both,"in both lungs, the largest of which was 6 mm in diamet"
+valid_102_a,mass,pleura,right,30.0,exact,both,A mass measuring 3 cm is observ
+valid_102_a,pleural_effusion,pleura,right,53.0,exact,both,"ght, there are effusion areas measuring 53 mm in the th"
+valid_102_a,lymph_node,,,36.0,exact,ours,"lower paratracheal area, approximately 36x30 mm in size,"
+valid_102_a,lymph_node,mediastinal tissue,right,30.0,exact,both,"ar areas, the largest of which measures 3 cm on the sh"
+valid_102_a,nodule,middle lobe,right,5.0,exact,ours,A 5 mm diameter
+valid_102_a,lymph_node,abdominal tissue,,27.0,exact,both,", there are lymphadenopathies measuring 27x17 mm in size a"
+valid_103_a,lymph_node,,,19.0,exact,ours,Lymph nodes measuring 19x11 mm in size w
+valid_103_a,other,,right,24.0,exact,ours,"eaves on the right, with a thickness of 24 mm, and on t"
+valid_103_a,other,,right,5.0,exact,ours,"ss of 24 mm, and on the left, measuring 5 mm."
+valid_106_a,lymph_node,,,35.0,exact,ours,"54 and series 6 section 218), measuring 27x35 mm and 34x26"
+valid_106_a,lymph_node,,,34.0,exact,ours,"6 section 218), measuring 27x35 mm and 34x26 mm, respecti"
+valid_106_a,mass,upper lobe,,14.0,exact,ours,"the mass, it was measured approximately 14 mm in its th"
+valid_106_a,nodule,left lung upper lobe,left,17.0,exact,both,egularly circumscribed nodule measuring 15x17 mm in the th
+valid_106_a,mass,left adrenal gland,left,70.0,exact,both,A mass measuring approximately 52x70 mm is observ
+valid_107_a,lymph_node,right upper,right,17.0,exact,ours,"main bronchus, the largest of which was 17 mm in diamet"
+valid_107_a,lymph_node,right upper,right,17.0,exact,ours,largest of which was 17 mm in diameter (17 mm in the pr
+valid_107_a,pleural_effusion,pleura,right,22.0,exact,both,"pleural space, reaching a thickness of 22 mm."
+valid_107_a,focal_lesion,,both,41.0,exact,ours,"the largest at the level of segment 4B, 41 mm (26 mm in"
+valid_107_a,focal_lesion,,both,26.0,exact,ours,"gest at the level of segment 4B, 41 mm (26 mm in the pr"
+valid_107_b,other,liver,,30.0,exact,both,"evel of segment 4b, with a long axis of 30 mm."
+valid_107_b,other,,,33.0,exact,ours,"In the previous examination, 33 mm was measu"
+valid_109_a,pleural_effusion,pleura,left,65.0,max,both,There is a pleural effusion reaching 6.5 cm in diamet
+valid_111_a,nodule,thyroid gland,right,29.0,exact,both,As far as can be observed: A 29 mm diameter
+valid_111_a,other,right kidney,right,2.5,exact,both,A 2.5 mm diameter
+valid_113_a,nodule,,left,2.0,exact,ours,2 mm diameter
+valid_113_a,nodule,lung,,3.0,exact,both,re is another nodule with a diameter of 3 mm at this l
+valid_113_a,focal_lesion,,left,3.0,exact,ours,Density compatible with 3 mm diameter
+valid_113_a,other,left kidney,,3.0,exact,radgenome,3 mm diameter calculi [3 mm]
+valid_114_a,lymph_node,,,7.0,exact,ours,There are lymph nodes measuring 7 mm in the sh
+valid_114_a,pleural_effusion,pleura,right,80.0,max,both,Widespread pleural effusion reaching 8 cm in thickn
+valid_114_a,other,,left,26.0,exact,ours,"On the left, it measures 26 mm at its wi"
+valid_117_a,nodule,left lung upper lobe,left,12.0,exact,both,g upper lobe and measures approximately 9x12 mm in its wi
+valid_117_b,lymph_node,,,8.0,max,ours,"ith calcific short axes measuring up to 8 mm, do not d"
+valid_117_b,focal_lesion,lower lobe,left,25.0,max,ours,Lesions measuring up to 25x21 mm are obser
+valid_118_a,lymph_node,mediastinal tissue,right,18.0,exact,both,"short axis of the larger one measuring 18 mm, and with"
+valid_118_a,focal_lesion,liver,,19.0,exact,both,Hypodense lesions measuring 19 mm in diamet
+valid_118_b,lymph_node,mediastinal tissue,right,18.0,exact,both,short axis of the larger one measuring 18 mm in diamet
+valid_118_b,pleural_effusion,,bilateral,35.0,exact,ours,ural effusion areas with a thickness of 35 mm on the ri
+valid_118_b,pleural_effusion,,bilateral,18.0,exact,ours,h a thickness of 35 mm on the right and 18 mm on the le
+valid_118_b,pericardial_effusion,,,9.0,max,ours,"current examination, effusion reaching 9 mm in its wi"
+valid_118_b,focal_lesion,liver,,19.0,exact,both,"e examined, hypodense lesions measuring 19 mm in diamet"
+valid_118_b,effusion,heart tissue,,9.0,max,radgenome,effusion [9 mm]
+valid_118_c,other,,right,18.0,exact,ours,"s, the short axis of the larger one was 18 mm."
+valid_118_c,focal_lesion,liver,,19.0,exact,both,Stable hypodense lesions measuring 19 mm in diamet
+valid_118_d,focal_lesion,liver,,19.0,exact,both,Stable hypodense lesions measuring 19 mm in diamet
+valid_119_a,aorta,heart ascending aorta,,42.0,exact,both,urysmatic dilatation with a diameter of 42 mm.
+valid_119_a,focal_lesion,,left,28.0,exact,ours,A 28x20 mm lesion wa
+valid_120_a,nodule,right lung upper lobe,both,7.2,exact,both,Parenchymal nodules with a diameter of 7.2 mm were obse
+valid_121_a,other,spleen,,10.0,exact,both,Accessory spleen with a diameter of 1 cm was obser
+valid_123_a,pleural_effusion,,right,3.7,exact,ours,y developing pleural effusion measuring 3.7 mm on the ri
+valid_123_a,pleural_effusion,,right,6.5,exact,ours,usion measuring 3.7 mm on the right and 6.5 mm on the le
+valid_123_a,nodule,left lung lower lobe,left,11.0,exact,both,"ch is in the left lower lobe, measuring 11x11mm in the pe"
+valid_125_a,aorta,,,42.0,exact,ours,"ior diameter of the ascending aorta was 42 mm, and the"
+valid_125_a,aorta,,,31.0,exact,ours,or diameter of the descending aorta was 31 mm.
+valid_127_a,other,esophagus,,59.0,exact,both,"ickness increase was observed along the 5.9 cm segment,"
+valid_127_a,other,,,6.7,exact,ours,The wall measured 6.7 mm at its th
+valid_127_a,lymph_node,,,9.0,exact,ours,esophageal lymph nodes were measured as 9x5.5 mm.
+valid_127_a,nodule,lung lower lobe,both,6.9,exact,both,"In both lungs, 6.9x5.5 mm in size,"
+valid_127_a,other,gallbladder,,10.0,exact,both,A stone with a diameter of 1 cm was obser
+valid_128_a,aorta,heart ascending aorta,,41.0,exact,both,The ascending aorta calibration is 41 mm.
+valid_128_a,aorta,aorta,,32.0,exact,both,The aortic arch is 32 mm.
+valid_128_a,nodule,upper lobe,right,3.0,exact,ours,nodule with a diameter of approximately 3 mm is observ
+valid_128_a,nodule,right lung lower lobe,right,5.5,exact,both,A 5.5 mm diameter
+valid_128_a,nodule,lung,,4.0,exact,both,There is a 4 mm nodule mo
+valid_128_a,nodule,lingula,,3.0,exact,ours,A subpleural 3 mm nodule is
+valid_128_a,nodule,,,2.0,exact,ours,A superposed 2 mm diameter
+valid_129_a,nodule,left lung,left,5.0,lt,both,A few parenchymal nodules less than 5 mm in diamet
+valid_130_a,nodule,left lung lower lobe,left,4.0,exact,both,nodule with a diameter of approximately 4 mm is observ
+valid_131_a,other,upper lobe,both,36.0,exact,ours,"ed in both lungs, the largest measuring 36 mm in the up"
+valid_131_a,other,upper lobe,both,47.0,exact,ours,t on the left and the largest measuring 47x24 mm in the mi
+valid_131_a,focal_lesion,right kidney,right,18.0,exact,both,ypodense fluid density lesion measuring 18 mm in diamet
+valid_132_a,nodule,right lung lower lobe,both,6.0,exact,both,pecific nodules measuring approximately 6 mm in diamet
+valid_134_a,nodule,right lung upper lobe,right,4.0,exact,both,"Two nodules, the largest of which is 4 mm in diamet"
+valid_134_a,nodule,lower lobe,right,4.0,exact,ours,A nodule with a diameter of 4 mm is observ
+valid_134_a,cyst,right kidney,right,50.0,exact,both,l cyst with a diameter of approximately 50 mm and a den
+valid_135_a,nodule,lower lobe,left,5.0,exact,ours,5 mm diameter
+valid_139_a,pericardial_effusion,,,29.0,exact,ours,Effusion with an AP diameter of 29 mm is observ
+valid_139_a,effusion,heart tissue,,29.0,exact,radgenome,effusion [29 mm]
+valid_144_a,aorta,heart ascending aorta,,44.0,exact,both,The diameter of the ascending aorta was 44 mm and showe
+valid_144_a,pulmonary_artery,pulmonary artery,,34.0,exact,both,he diameter of the pulmonary artery was 34 mm and it sh
+valid_144_a,mass,,,150.0,exact,ours,al length of the mass was approximately 15 cm.
+valid_144_a,lymph_node,,left,20.0,exact,ours,"In addition, lymph nodes measuring 20x17 mm in size w"
+valid_144_a,pleural_effusion,,right,31.0,exact,ours,An effusion measuring 31 mm in thickn
+valid_144_a,cyst,,both,21.0,exact,ours,"study area, hypodense lesions measuring 21 mm in diamet"
+valid_144_a,cyst,left kidney,left,65.0,exact,both,A 65 mm diameter
+valid_144_a,focal_lesion,liver,,21.0,exact,radgenome,hypodense lesions [21 mm]
+valid_147_a,nodule,middle lobe,right,3.0,exact,ours,nonspecific nodules with a diameter of 3 mm in the mi
+valid_147_a,nodule,middle lobe,right,4.0,exact,ours,n the middle lobe of the right lung and 4 mm in diamet
+valid_149_a,lymph_node,,,8.0,exact,ours,"e are observed, the largest of which is 8 mm in diamet"
+valid_150_a,other,,left,9.0,exact,ours,There is a 9 mm hypodense
+valid_151_a,aorta,aorta,,30.0,exact,both,"The aortic arch calibration is 30 mm, slightly"
+valid_151_a,nodule,middle lobe,right,3.0,exact,ours,nodule with a diameter of approximately 3 mm is observ
+valid_151_a,focal_lesion,right lobe of liver,right,14.0,exact,both,ypodense lesion measuring approximately 14x10 mm is observ
+valid_151_a,cyst,right kidney,both,33.0,exact,both,is in the left kidney superior pole and 33x29 mm in size.
+valid_151_c,nodule,right middle,both,8.0,max,ours,"ng parenchyma, the larger ones reaching 8 mm in the ri"
+valid_151_c,focal_lesion,liver,,12.0,exact,both,"ns, a hypodense lesion of approximately 12 mm in size i"
+valid_152_a,nodule,thoracic vertebrae,left,30.0,exact,both,ll-circumscribed nodular lesion area of 3x1.5 cm was obser
+valid_152_a,focal_lesion,caudate lobe,left,6.0,exact,both,fic hypodense lesion with a diameter of 6 mm was obser
+valid_155_a,nodule,,left,30.0,exact,ours,A 30x25 mm hypodense
+valid_155_a,nodule,right lung upper lobe,right,15.0,exact,both,A 15x13 mm nodule lo
+valid_155_a,nodule,right lung,right,5.5,exact,both,"the right lung, the largest of which is 5.5 mm in size."
+valid_157_a,opacity,lower lobe,right,36.0,max,ours,consistent with a bulla measuring up to 36 mm in which
+valid_157_a,other,pleura,,36.0,max,radgenome,bulla [36 mm]
+valid_161_a,nodule,pleura,right,7.0,exact,both,"There is a calcified nodule, 7 mm in diamet"
+valid_161_a,nodule,left lung,left,5.0,lt,both,There are several nodules smaller than 5 mm in the le
+valid_163_a,other,upper lobe,right,6.3,exact,ours,"in the right lung, the largest was 6.3 mm in the up"
+valid_163_a,other,upper lobe,right,5.6,exact,ours,in the upper lobe anterior segment and 5.6 mm and 7.2 m
+valid_163_a,other,upper lobe,right,7.2,exact,ours,"er lobe anterior segment and 5.6 mm and 7.2 mm, respecti"
+valid_163_a,nodule,upper lobe,left,7.4,exact,ours,"the left lung, the largest of which is 7.4 mm in size i"
+valid_163_a,nodule,upper lobe,left,8.1,exact,ours,lobe anterior segment (the largest was 8.1 mm in size i
+valid_163_b,nodule,upper lobe,right,5.5,exact,ours,Parenchymal nodules with a diameter of 5.5 mm in the up
+valid_163_b,nodule,upper lobe,right,10.0,exact,ours,anterior segment of the right lung and 10 mm and 6.7 m
+valid_163_b,nodule,upper lobe,right,6.7,exact,ours,segment of the right lung and 10 mm and 6.7 mm in diamet
+valid_163_b,nodule,right lung lower lobe,right,4.6,exact,both,table parenchymal nodule with a size of 4.6 mm was obser
+valid_163_b,nodule,lower lobe,left,3.0,exact,ours,wly developed nodule with a diameter of 3 mm in the an
+valid_163_b,nodule,lower lobe,left,6.8,exact,ours,segment of the left lung lower lobe and 6.8 mm in the an
+valid_163_b,nodule,left lung,left,7.5,exact,both,"gular borders, the largest of which was 7.5 mm, were obs"
+valid_163_c,lymph_node,,,7.0,lt,ours,size of the largest one does not exceed 7 mm in the sh
+valid_163_c,nodule,upper lobe,right,4.0,exact,ours,There is a 4 mm diameter
+valid_163_c,nodule,,,5.5,exact,ours,"A little more caudally, there is a 5.5x3 mm nodule."
+valid_163_c,nodule,left lung upper lobe,left,13.0,exact,both,val nodular appearance of approximately 13x4 mm is observ
+valid_163_c,nodule,,,6.0,exact,ours,nodule with a diameter of approximately 6 mm more caud
+valid_163_c,focal_lesion,,left,2.0,exact,ours,"er abdomen, a density compatible with a 2 mm diameter"
+valid_163_c,other,left kidney,,2.0,exact,radgenome,2 mm diameter calculus [2 mm]
+valid_163_d,nodule,lung upper lobe,both,6.0,exact,both,"lung, with a diameter of approximately 6 mm."
+valid_168_a,pulmonary_artery,,right,37.0,exact,ours,"The pulmonary trunk is 37 mm, the righ"
+valid_168_a,pulmonary_artery,,right,32.0,exact,ours,"is 37 mm, the right pulmonary artery is 32 mm, and the"
+valid_168_a,pulmonary_artery,,right,27.0,exact,ours,"32 mm, and the left pulmonary artery is 27 mm and is ec"
+valid_168_a,nodule,lung,both,5.0,max,both,"A few nonspecific nodules, up to 5 mm in diamet"
+valid_168_b,pulmonary_artery,,right,33.0,exact,ours,"The diameter of the pulmonary trunk was 33 mm, the diam"
+valid_168_b,pulmonary_artery,,right,33.0,exact,ours,"of the right main pulmonary artery was 33 mm, and the"
+valid_168_b,pulmonary_artery,,right,30.0,exact,ours,r of the left main pulmonary artery was 30 mm and incre
+valid_168_b,pleural_effusion,,right,20.0,exact,ours,Pleural effusion with a thickness of 2 cm in the ri
+valid_168_b,pleural_effusion,,right,25.0,exact,ours,ess of 2 cm in the right hemithorax and 2.5 cm in the le
+valid_170_a,nodule,lung lower lobe,right,2.0,exact,both,There is a subpleural 2 mm diameter
+valid_170_a,nodule,right lung lower lobe,right,3.0,exact,both,There is a 3 mm diameter
+valid_170_a,nodule,lower lobe,,2.0,exact,ours,A nonspecific nodule with a diameter of 2 mm is observ
+valid_170_a,focal_lesion,right kidney,right,5.0,exact,both,posterior orientation of approximately 5 mm in diamet
+valid_170_b,nodule,pleura,right,5.0,exact,both,A subpleural nodule with a diameter of 5 mm is observ
+valid_170_b,other,,,132.0,exact,ours,Spleen size increased (132 mm).
+valid_171_a,focal_lesion,liver,,18.0,exact,both,"lesion with a diameter of approximately 18 mm, which ca"
+valid_173_a,pericardial_effusion,,,8.0,max,ours,Loculated pleural effusion reaching 8 mm in thickn
+valid_173_a,nodule,right lung,right,5.0,exact,both,"Nonspecific parenchymal nodules, 5 mm in diamet"
+valid_173_a,other,left kidney,left,9.0,exact,both,A 9 mm diameter
+valid_173_a,pleural_effusion,pleura,,8.0,max,radgenome,loculated pleural effusion [8 mm]
+valid_179_a,cyst,,left,25.0,exact,ours,A hypodense lesion with a diameter of 25 mm was obser
+valid_180_a,lymph_node,,,8.0,max,ours,Lymph nodes with short axes reaching 8 mm are obser
+valid_181_a,aorta,,right,43.0,exact,ours,"The ascending aorta is 43 mm, the desc"
+valid_181_a,aorta,,right,29.0,exact,ours,"aorta is 43 mm, the descending aorta is 29 mm, the pulm"
+valid_181_a,aorta,,right,33.0,exact,ours,"aorta is 29 mm, the pulmonary concus is 33 mm, and the"
+valid_181_a,pulmonary_artery,,right,30.0,exact,ours,ulmonary artery is wider than normal at 30 mm.
+valid_181_a,lymph_node,,right,12.0,exact,ours,"tracheal area, with a short diameter of 12 mm."
+valid_181_a,nodule,left lung lower lobe,left,4.0,exact,both,Nodular lesions measuring 4 mm in size a
+valid_182_a,lymph_node,mediastinal tissue,,12.0,exact,both,"configuration, the largest of which is 12 mm in diamet"
+valid_182_a,pleural_effusion,pleura,left,150.0,max,both,There is free effusion up to 15 cm in the de
+valid_182_a,nodule,pleura,right,20.0,exact,both,"lung lower lobe posterobasal segment, a 20x15 mm nodule wi"
+valid_183_a,nodule,right lung upper lobe,right,3.0,exact,both,There is a 3 mm diameter
+valid_184_a,aorta,,,41.0,exact,ours,"rior diameter of the ascending aorta is 41 mm, and the"
+valid_184_a,aorta,,,34.5,exact,ours,"ior diameter of the descending aorta is 34.5 mm, which is"
+valid_184_a,other,,right,4.8,exact,ours,Calculus images of 4.8 mm diameter
+valid_184_a,other,,right,3.5,exact,ours,the upper pole of the right kidney and 3.5 mm in diamet
+valid_186_a,pulmonary_artery,,,31.0,exact,ours,onary trunk calibration was measured as 31 mm and was a
+valid_186_a,aorta,aorta,,31.0,exact,both,The aortic arch calibration is 31 mm.
+valid_186_a,nodule,upper lobe,right,3.0,exact,ours,"Right lung upper lobe anterior segment, 3x2 mm nodule in"
+valid_187_a,nodule,middle lobe,right,5.0,exact,ours,fic pulmonary nodule with a diameter of 5 mm with fibr
+valid_188_a,nodule,upper lobe,right,6.0,exact,ours,nodule with a diameter of approximately 6 mm is observ
+valid_188_a,nodule,pleura,right,2.0,exact,both,There is a subpleural 2 mm diameter
+valid_188_b,aorta,aorta,,30.0,exact,both,Arch aortic calibration is 30 mm.
+valid_189_a,nodule,pleura,right,3.1,exact,both,ic subpleural nodule with a diameter of 3.1 mm was obser
+valid_191_b,nodule,left lung upper lobe,right,2.0,exact,both,a nonspecific nodule with a diameter of 2 mm is observ
+valid_191_b,nodule,upper lobe,right,2.0,exact,ours,A subpleural 2 mm diameter
+valid_191_b,nodule,upper lobe,left,2.0,exact,ours,There is a 2 mm diameter
+valid_192_a,aorta,heart ascending aorta,,46.0,exact,both,ascending aorta is wider than normal at 46 mm.
+valid_193_a,nodule,pleura,both,5.0,lt,both,onspecific subpleural nodules less than 5 mm in diamet
+valid_194_a,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta measures 39 mm in diamet
+valid_194_a,other,lung,both,57.0,exact,both,"s are observed, the largest of which is 57 mm on the ri"
+valid_194_a,nodule,middle lobe,both,7.6,exact,ours,"in both lungs, the largest of which was 7.6 mm in the mi"
+valid_194_a,nodule,middle lobe,both,5.5,exact,ours,"the middle lobe in the right lung, and 5.5 mm in diamet"
+valid_194_a,lymph_node,,,10.0,exact,ours,"w lymph nodes, the larger one measuring 1 cm in diamet"
+valid_194_b,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta measures 39 mm in diamet
+valid_194_b,lymph_node,,,10.0,lt,ours,des with short axes measuring less than 1 cm and not r
+valid_194_b,other,lung,both,57.0,exact,both,"s are observed, the largest of which is 57 mm on the ri"
+valid_194_b,nodule,middle lobe,both,7.6,exact,ours,"erved in both lungs, with a diameter of 7.6 mm in the ri"
+valid_194_b,nodule,middle lobe,both,5.5,exact,ours,"ng, the largest in the middle lobe, and 5.5 mm in diamet"
+valid_194_b,nodule,right rib 6,right,11.0,max,both,Nodular soft tissue density reaching 11 mm in diamet
+valid_195_a,other,,,12.6,exact,ours,Accessory spleen with a diameter of 12.6 mm was obser
+valid_196_a,nodule,lower lobe,right,14.0,exact,ours,"A solitary pulmonary nodule, 14x11 mm in size,"
+valid_197_a,lymph_node,right upper,right,15.0,exact,ours,"ry lymph nodes, the largest of which is 15x10 mm, some of"
+valid_197_a,consolidation,lower lobe,left,101.0,exact,ours,", a consolidation area of approximately 46x63x101 mm in which"
+valid_199_a,lymph_node,right upper,right,10.0,lt,ours,w mediastinal lymph nodes not exceeding 1 cm in diamet
+valid_201_a,focal_lesion,left kidney,left,10.0,exact,both,d in the left kidney with a diameter of 10 mm and canno
+valid_202_a,lymph_node,,,10.0,exact,ours,described lymph nodes was approximately 10 mm.
+valid_202_a,focal_lesion,right lung upper lobe,right,20.0,exact,both,heir longest diameters were measured as 20 mm each.
+valid_202_b,pleural_effusion,pleura,left,40.0,exact,both,"amination, which measured approximately 4 cm at its th"
+valid_202_b,other,,right,5.5,exact,ours,It is approximately 5.5 mm on the ri
+valid_202_b,other,,right,40.0,exact,ours,"point in the previous examination, and 4 cm in the cu"
+valid_203_a,nodule,right lung lower lobe,both,3.0,exact,both,right lung and measuring approximately 3mm.
+valid_203_a,mass,,left,35.0,exact,ours,A mass measuring approximately 3.5 cm in diamet
+valid_206_a,cyst,,both,68.0,exact,ours,Cortical cysts of approximately 68x44 mm are obser
+valid_207_a,aorta,,,40.0,exact,ours,"ior diameter of the ascending aorta was 40 mm, and the"
+valid_207_a,aorta,,,33.0,exact,ours,"or diameter of the descending aorta was 33 mm, larger t"
+valid_207_a,pulmonary_artery,,right,34.0,exact,ours,"rse diameter of the pulmonary conus was 34 mm, the diam"
+valid_207_a,pulmonary_artery,,right,27.0,exact,ours,"meter of the right pulmonary artery was 27 mm, and the"
+valid_207_a,pulmonary_artery,,right,26.0,exact,ours,"ameter of the left pulmonary artery was 26 mm, which wa"
+valid_207_a,nodule,right kidney,right,25.0,exact,both,A 2.5 cm diameter
+valid_207_a,other,left kidney,left,6.5,exact,both,Calculus with a diameter of 6.5 mm was obser
+valid_210_a,pulmonary_artery,,,31.0,exact,ours,Pulmonary trunk calibration is 31 mm.
+valid_210_a,lymph_node,,right,9.0,exact,ours,"el, one lymph node with a short axis of 9 mm is observ"
+valid_210_a,focal_lesion,liver,right,10.0,exact,both,is a hypodense lesion of approximately 10 mm in diamet
+valid_210_b,nodule,liver,right,14.0,exact,both,A 14 mm diameter
+valid_212_a,aorta,,,38.0,exact,ours,"ior diameter of the ascending aorta was 38 mm, and the"
+valid_212_a,aorta,,,28.0,exact,ours,or diameter of the descending aorta was 28 mm.
+valid_212_a,cyst,,,6.0,exact,ours,fic hypodense lesion with a diameter of 6 mm was obser
+valid_212_a,focal_lesion,liver,,6.0,exact,radgenome,nonspecific hypodense lesion [6 mm]
+valid_212_b,lymph_node,,,10.0,lt,ours,h a mediastinal short axis smaller than 1 cm and stabl
+valid_213_a,aorta,heart ascending aorta,,37.0,exact,both,"The ascending aorta is 37 mm, slightly"
+valid_213_a,nodule,lung,bilateral,4.0,max,both,There are nodules up to 4 mm in size i
+valid_213_a,cyst,liver,left,49.0,exact,both,Cysts with a size of 49x33 mm were obse
+valid_215_a,lymph_node,,,7.0,max,ours,nodes with a short axis measuring up to 7 mm are obser
+valid_215_b,lymph_node,right upper,right,10.0,lt,ours,ph nodes with short diameters less than 1 cm located i
+valid_215_b,other,,,140.0,exact,ours,"The AP diameter was 14 cm, and the"
+valid_215_b,other,,,140.0,exact,ours,"cm, and the superoinferior diameter was 14 cm."
+valid_215_c,pulmonary_artery,,,28.0,exact,ours,"Pulmonary trunk calibration is 28 mm, which is"
+valid_215_c,focal_lesion,lower lobe,left,100.0,exact,ours,cavitary lesion measuring approximately 100x55 mm in the ax
+valid_215_c,focal_lesion,lower lobe,left,133.0,exact,ours,"be of the left lung, with dimensions of 133x63 mm in the pr"
+valid_215_c,other,right lung,,16.0,exact,both,"However, cavitation of approximately 16x10 mm has devel"
+valid_218_a,nodule,pleura,both,5.0,lt,both,onspecific subpleural nodules less than 5 mm in diamet
+valid_219_a,nodule,thyroid gland,right,15.0,exact,both,There is a nodule about 15 mm in diamet
+valid_220_a,aorta,,,42.0,exact,ours,"ior diameter of the ascending aorta was 42 mm, and the"
+valid_220_a,aorta,,,26.0,exact,ours,or diameter of the descending aorta was 26 mm.
+valid_220_a,nodule,pleura,left,6.0,exact,both,A 6 mm diameter
+valid_220_a,nodule,,left,13.0,exact,ours,A 13 mm diameter
+valid_224_a,other,,,14.0,exact,ours,carinal area and measures approximately 14x9 mm.
+valid_227_a,aorta,aorta,,32.0,exact,both,"The aortic arch calibration is 32 mm, wider th"
+valid_228_a,nodule,lung,bilateral,4.0,exact,both,"ilateral lung, the largest of which was 4 mm in the ri"
+valid_229_a,lymph_node,right upper,right,16.0,exact,ours,Lymph nodes measuring 16x8 mm in the ri
+valid_229_a,nodule,lower lobe,right,6.5,exact,ours,A nodular density increase of 6.5x5.5 mm was obser
+valid_229_a,nodule,lower lobe,right,10.0,exact,ours,"the lower lobe of the right lung, and a 10x8 mm nodular c"
+valid_229_b,lymph_node,,,10.0,exact,ours,region and its short diameter measured 10 mm.
+valid_232_a,nodule,left lung upper lobe,both,3.5,exact,both,"in both lungs, the largest of which is 3.5 mm in size i"
+valid_233_a,focal_lesion,pleura,right,25.0,exact,both,HU density with spiculated contours of 25x23 mm with pleu
+valid_233_a,nodule,right lung upper lobe,both,4.0,exact,both,"in both lungs, the largest of which is 4 mm in diamet"
+valid_235_a,aorta,aorta,,33.0,exact,both,The aortic arch calibration is 33 mm.
+valid_239_a,lymph_node,,right,7.0,exact,ours,d soft tissue lesion with a diameter of 7 mm in the pr
+valid_239_a,nodule,,right,5.0,lt,ours,There is one nodule smaller than 5 mm in the ri
+valid_239_a,lymph_node,,,16.0,exact,ours,"h nodes, the mesenteric one of which is 16x9 mm in size,"
+valid_243_a,pleural_effusion,pleura,,40.0,exact,both,pleural effusion measured approximately 40 mm at its th
+valid_243_a,pericardial_effusion,heart tissue,,12.0,exact,both,There is pericardial effusion measuring 12 mm in its th
+valid_244_a,nodule,right lung upper lobe,right,6.0,exact,both,"ance around it, measuring approximately 6 mm in diamet"
+valid_247_a,nodule,pleura,right,5.0,lt,both,A few ground-glass nodules less than 5 mm in diamet
+valid_247_a,nodule,right kidney,right,47.0,exact,both,"ar as it can be seen in the sections, a 47x43 mm hypodense"
+valid_249_a,aorta,aorta,,41.0,exact,both,The diameter of the ascending aorta is 41 mm and shows
+valid_249_a,pleural_effusion,pleura,left,10.0,exact,both,e is minimal pleural effusion measuring 1 cm in thickn
+valid_250_a,lymph_node,,,10.0,lt,ours,There are short lymph nodes less than 1 cm in diamet
+valid_250_b,aorta,,,38.0,exact,ours,The diameter of the ascending aorta was 38 mm.
+valid_250_b,lymph_node,,,5.0,max,ours,ph nodes with a short diameter of up to 5 mm are obser
+valid_250_b,other,,,10.0,exact,ours,"amination, their short diameter reaches 1 cm."
+valid_250_c,pulmonary_artery,,both,31.0,exact,ours,"nd both pulmonary arteries increased by 31mm, 25, and"
+valid_250_c,pulmonary_artery,,both,24.0,exact,ours,"ary arteries increased by 31mm, 25, and 24mm, respecti"
+valid_250_c,lymph_node,right upper,right,8.4,exact,ours,rtopulmonary lymph nodes with a size of 7.6x8.4 mm (6.6x4.4
+valid_250_c,lymph_node,right upper,right,6.6,exact,ours,lymph nodes with a size of 7.6x8.4 mm (6.6x4.4 mm in the pr
+valid_250_c,other,lung upper lobe,,20.0,exact,both,It measures approximately 2 cm in size.
+valid_250_c,nodule,lower lobe,right,4.0,exact,ours,ymal nodular lesions with a diameter of 4 mm located i
+valid_250_c,nodule,lower lobe,right,2.0,exact,ours,"r segment of the right lung lower lobe, 2 mm in diamet"
+valid_250_c,cyst,,right,30.0,exact,ours,A 3 cm diameter
+valid_250_d,other,,,30.0,exact,ours,tracheal tube terminates approximately 3 cm proximal
+valid_250_e,lymph_node,right upper,right,10.0,lt,ours,y noncalcified lymph nodes smaller than 1 cm and left
+valid_250_f,lymph_node,,left,10.0,lt,ours,r region with a short axis smaller than 1 cm in the up
+valid_250_f,pleural_effusion,,bilateral,10.0,lt,ours,"leaves, there is an effusion measuring 1 cm in thickn"
+valid_250_f,pleural_effusion,,bilateral,5.0,exact,ours,uring 1 cm in thickness on the left and 5 mm on the ri
+valid_254_a,other,spleen,,19.0,exact,both,Accessory spleen with a diameter of 19 mm was obser
+valid_256_a,aorta,aorta,,33.0,exact,both,The aortic arch calibration is 33 mm.
+valid_256_a,pulmonary_artery,,,28.0,exact,ours,Pulmonary trunk calibration is 28 mm.
+valid_256_a,pleural_effusion,upper lobe,both,45.0,exact,ours,"the upper lobe, reaching a thickness of 45 mm on the ri"
+valid_256_a,pleural_effusion,upper lobe,both,25.0,exact,ours,g a thickness of 45 mm on the right and 25 mm on the le
+valid_258_c,nodule,left lung upper lobe,left,3.0,exact,both,A nonspecific nodule of approximately 3 mm is observ
+valid_258_d,nodule,upper lobe,left,5.0,max,ours,"in serial 2 image 230), measuring up to 5 mm in diamet"
+valid_260_a,nodule,lower lobe,right,8.0,exact,ours,here are non-specific nodules measuring 8 mm in diamet
+valid_260_a,nodule,lower lobe,right,7.0,exact,ours,ung lower lobe posterobasal segment and 7 mm in diamet
+valid_261_a,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm are obser
+valid_261_a,focal_lesion,,right,20.0,exact,ours,se lesion consistent with an adenoma of 20 mm in the ri
+valid_263_a,nodule,lung upper lobe,right,6.0,exact,both,A calcific nodule measuring 6 mm in size i
+valid_263_b,nodule,upper lobe,right,6.0,exact,ours,ific calcific nodule with a diameter of 6 mm was obser
+valid_263_b,nodule,,both,28.0,exact,ours,equelae in both kidney parenchyma and a 2.8 cm diameter
+valid_264_a,nodule,,right,18.0,exact,ours,A low-density nodular lesion of 18x13 mm was obser
+valid_269_a,nodule,right lung middle lobe,right,3.0,exact,both,", several nonspecific nodules measuring 3 mm in size a"
+valid_270_a,lymph_node,,,9.0,max,ours,ore than one short axis measuring up to 9 mm in the me
+valid_271_a,cyst,,right,33.0,exact,ours,A partial hypodense area measuring 33 mm in the ri
+valid_271_a,other,right kidney,,33.0,exact,radgenome,partial hypodense area [33 mm]
+valid_272_a,lymph_node,,,9.0,exact,ours,"re lymph nodes with a short diameter of 9 mm, the larg"
+valid_274_a,pleural_effusion,pleura,left,55.0,max,both,There is a pleural effusion reaching 5.5 cm in diamet
+valid_274_a,pleural_effusion,pleura,right,80.0,max,both,There is a pleural effusion reaching 8 cm in diamet
+valid_275_a,nodule,mediastinal tissue,left,40.0,exact,both,"ve increased, and a hypodense nodule of 30x40 mm, extendin"
+valid_275_a,aorta,,,39.0,exact,ours,The diameter of the ascending aorta was 39 mm and incre
+valid_275_a,lymph_node,,bilateral,6.5,exact,ours,Several lymph nodes with a diameter of 6.5 mm are obser
+valid_275_a,pericardial_effusion,,,10.0,exact,ours,Pericardial 1 cm thick low
+valid_275_a,pleural_effusion,,right,15.0,exact,ours,Pleural effusion with a thickness of 1.5 cm in the ri
+valid_275_a,pleural_effusion,,right,10.0,exact,ours,s of 1.5 cm in the right hemithorax and 1 cm in the le
+valid_276_a,mass,thoracic cavity,right,55.0,max,both,Multiple mass lesions measuring up to 55 mm are obser
+valid_277_b,nodule,,right,8.5,exact,ours,A newly emerged 8.5 mm diameter
+valid_277_c,nodule,upper lobe,right,8.0,exact,ours,"order, whose diameter was approximately 8 mm, observed"
+valid_277_c,nodule,upper lobe,right,5.0,exact,ours,"revious CT examination, was measured as 5 mm in the cu"
+valid_277_d,nodule,upper lobe,right,5.0,exact,ours,diameter was measured as approximately 5 mm in the ap
+valid_277_d,nodule,upper lobe,right,8.0,exact,ours,"revious CT examination, was measured as 8 mm in the cu"
+valid_277_f,pleural_effusion,pleura,left,10.0,exact,both,A pleural effusion measuring 1 cm in thickn
+valid_277_g,nodule,thyroid gland,left,12.0,exact,both,are several nodules with a diameter of 12 mm in the le
+valid_277_g,pericardial_effusion,,,10.0,exact,ours,Pleural effusion with a diameter of 1 cm is observ
+valid_277_g,effusion,,right,45.0,exact,ours,There is 4.5 cm thick eff
+valid_277_g,effusion,,right,40.0,exact,ours,ck effusion in the right hemithorax and 4 cm in the le
+valid_277_g,pleural_effusion,pleura,,10.0,exact,radgenome,pleural effusion [1 cm]
+valid_278_a,lymph_node,right upper,right,13.0,exact,ours,"nal areas, the largest of which reaches 13 mm in diamet"
+valid_278_a,pleural_effusion,,both,90.0,exact,ours,in favor of empyema reaching a depth of 90 mm on the le
+valid_278_a,pleural_effusion,,both,35.0,exact,ours,aching a depth of 90 mm on the left and 35 mm on the ri
+valid_278_a,cyst,,right,7.0,exact,ours,ered to be a hemorrhagic cyst measuring 7 mm in diamet
+valid_278_a,lymph_node,,,15.0,exact,ours,"A lymph node of approximately 15x13 mm in size,"
+valid_279_a,other,left kidney,left,6.0,exact,both,A 6x4 mm hyperdens
+valid_282_a,nodule,lung,both,6.2,exact,both,parenchymal nodules with a diameter of 6.2 mm were obse
+valid_284_a,cyst,,right,11.0,exact,ours,"A hypodense sign of 11 mm in size,"
+valid_287_a,aorta,aorta,,29.0,exact,both,The aortic arch calibration is 29 mm.
+valid_287_a,nodule,upper lobe,right,3.0,exact,ours,There is a 3 mm diameter
+valid_288_a,nodule,,left,13.0,exact,ours,ar lesion compatible with an adenoma of 13 mm in the le
+valid_291_a,aorta,aorta,,31.0,exact,both,The aortic arch calibration is 31 mm.
+valid_291_a,nodule,,,55.0,exact,ours,a large nodule measuring approximately 55x45 mm.
+valid_291_a,nodule,pleura,right,4.0,exact,both,A subpleural nodule with a diameter of 4 mm is observ
+valid_291_a,nodule,left adrenal gland,left,7.0,exact,both,s a nodular appearance of approximately 7 mm in diamet
+valid_292_a,pleural_effusion,,both,30.0,max,ours,"s, there is a pleural effusion reaching 30 mm on the ri"
+valid_292_a,pleural_effusion,,both,25.0,exact,ours,ffusion reaching 30 mm on the right and 25 mm on the le
+valid_292_a,nodule,right lung upper lobe,right,4.0,exact,both,"In the right lung, several 3-4 mm nodules,"
+valid_292_a,nodule,left lung lower lobe,left,7.0,exact,both,e is a calcific nodule of approximately 7 mm in diamet
+valid_294_a,lymph_node,,,7.0,max,ours,short axis lymph nodes measuring up to 7 mm in the me
+valid_295_a,pulmonary_artery,pulmonary artery,,35.0,exact,both,Pulmonary trunk diameter increased by 35 mm.
+valid_295_a,nodule,left lung lower lobe,left,10.0,exact,both,There is a 1 cm diameter
+valid_300_a,lymph_node,,,7.0,exact,ours,opulmonary window and the short axis is 7 mm.
+valid_300_a,nodule,left lung lower lobe,right,2.0,exact,both,There is a 2 mm diameter
+valid_300_a,nodule,lower lobe,left,2.0,exact,ours,A 2 mm diameter
+valid_300_a,focal_lesion,,right,17.0,exact,ours,se non-specific lesion of approximately 17x15 mm is observ
+valid_300_a,focal_lesion,,right,4.0,exact,ours,h is considered to be compatible with a 4x3 mm calculus.
+valid_301_a,pericardial_effusion,heart tissue,,10.0,max,both,Pericardial effusion reaching 1 cm thickness
+valid_301_a,pleural_effusion,pleura,bilateral,20.0,exact,both,"xamination, which reached approximately 2 cm in the bi"
+valid_301_a,nodule,right lung upper lobe,both,8.0,exact,both,"in both lungs, the largest of which was 8 mm in diamet"
+valid_305_a,nodule,thyroid gland,right,20.0,exact,both,A 20 mm diameter
+valid_305_a,nodule,lung,both,5.0,exact,both,"oth lungs, the largest of which reaches 5 mm in diamet"
+valid_306_a,lymph_node,,,10.0,lt,ours,"inum, the size of which does not exceed 10 mm in the sh"
+valid_306_a,mass,lower lobe,left,43.0,exact,ours,"mass with irregular borders, measuring 43x34 mm at its wi"
+valid_306_a,mass,lower lobe,left,110.0,exact,ours,"ts widest point, with an AP diameter of 110 mm, starting"
+valid_306_a,nodule,,right,21.0,exact,ours,Nodular lesions of 21x16 mm on the ri
+valid_306_a,nodule,,right,12.0,exact,ours,ar lesions of 21x16 mm on the right and 12x11 mm on the le
+valid_309_a,nodule,upper lobe,right,6.5,exact,ours,"of the upper lobe of the right lung, a 6.5 mm diameter"
+valid_309_a,nodule,pleura,left,5.0,exact,both,"Apart from this, a 5 mm diameter"
+valid_310_a,lymph_node,right upper,right,10.0,lt,ours,f right upper paratracheal smaller than 1 cm was obser
+valid_310_a,nodule,right lung lower lobe,right,6.5,exact,both,The largest of the nodules measured 6.5 mm in diamet
+valid_311_a,focal_lesion,mediastinal tissue,right,35.0,exact,both,ypodense lesion measuring approximately 35x25 mm in size w
+valid_311_a,nodule,left lung lower lobe,left,3.0,exact,both,A nodule with a diameter of 3 mm is observ
+valid_315_a,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm are obser
+valid_319_a,nodule,pleura,left,5.0,exact,both,A few millimetric nodules of 5 mm in size (
+valid_320_a,nodule,lung,both,5.0,lt,both,Nonspecific pulmonary nodules less than 5 mm in diamet
+valid_321_a,nodule,lung,,6.0,max,both,there are a few nodules measuring up to 6 mm in a fain
+valid_321_a,cyst,liver,right,9.0,exact,both,"inal organs included in the sections, a 9 mm hypodense"
+valid_328_a,nodule,right lung,right,3.0,exact,both,c parenchymal nodule with a diameter of 3 mm was obser
+valid_328_a,other,liver,left,5.0,exact,both,chymal calcification with a diameter of 5 mm was obser
+valid_331_a,aorta,aorta,,36.0,exact,both,The ascending aorta measures 36 mm in diamet
+valid_331_a,lymph_node,,,7.0,lt,ours,ph nodes with a short axis smaller than 7 mm are obser
+valid_331_a,nodule,upper lobe,right,6.1,exact,ours,"gular borders, the larger one measuring 6.1x5.3 mm."
+valid_331_a,nodule,left lung lower lobe,left,4.0,exact,both,c parenchymal nodule with a diameter of 4 mm was obser
+valid_331_b,aorta,aorta,,37.0,exact,both,The ascending aorta measures 37 mm in diamet
+valid_331_b,nodule,upper lobe,right,6.1,exact,ours,"ular borders, the largest one measuring 6.1x5.3 mm."
+valid_331_b,nodule,left lung lower lobe,left,4.0,exact,both,c parenchymal nodule with a diameter of 4 mm was obser
+valid_331_b,focal_lesion,,,6.0,exact,ours,A nonspecific hypodense lesion of 6 mm in diamet
+valid_331_c,aorta,aorta,,37.0,exact,both,The ascending aorta measures 37 mm in diamet
+valid_331_c,nodule,right lung upper lobe,right,6.0,exact,both,"egular borders, the largest of which is 6 mm in size i"
+valid_331_c,nodule,left lung lower lobe,left,4.0,exact,both,c parenchymal nodule with a diameter of 4 mm was obser
+valid_331_c,focal_lesion,,,6.0,exact,ours,A nonspecific hypodense lesion of 6 mm in diamet
+valid_331_d,nodule,right lung upper lobe,right,5.5,exact,both,"ultiple phases, the largest of which is 5.5 mm in series"
+valid_331_d,nodule,lung,both,4.0,max,both,fic parenchymal nodules measuring up to 4 mm are obser
+valid_331_d,aorta,,,37.0,max,ours,f the ascending aorta is measured up to 37 mm.
+valid_331_d,other,liver,right,8.0,max,both,"previous examination, is measured up to 8 mm within th"
+valid_331_d,lymph_node,,,6.0,max,ours,nodes with a short axis measuring up to 6 mm are obser
+valid_332_a,consolidation,lower lobe,right,17.0,exact,ours,"sities are observed in the periphery of 17 mm in size,"
+valid_333_a,other,,,13.0,exact,ours,Accessory spleen with a diameter of 13 mm was obser
+valid_335_a,aorta,heart ascending aorta,,43.0,exact,both,The diameter of the ascending aorta was 43 mm wider tha
+valid_335_a,aorta,,,30.0,exact,ours,The diameter of the descending aorta is 30 mm in the up
+valid_335_a,nodule,lung upper lobe,both,4.0,exact,both,parenchymal nodules with a diameter of 4 mm were obse
+valid_335_a,nodule,left kidney,left,25.0,exact,both,nodular lesion areas with a diameter of 2.5 cm were obse
+valid_338_a,pulmonary_artery,,right,32.0,exact,ours,"The diameter of the pulmonary trunk was 32 mm, the diam"
+valid_338_a,pulmonary_artery,,right,29.0,exact,ours,"meter of the right pulmonary artery was 29 mm, and the"
+valid_338_a,pulmonary_artery,,right,30.0,exact,ours,"ameter of the left pulmonary artery was 30 mm, and it w"
+valid_338_a,nodule,right lung,right,2.5,exact,both,llimetric nonspecific nodules measuring 2.5 mm in diamet
+valid_339_a,nodule,middle lobe,right,3.5,exact,ours,"the right lung, the largest of which is 3.5 mm in diamet"
+valid_339_a,nodule,middle lobe,right,3.0,exact,ours,he right lung upper lobe two subpleural 3 mm in diamet
+valid_339_a,nodule,middle lobe,right,3.5,exact,ours,obe two subpleural 3 mm in diameter and 3.5 mm in diamet
+valid_339_a,nodule,middle lobe,right,3.0,exact,ours,".5 mm in diameter located peripherally, 3 mm in diamet"
+valid_339_a,nodule,middle lobe,right,3.5,exact,ours,he left lung nodules with a diameter of 3.5 mm in the an
+valid_339_a,nodule,middle lobe,right,7.5,exact,ours,"eter of 3.5 mm in the anterior segment, 7.5x5 mm in size i"
+valid_339_a,nodule,middle lobe,right,2.0,exact,ours,"in size in the lingular segment, 5 and 2 mm in diamet"
+valid_339_a,nodule,middle lobe,right,3.5,exact,ours,"basal segments, the largest of which is 3.5 mm in diamet"
+valid_341_a,aorta,,,40.0,exact,ours,"ior diameter of the ascending aorta was 40 mm, and the"
+valid_341_a,aorta,,,28.0,exact,ours,or diameter of the descending aorta was 28 mm.
+valid_341_a,pulmonary_artery,,both,34.0,exact,ours,nd both pulmonary arteries increased by 34 mm and 31 mm
+valid_341_a,pulmonary_artery,,both,31.0,exact,ours,lmonary arteries increased by 34 mm and 31 mm and 30 mm
+valid_341_a,pulmonary_artery,,both,30.0,exact,ours,"teries increased by 34 mm and 31 mm and 30 mm, respecti"
+valid_341_a,lymph_node,,both,10.0,lt,ours,Lymph nodes with short axes below 1 cm that did
+valid_342_a,cyst,right lung upper lobe,right,34.0,exact,both,"On the right, a 34 mm thick-wal"
+valid_342_a,nodule,lower lobe,left,7.5,exact,ours,There is a 7.5 mm sized nod
+valid_344_a,nodule,right lung middle lobe,right,143.0,exact,both,There is a series of 2 images 143 mm non-speci
+valid_344_a,cyst,,both,41.0,max,ours,ch was measured in several pieces up to 41 mm in size i
+valid_345_a,other,,,32.0,exact,ours,The described view measures 32 mm at its th
+valid_345_a,pleural_effusion,pleura,,53.0,exact,both,The pleural effusion measured 53 mm at the le
+valid_345_a,other,,,20.0,exact,ours,e described view measured approximately 20 mm at its th
+valid_345_a,lymph_node,,,19.0,exact,ours,e largest lymphadenopathy described was 19 mm at its wi
+valid_345_a,lymph_node,thoracic cavity,,26.0,exact,both,ymphadenopathy with a short diameter of 26mm was obser
+valid_345_a,nodule,right lung lower lobe,right,9.0,exact,both,d its longest diameter is approximately 9 mm.
+valid_347_a,lymph_node,,bilateral,5.0,exact,ours,Lymph nodes with a short diameter of 5mm were obse
+valid_347_a,nodule,left lung lower lobe,both,3.0,exact,both,"in both lungs, the largest of which was 3 mm in diamet"
+valid_347_a,cyst,,left,36.0,exact,ours,A cortical cyst of approximately 36 mm in diamet
+valid_348_a,nodule,right lung lower lobe,right,4.0,exact,both,c parenchymal nodule with a diameter of 4 mm was obser
+valid_350_a,lymph_node,,bilateral,7.0,exact,ours,"hilar regions, the largest of which is 7 mm in the su"
+valid_350_a,focal_lesion,lower lobe,right,65.0,exact,ours,right lung and an area of approximately 27x65 mm in the pa
+valid_350_a,nodule,left lung lower lobe,both,3.0,exact,both,nonspecific nodules with a diameter of 3 mm in both l
+valid_351_b,cyst,right kidney,right,14.0,exact,both,"n the middle level of the right kidney, 14 mm in diamet"
+valid_352_a,focal_lesion,right adrenal gland,right,30.0,exact,both,"A hypodense lesion measuring 30x15 mm, in which"
+valid_355_a,aorta,heart ascending aorta,,44.0,exact,both,ascending aorta measures approximately 44 mm and has a
+valid_355_b,pleural_effusion,pleura,right,10.0,exact,both,There is minimal effusion 10 mm deep in t
+valid_356_a,aorta,,right,30.0,exact,ours,"AP diameter of the descending aorta was 30 mm, the AP d"
+valid_356_a,pulmonary_artery,,right,30.0,exact,ours,"meter of the right pulmonary artery was 30 mm, the AP d"
+valid_356_a,pulmonary_artery,,right,32.0,exact,ours,"AP diameter of the pulmonary conus was 32 mm, and the"
+valid_356_a,aorta,,right,32.0,exact,ours,the AP diameter of the aortic arch was 32 mm and incre
+valid_356_a,pleural_effusion,,right,55.0,exact,ours,An effusion measuring 55 mm in the de
+valid_356_a,pleural_effusion,,right,28.0,exact,ours,"ex in the lying position, and measuring 28 mm in the de"
+valid_356_a,cyst,,left,25.0,exact,ours,"image, hypodense lesions with a size of 25 mm in the up"
+valid_356_a,cyst,,left,77.0,exact,ours,n the upper pole of the left kidney and 77 mm in the up
+valid_357_a,nodule,right lung,right,2.0,lt,both,nonspecific pulmonary nodules less than 2 mm in the ri
+valid_359_a,pulmonary_artery,,both,30.0,exact,ours,The diameter of the pulmonary trunk was 30 mm and the d
+valid_359_a,pulmonary_artery,,both,28.0,exact,ours,diameter of both pulmonary arteries was 28 mm.
+valid_359_a,nodule,pleura,right,5.0,exact,both,formed in the lung parenchyma window: A 5x3.5 mm sized nod
+valid_360_a,focal_lesion,liver,,17.0,exact,both,"gment 7-8, and its longest diameter was 17 mm."
+valid_362_a,aorta,,,34.0,exact,ours,"The aortic arch calibration is 34 mm, slightly"
+valid_362_a,nodule,right lung upper lobe,right,3.0,exact,both,nodule with a diameter of approximately 3 mm in the an
+valid_362_a,nodule,,right,11.0,exact,ours,There is a nodule of approximately 11x5 mm in the su
+valid_362_a,nodule,left lung lower lobe,left,5.0,exact,both,nodule with a diameter of approximately 5 mm at the lo
+valid_362_a,nodule,upper lobe,,2.0,exact,ours,There is a subpleural 2 mm diameter
+valid_362_a,pleural_effusion,,right,30.0,max,ours,"stance, and a pleural effusion reaching 30 mm at the ba"
+valid_362_b,effusion,thoracic cavity,left,16.0,exact,both,An effusion with a diameter of 16 mm is observ
+valid_362_b,effusion,thoracic cavity,right,21.0,exact,both,"ight hemithorax, reaching a diameter of 21 mm at its wi"
+valid_364_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,Pulmonary trunk calibration is 30 mm.
+valid_364_a,aorta,aorta,,33.0,exact,both,The aortic arch calibration is 33 mm.
+valid_364_a,lymph_node,,,23.0,exact,ours,"subcarinal area and with dimensions of 23x11 mm, which di"
+valid_364_a,pleural_effusion,,right,14.0,exact,ours,There is a pleural effusion measuring 14 mm on the ri
+valid_364_a,pleural_effusion,,right,9.0,exact,ours,fusion measuring 14 mm on the right and 9 mm on the le
+valid_364_a,cyst,,left,39.0,exact,ours,with a cortical cyst with a diameter of 39 mm and a den
+valid_364_a,focal_lesion,,right,10.0,exact,ours,nal genu level with a diameter of about 10 mm and a den
+valid_364_a,focal_lesion,,right,23.0,exact,ours,of the left adrenal genu with a size of 23x15 mm and a den
+valid_365_a,aorta,aorta,,30.0,exact,both,"The aortic arch calibration is 30 mm, slightly"
+valid_365_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,"Pulmonary trunk calibration is 30 mm, wider th"
+valid_365_a,lymph_node,,,18.0,exact,ours,of which is in the subcarinal area and 18x12 mm in size.
+valid_365_a,pleural_effusion,,both,40.0,exact,ours,from the basal to the apex and reaches 40 mm on the ri
+valid_365_a,pleural_effusion,,both,34.0,exact,ours,apex and reaches 40 mm on the right and 34 mm on the le
+valid_368_a,nodule,lung upper lobe,right,3.0,exact,both,2 nodules with a diameter of 3 mm are obser
+valid_368_a,nodule,,,3.0,exact,ours,There is a 3x2 mm nodule in
+valid_368_a,nodule,lung,,2.0,exact,both,A nodule with a diameter of 2 mm is observ
+valid_368_a,nodule,lung,,4.0,exact,both,There is a 4 mm diameter
+valid_368_a,nodule,upper lobe,left,3.0,exact,ours,A 3 mm diameter
+valid_368_a,nodule,lung lower lobe,,8.0,exact,both,There is a nodule of approximately 8x2 mm in size a
+valid_368_a,nodule,lower lobe,left,8.0,exact,ours,A nodule with a diameter of 8 mm is observ
+valid_368_a,nodule,upper lobe,,3.0,exact,ours,There is a 3 mm diameter
+valid_368_a,focal_lesion,,left,2.0,exact,ours,suspicious density consistent with a 1-2 mm calculus
+valid_369_a,nodule,lower lobe,left,8.0,exact,ours,"consolidation, measuring approximately 6x8 mm in size,"
+valid_371_a,nodule,pleura,right,2.0,exact,both,2 mm diameter
+valid_371_a,nodule,upper lobe,left,2.0,exact,ours,A 2 mm diameter
+valid_371_a,nodule,,,2.0,exact,ours,There is a 2 mm diameter
+valid_373_a,aorta,heart ascending aorta,,40.0,exact,both,The ascending aorta is ectatic (40 mm).
+valid_377_a,other,left lung upper lobe,left,33.0,exact,both,inal bulla formation with a diameter of 3.3 cm was obser
+valid_377_a,nodule,pleura,left,7.5,exact,both,A 7.5x5 mm subpleura
+valid_378_a,aorta,,,38.0,exact,ours,rior diameter of the ascending aorta is 38 mm wider tha
+valid_381_a,pleural_effusion,pleura,,33.0,exact,both,pleural effusion measured approximately 33 mm at its th
+valid_381_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,The main pulmonary artery diameter was 30 mm and wider
+valid_382_a,lymph_node,,right,10.0,exact,ours,d lymph nodes with a narrow diameter of 1 cm in the up
+valid_382_b,lymph_node,,,15.0,exact,ours,"rina, and its short axis is measured as 15 mm."
+valid_382_b,pleural_effusion,pleura,left,14.0,exact,both,"t on the left and reaches approximately 14 mm, is obser"
+valid_382_c,other,,,25.0,exact,ours,The largest is regressed from 25 mm to 19 mm.
+valid_382_c,other,,,19.0,exact,ours,The largest is regressed from 25 mm to 19 mm.
+valid_384_a,nodule,left lung lower lobe,both,5.0,exact,both,parenchymal nodules with a diameter of 5 mm were obse
+valid_387_a,aorta,aorta,,29.0,exact,both,The aortic arch was calibrated to 29 mm and was w
+valid_387_a,lymph_node,,,10.0,lt,ours,"nodes, whose short axis does not exceed 1 cm, are obse"
+valid_387_a,lymph_node,,both,7.5,exact,ours,largest on the right and the short axis 7.5 mm in size.
+valid_387_a,nodule,pleura,right,3.0,exact,both,A nodule with a diameter of 3 mm is observ
+valid_387_a,nodule,left lung,left,5.0,exact,both,ground-glass nodule with a diameter of 5 mm at the ap
+valid_387_a,nodule,lingula,,5.0,exact,ours,A nodule of approximately 5 mm in diamet
+valid_387_b,lymph_node,,,10.0,lt,ours,There are short lymph nodes less than 1 cm in diamet
+valid_388_b,lymph_node,,both,10.0,max,ours,Lymph nodes with short axes reaching 1 cm are obser
+valid_389_a,lymph_node,,,9.0,exact,ours,h a fatty hilus and a short diameter of 9 mm are obser
+valid_389_a,nodule,lower lobe,left,3.0,exact,ours,"In addition, there is a 3 mm intrapulm"
+valid_389_a,nodule,lower lobe,left,5.0,exact,ours,gment of the left lung lower lobe and a 5 mm diameter
+valid_389_b,consolidation,upper lobe,left,30.0,exact,ours,"ubpleural area, measuring approximately 3 cm in diamet"
+valid_389_b,nodule,lower lobe,left,10.0,exact,ours,"r borders, some measuring approximately 10 mm in diamet"
+valid_390_a,lymph_node,,,5.0,lt,ours,inum with a short diameter of less than 5 mm.
+valid_390_a,nodule,lung,both,3.0,lt,both,ules with a short diameter of less than 3 mm are obser
+valid_390_a,other,left kidney,left,4.0,exact,both,A hyperdense stone with a diameter of 4 mm is observ
+valid_390_a,lymph_node,,,8.0,exact,ours,"al lymph nodes, the largest of which is 8 mm in diamet"
+valid_391_a,aorta,heart ascending aorta,,38.5,exact,both,is wider than normal with a diameter of 38.5 mm.
+valid_391_a,nodule,left lung lower lobe,left,7.2,exact,both,A calcific nodule with a diameter of 7.2 mm is observ
+valid_391_a,nodule,right lung upper lobe,right,6.4,exact,both,A parenchymal nodule with a diameter of 6.4 mm was obser
+valid_392_a,nodule,pleura,left,4.0,exact,both,A subpleural nodule with a diameter of 4 mm is observ
+valid_392_a,focal_lesion,,right,2.0,exact,ours,a density that may be compatible with 1-2 mm calculus
+valid_393_a,lymph_node,right upper,right,11.0,exact,ours,lymph nodes with a short axis measuring 11 mm in the ri
+valid_393_a,pulmonary_artery,,right,38.0,exact,ours,"The diameter of the pulmonary trunk was 38 mm, the righ"
+valid_393_a,pulmonary_artery,,right,28.0,exact,ours,"mm, the right main pulmonary artery was 28 mm, the left"
+valid_393_a,pulmonary_artery,,right,25.0,exact,ours,left main pulmonary artery diameter was 25 mm and incre
+valid_395_a,nodule,upper lobe,right,2.2,exact,ours,"Nodules with a nonspecific appearance, 2.2 mm in size ("
+valid_395_a,nodule,upper lobe,right,3.3,exact,ours,"gment of the right lung upper lobe, and 3.3 mm in diamet"
+valid_397_a,consolidation,lower lobe,right,40.0,exact,ours,"es, the largest measuring approximately 40x12 mm in the ri"
+valid_399_a,nodule,left lung lower lobe,both,2.5,exact,both,There is a 2.5 mm nodule in
+valid_399_a,nodule,,left,9.0,exact,ours,"ular thickness, reaching a thickness of 9 mm, is obser"
+valid_399_a,other,,,15.0,exact,ours,An accessory spleen with a diameter of 1.5 cm is observ
+valid_401_a,pericardial_effusion,heart tissue,,7.0,max,both,is pericardial effusion measuring up to 7 mm in the fo
+valid_402_a,aorta,aorta,,40.0,exact,both,e AP diameter of the ascending aorta is 4 cm and is ab
+valid_403_a,lymph_node,right upper,right,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm in the ri
+valid_403_b,lymph_node,right upper,right,14.0,exact,ours,acheal area and measuring approximately 14x8 mm.
+valid_403_b,lymph_node,,both,12.0,exact,ours,"h hilar levels, the largest of which is 12x9 mm on the le"
+valid_408_a,nodule,lung upper lobe,both,12.0,exact,both,"ng parenchyma, the largest of which was 12 mm in diamet"
+valid_409_a,nodule,left lung upper lobe,left,3.0,exact,both,1 nonspecific nodule with a diameter of 3 mm in the up
+valid_410_c,lymph_node,,,5.0,exact,ours,"ymph nodes, with a short axis measuring 5 mm, are obse"
+valid_412_a,nodule,trachea,,11.0,max,both,e several small nodules measuring up to 11 mm in size i
+valid_413_a,aorta,aorta,,40.0,exact,both,The ascending aorta is 40 mm and ectat
+valid_413_a,pulmonary_artery,,right,30.0,exact,ours,"The right pulmonary artery is 30 mm, and the"
+valid_413_a,pulmonary_artery,,right,27.0,exact,ours,"30 mm, and the left pulmonary artery is 27 mm, and it i"
+valid_414_a,nodule,,left,16.0,exact,ours,"abdominal sections within the image, a 16x13 mm nodular l"
+valid_414_b,other,,left,16.0,exact,ours,A hypodense finding measuring 16 mm in the le
+valid_415_a,nodule,lung,both,5.0,exact,both,"ric nodules, the largest of which reach 5 mm in diamet"
+valid_416_a,lymph_node,,,13.0,exact,ours,nd lymph nodes with a short diameter of 13 mm are obser
+valid_416_a,pleural_effusion,,bilateral,80.0,exact,ours,bilateral pleural space with a depth of 80 mm on the ri
+valid_416_a,pleural_effusion,,bilateral,65.0,exact,ours,with a depth of 80 mm on the right and 65 mm on the le
+valid_416_a,other,left kidney,left,8.0,exact,both,A stone of 8 mm in size i
+valid_416_b,aorta,aorta,,41.0,exact,both,The aortic arch calibration is 41 mm.
+valid_416_b,nodule,spleen,,17.0,exact,both,Nodular density of 17 mm diameter
+valid_416_b,focal_lesion,left rib 7,left,7.0,exact,both,"s are observed, the largest of which is 7x6 mm in size."
+valid_417_a,other,,,34.0,exact,ours,The AP diameter at its widest point was 34 mm.
+valid_417_a,nodule,,left,22.0,exact,ours,"he upper abdominal sections, there is a 22 mm diameter"
+valid_417_a,cyst,left kidney,left,21.0,exact,both,"In the upper abdomen sections, a 21 mm diameter"
+valid_417_a,aorta,aorta,,34.0,exact,radgenome,ap diameter [34 mm]
+valid_423_a,pleural_effusion,lower lobe,right,35.0,max,ours,Pleural effusion reaching 3.5 cm in its de
+valid_423_a,pleural_effusion,,left,18.0,max,ours,Pleural effusion reaching 18 mm in the de
+valid_423_b,pleural_effusion,,right,8.0,exact,ours,"window, free pleural effusion measuring 8 mm in the wi"
+valid_423_b,pleural_effusion,,right,5.0,exact,ours,mm in the widest part on the right and 5 mm on the le
+valid_423_c,pleural_effusion,,bilateral,20.0,exact,ours,", reaching a thickness of approximately 2 cm on the ri"
+valid_423_c,pleural_effusion,,bilateral,5.0,exact,ours,ely 2 cm on the right and approximately 0.5 cm on the le
+valid_425_a,aorta,,,39.0,exact,ours,"rior diameter of the ascending aorta is 39 mm, and the"
+valid_425_a,aorta,,,29.0,exact,ours,"ior diameter of the descending aorta is 29 mm, which is"
+valid_425_a,pulmonary_artery,,,35.0,exact,ours,The diameter of the pulmonary trunk was 35 mm and wider
+valid_425_a,effusion,,both,40.0,exact,ours,8.8 in the widest part on the right and 4 cm in the wi
+valid_427_a,aorta,aorta,,37.0,exact,both,"rior diameter of the ascending aorta is 37 mm, above no"
+valid_428_a,lymph_node,,,10.0,lt,ours,There are short lymph nodes less than 1 cm in diamet
+valid_429_b,aorta,,,41.0,exact,ours,"ior diameter of the ascending aorta was 41 mm, and the"
+valid_429_b,aorta,,,30.0,exact,ours,"or diameter of the descending aorta was 30 mm, larger t"
+valid_430_a,lymph_node,,right,9.0,exact,ours,"cterized in this examination, measuring 9 mm in the sh"
+valid_430_a,lymph_node,,right,14.0,exact,ours,"est in the right supraclavicular fossa, 14 mm in the sh"
+valid_430_a,lymph_node,,right,13.0,exact,ours,"1 localization in the right axilla, and 13 mm in the sh"
+valid_430_a,nodule,,right,9.0,exact,ours,"nodule?), the largest of which measures 9 mm in the sh"
+valid_430_a,other,gallbladder,,3.0,exact,both,focal calculi image with a diameter of 3 mm is observ
+valid_431_a,other,,right,2.5,exact,ours,"e upper part of the abdomen, there is a 2.5 mm stone in"
+valid_437_a,other,,,35.0,exact,ours,Pumonary trunk caliber is 35 mm wider tha
+valid_437_a,aorta,aorta,,33.0,exact,both,The aortic arch is 33 mm.
+valid_437_a,other,,,30.0,exact,ours,"However, the largest was measured as 30x23 mm in the up"
+valid_437_b,aorta,heart ascending aorta,,41.0,exact,both,The ascending aorta is ectatic (41 mm).
+valid_438_a,aorta,,,30.0,exact,ours,or diameter of the descending aorta was 30 mm and above
+valid_438_a,nodule,left kidney,left,8.5,exact,both,dense nodular lesion with a diameter of 8.5 mm was obser
+valid_442_a,nodule,lung,both,4.0,max,both,A few nonspecific nodules up to 4 mm in size w
+valid_445_a,nodule,middle lobe,right,4.0,exact,ours,Nodules of 4 mm in diamet
+valid_445_a,nodule,middle lobe,right,3.0,exact,ours,in the right lung middle lobe and 4 and 3 mm in diamet
+valid_446_a,nodule,,left,30.0,exact,ours,A 3 cm diameter
+valid_446_a,nodule,,,18.0,exact,ours,ular lesion with a similar character of 18 mm in diamet
+valid_447_a,nodule,lung,both,5.0,max,both,Nonspecific nodules up to 5 mm in diamet
+valid_449_a,nodule,,right,10.0,exact,ours,"ow hepatosteatosis, hepatomegaly, and a 10 mm-sized nod"
+valid_451_a,nodule,left lung lower lobe,left,5.0,lt,both,There is one nodule smaller than 5 mm in the su
+valid_452_a,lymph_node,,bilateral,11.0,exact,ours,Several lymph nodes with a diameter of 11 mm are obser
+valid_453_a,lymph_node,,both,10.0,lt,ours,s with a short axis measuring less than 1 cm in the me
+valid_453_a,other,gallbladder,,22.0,exact,both,"bladder lumen, the largest of which was 22x15mm in size."
+valid_453_a,nodule,left kidney,left,20.0,exact,both,A 2x1.8cm hypodense
+valid_454_a,nodule,lower lobe,both,5.0,exact,ours,"in both lungs, the largest of which was 5 mm in diamet"
+valid_454_a,other,left lung lower lobe,left,7.0,exact,both,here is a pneumocyst with a diameter of 7 mm in the su
+valid_454_b,nodule,upper lobe,left,3.0,exact,ours,"In the left lung, a 3mm diameter"
+valid_454_b,nodule,lung,,4.0,exact,both,ble pulmonary nodule with a diameter of 4mm was obser
+valid_454_b,cyst,left lung lower lobe,left,7.0,exact,both,left lung lower lobe with a diameter of 7 mm.
+valid_454_b,cyst,,left,17.0,exact,ours,A hypodense lesion of 17mm in diamet
+valid_454_b,focal_lesion,left kidney,,17.0,exact,radgenome,hypodense lesion [17mm]
+valid_454_c,nodule,upper lobe,left,3.0,exact,ours,"On the left lung, a 3 mm diameter"
+valid_454_c,nodule,lingula,left,4.0,exact,ours,Subpelvral nodules with a diameter of 4 mm at the le
+valid_454_c,nodule,lingula,left,4.1,exact,ours,left lung inferior lingular segment and 4.1 mm at the lo
+valid_454_c,cyst,,left,17.0,exact,ours,A hypodense lesion of 17 mm in diamet
+valid_454_c,focal_lesion,left kidney,,17.0,exact,radgenome,hypodense lesion [17 mm]
+valid_455_a,other,right kidney,right,6.0,exact,both,There is a 6 mm diameter
+valid_457_a,nodule,thyroid gland,right,7.5,exact,both,"s, and there is a hypodense nodule with 7.5 mm diameter"
+valid_457_a,aorta,,,40.0,exact,ours,"The diameter of the ascending aorta was 40 mm, and the"
+valid_457_a,pulmonary_artery,,,32.0,exact,ours,the diameter of the pulmonary trunk was 32 mm and incre
+valid_457_a,lymph_node,,bilateral,7.0,exact,ours,"hilar regions, the largest of which is 7 mm in diamet"
+valid_457_a,nodule,,,8.0,exact,ours,"odular lesions, the largest of which is 8 mm in diamet"
+valid_457_a,effusion,thoracic cavity,right,50.0,exact,both,A 5 cm thick eff
+valid_457_a,focal_lesion,liver,right,30.0,exact,both,ible with the low-density collection of 20x30 mm is observ
+valid_457_a,lymph_node,,,7.0,exact,ours,"l lymph nodes, the largest of which are 7 mm in diamet"
+valid_457_a,other,,,140.0,exact,ours,Spleen AP diameter measured 140 mm and incre
+valid_457_b,pleural_effusion,pleura,right,60.0,exact,both,leural effusion measuring approximately 60 mm in its th
+valid_457_c,pericardial_effusion,heart tissue,,22.0,max,both,ew pericardial effusion measuring up to 22 mm in thickn
+valid_457_d,pericardial_effusion,,,4.0,max,ours,An effusion reaching 4 mm was obser
+valid_457_d,pericardial_effusion,,,11.0,exact,ours,was observed in the pericardial space (11 mm in the pr
+valid_457_d,lymph_node,right upper,right,9.2,exact,ours,reach pathological dimensions measuring 9.2 mm in their
+valid_457_d,nodule,lower lobe,right,22.0,exact,ours,A 22x10 mm cavitary
+valid_459_a,pleural_effusion,pleura,right,20.0,exact,both,Effusion was observed to a depth of 20 mm in the ri
+valid_460_a,lymph_node,,,7.0,max,ours,nodes with a short axis measuring up to 7 mm are obser
+valid_462_a,nodule,middle lobe,both,3.4,exact,ours,"ng parenchyma, the largest of which was 3.4 mm in diamet"
+valid_464_a,nodule,left lung,left,6.0,exact,both,A superposed 6x3 mm intrapulm
+valid_467_a,nodule,right lung lower lobe,right,3.0,exact,both,nodule with a nonspecific appearance of 3 mm in diamet
+valid_468_a,nodule,right lung lower lobe,right,3.0,exact,both,A 3 mm diameter
+valid_468_a,nodule,upper lobe,left,3.0,exact,ours,A 3 mm nodule is
+valid_468_a,nodule,pleura,left,8.0,exact,both,A subpleural nodule of approximately 8x6 mm is observ
+valid_469_a,aorta,,,33.0,exact,ours,Arch aortic calibration is 33 mm.
+valid_469_a,pulmonary_artery,,,28.0,exact,ours,Pulmonary trunk calibration is 28 mm and above
+valid_471_a,lymph_node,,,8.0,exact,ours,argest of the described lymph nodes was 8 mm.
+valid_475_a,pleural_effusion,,right,29.0,exact,ours,Pleural effusion with a thickness of 29 mm on the ri
+valid_475_a,pleural_effusion,,right,10.0,exact,ours,h a thickness of 29 mm on the right and 10 mm on the le
+valid_475_e,pleural_effusion,,both,20.0,exact,ours,"both hemithorax, reaching a diameter of 20 mm at its wi"
+valid_475_e,pleural_effusion,,both,11.0,exact,ours,mm at its widest point on the right and 11 mm at its wi
+valid_477_a,nodule,pleura,right,4.0,exact,both,A calcific nodule with a diameter of 4 mm is observ
+valid_477_a,nodule,left adrenal gland,left,10.0,exact,both,lar appearance with a diameter of about 10 mm at the le
+valid_480_a,other,,,165.0,exact,ours,The liver measured 165 mm in the lo
+valid_482_a,focal_lesion,,left,15.0,exact,ours,rical density increase of approximately 15 mm is observ
+valid_482_a,nodule,upper lobe,right,9.4,exact,ours,"ground glass area around it, measuring 9.4 mm in the lo"
+valid_482_a,aorta,heart ascending aorta,,40.0,exact,both,The ascending aorta is measured 40 mm in anteri
+valid_482_b,aorta,,,41.0,exact,ours,"The ascending aortic diameter is 41 mm, and the"
+valid_482_b,aorta,,,33.0,exact,ours,"m, and the descending aorta diameter is 33 mm, larger t"
+valid_482_b,nodule,upper lobe,right,9.0,exact,ours,A semisolid nodule measuring 9x7 mm in the pr
+valid_482_b,nodule,upper lobe,right,11.0,exact,ours,e right lung upper lobe was measured as 11x7 mm in the cu
+valid_482_c,nodule,right lung upper lobe,right,10.0,max,both,A semisolid nodule measuring up to 10 mm is observ
+valid_482_d,aorta,heart ascending aorta,,42.0,exact,both,The diameter of the ascending aorta is 42 mm and shows
+valid_482_d,nodule,right lung upper lobe,right,8.0,exact,both,A parenchymal nodule with a diameter of 8 mm was obser
+valid_482_d,pleural_effusion,pleura,left,12.0,exact,both,A free pleural effusion measuring 12 mm in thickn
+valid_482_d,nodule,spleen,,15.0,exact,both,dense nodular lesion with a diameter of 15 mm was obser
+valid_482_d,other,mediastinal tissue,,42.0,exact,radgenome,fusiform dilatation [42 mm]
+valid_482_e,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta is 39 mm and ectat
+valid_482_g,nodule,pleura,right,9.0,exact,both,right lung and its size was measured as 9 mm.
+valid_482_h,pleural_effusion,pleura,,30.0,exact,both,emerged free pleural effusion measuring 3 cm in thickn
+valid_483_a,nodule,right lung lower lobe,right,3.9,exact,both,Parenchymal nodules with a diameter of 3.9 mm were obse
+valid_483_a,cyst,,both,15.0,exact,ours,ic hypodense lesions with a diameter of 1.5 cm were obse
+valid_483_a,focal_lesion,liver,,15.0,exact,radgenome,nonspecific hypodense lesions [1.5 cm]
+valid_486_a,other,,left,1.5,exact,ours,Its diameter was measured 1.5 mm in its mo
+valid_486_a,cyst,left kidney,left,110.0,exact,both,There is a cyst of 11 cm in diamet
+valid_487_a,aorta,heart ascending aorta,,40.0,exact,both,"ior diameter of the ascending aorta was 40 mm, which wa"
+valid_487_b,aorta,heart ascending aorta,,40.0,exact,both,"ior diameter of the ascending aorta was 40 mm, which wa"
+valid_489_a,opacity,lung upper lobe,right,5.0,exact,both,ground glass opacity with a diameter of 5 mm is observ
+valid_489_a,other,right kidney,right,11.0,exact,both,A calculi image of 11 mm in diamet
+valid_492_a,pulmonary_artery,,,32.0,exact,ours,The diameter of the pulmonary trunk was 32 mm and incre
+valid_492_a,lymph_node,,,5.0,lt,ours,odes with a short diameter of less than 5 mm are obser
+valid_492_a,nodule,left lung lower lobe,both,8.5,exact,both,"in both lungs, the largest of which is 8.5x7 mm in the po"
+valid_492_a,nodule,,right,20.0,exact,ours,There is a 2 cm diameter
+valid_492_b,aorta,aorta,,42.0,exact,both,The ascending aorta measures 42 mm and is wi
+valid_492_b,nodule,lower lobe,both,8.0,exact,ours,There are several 8 mm nonspecif
+valid_493_a,aorta,aorta,,30.0,exact,both,"aortic arch calibration was measured as 30 mm, slightly"
+valid_493_a,lymph_node,right upper,right,29.0,exact,ours,per paratracheal area and approximately 29x23 mm in size.
+valid_493_a,lymph_node,,both,20.0,exact,ours,"re lymph nodes, the largest of which is 20x18 mm and obser"
+valid_493_a,nodule,lung,both,30.0,exact,both,"ed in both lungs, the largest measuring 30x25 mm at the po"
+valid_493_a,pleural_effusion,pleura,right,18.0,exact,both,leural effusion measuring approximately 18 mm in the th
+valid_493_b,pericardial_effusion,heart,,28.0,exact,both,slightly increased and its diameter is 28 mm at its wi
+valid_493_b,pleural_effusion,pleura,right,35.0,exact,both,"increased slightly, and it was measured 35 mm at its wi"
+valid_494_a,focal_lesion,,,13.0,exact,ours,"inal organs included in the sections, a 13 mm hypodense"
+valid_497_a,cyst,,,16.0,exact,ours,"In liver segment 4B, a 16x11 mm nonspecif"
+valid_497_a,focal_lesion,gallbladder,,16.0,exact,radgenome,nonspecific hypodense lesion [16x11 mm]
+valid_498_a,other,,,5.5,exact,ours,an accessory spleen with a diameter of 5.5 mm was obser
+valid_500_a,aorta,heart ascending aorta,,39.0,exact,both,"The diameter of the ascending aorta is 39 mm, which is"
+valid_500_a,pulmonary_artery,,,33.0,exact,ours,Pulmonary artery diameter is 33 mm and incre
+valid_500_a,lymph_node,,both,10.0,lt,ours,ith a short axis diameter not exceeding 1 cm were obse
+valid_500_a,other,mediastinal tissue,right,13.0,exact,both,There is one LAP with a diameter of 13 mm in the lo
+valid_500_b,aorta,,,32.0,exact,ours,"Arch aortic calibration is 32mm, slightly"
+valid_500_b,pulmonary_artery,,right,28.0,exact,ours,"The right pulmonary artery was 28mm, and the"
+valid_500_b,pulmonary_artery,,right,31.0,exact,ours,"y was 28mm, and the pulmonary trunk was 31mm, and it w"
+valid_500_b,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm in the me
+valid_500_b,focal_lesion,,,3.0,exact,ours,lculus with a diameter of approximately 3 mm is observ
+valid_500_b,other,liver,,3.0,exact,radgenome,calculus [3 mm]
+valid_500_c,aorta,heart ascending aorta,,40.0,exact,both,"The diameter of the ascending aorta is 40 mm, which is"
+valid_500_c,pulmonary_artery,,right,30.0,exact,ours,"Pulmonary artery diameter increased by 30 mm, and righ"
+valid_500_c,pulmonary_artery,,right,27.0,exact,ours,"ry artery diameters increased by 28 and 27 mm, respecti"
+valid_500_c,nodule,lower lobe,right,16.0,exact,ours,A nodular lesion of approximately 16x10 mm was obser
+valid_500_d,aorta,,right,40.0,exact,ours,"The ascending aorta was 40mm, the pulm"
+valid_500_d,pulmonary_artery,,right,30.0,exact,ours,"40mm, the pulmonary artery diameter was 30mm, the righ"
+valid_500_d,pulmonary_artery,,right,28.0,exact,ours,"the right pulmonary artery diameter was 28mm, and the"
+valid_500_d,pulmonary_artery,,right,27.0,exact,ours,the left pulmonary artery diameter was 27mm and incre
+valid_501_a,mass,,left,30.0,exact,ours,There is a mass measuring approximately 30 mm in diamet
+valid_502_a,focal_lesion,right breast,right,8.0,exact,both,well-circumscribed hypodense lesion of 8 mm in diamet
+valid_502_a,nodule,right lung upper lobe,right,5.5,exact,both,parenchymal nodules with a diameter of 5.5 mm were obse
+valid_502_a,focal_lesion,right adrenal gland,right,19.0,exact,both,"ons included in the examination area, a 19x14 mm hypodense"
+valid_505_a,mass,left adrenal gland,left,17.0,exact,both,is a solid mass measuring approximately 17 mm in diamet
+valid_506_a,lymph_node,,bilateral,21.0,exact,ours,"lmonary sizes, the largest of which was 21x11 mm."
+valid_506_a,effusion,thoracic cavity,right,20.0,max,both,Effusion reaching 2 cm in the th
+valid_506_a,nodule,pleura,both,4.0,lt,both,onspecific subpleural nodules less than 4 mm in diamet
+valid_506_a,focal_lesion,liver,,14.0,exact,both,A 14x9 mm hypodense
+valid_506_a,other,right adrenal gland,right,9.0,exact,both,A 9 mm diameter
+valid_507_a,focal_lesion,,,11.0,exact,ours,A hypodense lesion of 11 mm in diamet
+valid_508_a,nodule,pleura,right,2.0,exact,both,A subpleural 2 mm nonspecif
+valid_509_b,aorta,aorta,,36.0,exact,both,he ascending aorta is slightly ectatic (36 mm).
+valid_511_a,aorta,,,41.0,exact,ours,"The ascending aorta calibration is 41 mm, slightly"
+valid_511_a,aorta,,,30.0,exact,ours,"The aortic arch calibration is 30 mm, slightly"
+valid_511_a,nodule,spleen,,22.0,exact,both,"spleen with a diameter of approximately 22 mm, and the"
+valid_512_a,aorta,,,34.0,exact,ours,ures at the level of the aortic arch is 34 mm.
+valid_512_a,lymph_node,,right,12.0,exact,ours,"ar level, a lymph node of approximately 12x10 mm is observ"
+valid_515_a,aorta,heart ascending aorta,,40.0,exact,both,with an anterior-posterior diameter of 40 mm.
+valid_515_a,nodule,pleura,right,6.0,exact,both,", subpleural nodules with a diameter of 6 mm were obse"
+valid_515_a,nodule,,both,18.7,exact,ours,nodular lesion areas with a diameter of 18.7 mm were obse
+valid_515_a,nodule,,both,18.7,exact,ours,of the right kidney with a diameter of 18.7 mm (cyst?).
+valid_517_a,nodule,left adrenal gland,left,17.0,exact,both,"l sections within the image, there is a 17x13 mm low-densi"
+valid_519_a,aorta,aorta,,33.0,exact,both,Arch aortic calibration is 33 mm.
+valid_520_a,lymph_node,,,10.0,exact,ours,lymph node with a short axis measuring 10 mm in the pr
+valid_521_a,focal_lesion,,,15.0,exact,ours,"l sections, there is a stone density of 15 mm in the ga"
+valid_531_a,nodule,lingula,left,4.0,exact,ours,A 4 mm diameter
+valid_532_a,nodule,right kidney,right,5.3,exact,both,nodular lesion area with a diameter of 5.3 mm was obser
+valid_535_a,nodule,left lung lower lobe,left,8.0,exact,both,e of the left lung and is approximately 6x8 mm in size.
+valid_535_b,nodule,pleura,both,6.0,exact,both,"In both lungs, 6 mm in size s"
+valid_535_c,aorta,aorta,,29.0,exact,both,The aortic arch calibration is 29 mm larger th
+valid_535_c,nodule,right lung upper lobe,right,5.0,exact,both,A calcific nodule of approximately 5x3 mm is observ
+valid_535_c,nodule,,,4.0,exact,ours,There is also a 4x3 mm calcific
+valid_535_c,nodule,left lung upper lobe,,3.0,exact,both,A nodule with a diameter of 3 mm is observ
+valid_535_c,nodule,upper lobe,left,3.0,exact,ours,A 3 mm diameter
+valid_535_c,nodule,,,3.0,exact,ours,"y, there is a nodule with a diameter of 3 mm."
+valid_535_c,nodule,,,2.0,exact,ours,There is a 2 mm diameter
+valid_535_c,nodule,lower lobe,left,3.0,exact,ours,A stable subpleural 3 mm diameter
+valid_535_c,nodule,pleura,left,7.0,exact,both,There is a stable subpleural 7x5 mm nodule at
+valid_535_c,nodule,lingula,,3.0,exact,ours,A stable nodule with a diameter of 3 mm is observ
+valid_536_a,cyst,,right,24.0,exact,ours,ing in fluid attenuation with a size of 24 mm in the po
+valid_538_a,mass,left lung upper lobe,,100.0,exact,both,esion with irregular contours measuring 10x8.6 cm was obser
+valid_538_a,nodule,lower lobe,right,29.0,exact,ours,as the primary mass with a diameter of 28x29 mm on the ri
+valid_538_a,nodule,lower lobe,right,16.0,exact,ours,"he right, the largest on the right, and 16 mm in the su"
+valid_538_a,lymph_node,left upper,left,38.0,exact,ours,cally sized lymphadenopathies measuring 38 mm in the sh
+valid_538_a,lymph_node,right upper,right,10.0,max,ours,"Apart from this, lymph nodes reaching 10 mm in the ri"
+valid_538_a,aorta,heart ascending aorta,,40.0,exact,both,Anteroposterior diameter of 40 mm in the as
+valid_538_a,pericardial_effusion,heart tissue,,10.0,max,both,Pericardial effusion reaching 1 cm in the pe
+valid_538_b,mass,left scapula,left,90.0,exact,both,"er the skin, was measured approximately 9 cm."
+valid_538_b,mass,,,18.0,exact,ours,are 2 newly developing mass lesions of 18 mm and 15 mm
+valid_538_b,mass,,,15.0,exact,ours,ly developing mass lesions of 18 mm and 15 mm in diamet
+valid_538_b,lymph_node,left lower,left,32.0,exact,ours,left lower paratracheal lymph node was 32 mm.
+valid_538_b,other,,,35.0,exact,ours,"In the previous examination, it was 35 mm in size a"
+valid_538_c,lymph_node,left lower,left,32.0,exact,ours,le lymphadenopathy with a short axis of 32 mm in the le
+valid_539_a,lymph_node,,,6.0,lt,ours,mph nodes with short axes not exceeding 6 mm are obser
+valid_541_a,pleural_effusion,pleura,both,8.0,max,both,"spaces, there is minimal effusion up to 8 mm in depth"
+valid_542_a,nodule,right upper,right,10.0,lt,ours,es with partial calcification less than 1 cm in diamet
+valid_542_a,aorta,,,41.0,exact,ours,e AP diameter of the ascending aorta is 4.1 cm and wider
+valid_542_a,pulmonary_artery,pulmonary artery,,31.0,exact,both,Pulmonary artery diameter is 3.1 cm and wider
+valid_543_a,focal_lesion,,,23.0,exact,ours,ypodense lesion measuring approximately 23 mm in diamet
+valid_544_a,lymph_node,right upper,right,5.0,lt,ours,ratracheal narrow lymph nodes less than 5 mm in diamet
+valid_544_a,aorta,,,30.0,exact,ours,AP diameter of the descending aorta is 3 cm.
+valid_547_a,aorta,heart ascending aorta,,46.0,exact,both,cending aorta diameter has increased by 46 mm.
+valid_548_a,lymph_node,,,10.0,max,ours,"al, pretracheal short diameter reaching 1 cm, are obse"
+valid_548_a,pleural_effusion,,left,10.0,max,ours,Pleural effusion reaching 1 cm in the le
+valid_548_a,pleural_effusion,,left,7.0,exact,ours,eaching 1 cm in the left hemithorax and 7 mm in the ri
+valid_550_a,focal_lesion,,right,15.0,exact,ours,solid density lesion with a diameter of 1.5 cm with exop
+valid_554_a,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm are obser
+valid_554_a,pleural_effusion,pleura,both,20.0,exact,both,Pleural effusion reaching approximately 2 cm in thickn
+valid_555_a,nodule,pleura,right,5.0,exact,both,A 5 mm subpleura
+valid_555_a,nodule,,left,17.0,exact,ours,"adrenal gland, a nodule with a size of 17 mm with fat"
+valid_556_a,lymph_node,,,3.0,exact,ours,are several small lymph nodes measuring 3 mm in short
+valid_556_a,other,,right,4.0,exact,ours,A 4 mm hyperdens
+valid_559_a,aorta,aorta,,37.0,exact,both,"the diameter of the ascending aorta is 37 mm, above no"
+valid_559_a,pulmonary_artery,,,37.0,exact,ours,The diameter of the pulmonary trunk is 37 mm at the up
+valid_559_a,lymph_node,,,15.0,exact,ours,"ed lymph node, the largest of which was 1.5 cm in the sh"
+valid_559_a,lymph_node,,,10.0,lt,ours,t axes of the lymph nodes are less than 1 cm.
+valid_559_a,nodule,lower lobe,both,9.0,exact,ours,"eft lung lower lobe, with a diameter of 9 mm on the ma"
+valid_559_a,mass,liver,both,50.0,exact,both,"ith metastasis, the largest of which is 5 cm in diamet"
+valid_559_a,lymph_node,,,15.0,exact,ours,"thocaval area, the largest of which was 15mm in the lo"
+valid_560_a,lymph_node,right lower,bilateral,7.0,exact,ours,Several lymph nodes with a diameter of 7 mm are obser
+valid_560_a,nodule,lung,both,7.5,exact,both,"le lobe, with a perifissure location of 6x7.5 mm in size."
+valid_560_a,lymph_node,,,5.0,exact,ours,sophageal lymph node with a diameter of 5 mm.
+valid_561_a,nodule,right lung lower lobe,right,3.0,exact,both,A nonspecific nodule with a diameter of 3 mm is observ
+valid_561_a,nodule,upper lobe,left,2.0,exact,ours,A 2 mm diameter
+valid_562_a,other,,,11.0,exact,ours,Accessory spleen with 11 mm diameter
+valid_563_a,nodule,lung lower lobe,,3.0,exact,both,A 3 mm diameter
+valid_565_a,nodule,right lung lower lobe,right,4.0,exact,both,A nodule with a diameter of 4 mm was obser
+valid_565_a,lymph_node,lower lobe,right,3.0,exact,ours,An appearance compatible with a 3 mm diameter
+valid_565_b,nodule,right lung lower lobe,right,4.0,exact,both,A nodule of 4 mm in diamet
+valid_565_b,lymph_node,lower lobe,right,3.0,exact,ours,pulmonary lymph node with a diameter of 3 mm was obser
+valid_566_a,effusion,,left,65.0,exact,ours,Effusion reaching approximately 6.5 cm in the th
+valid_566_b,pleural_effusion,pleura,left,65.0,exact,both,Pleural effusion measuring 6.5 cm in its th
+valid_566_b,pleural_effusion,pleura,right,16.0,exact,both,Pleural effusion measuring 16 mm is observ
+valid_566_b,lymph_node,right upper,right,10.0,lt,ours,ymph nodes with a diameter of less than 1 cm are obser
+valid_567_a,nodule,left lung upper lobe,both,5.0,exact,both,"in both lungs, the largest of which is 5 mm in diamet"
+valid_568_a,nodule,right lung upper lobe,right,2.0,exact,both,nonspecific nodules with a diameter of 2 mm in the po
+valid_568_a,nodule,,,2.0,exact,ours,There is a 2 mm diameter
+valid_569_a,nodule,right lung lower lobe,right,5.0,exact,both,c parenchymal nodule with a diameter of 5 mm was obser
+valid_571_a,aorta,heart ascending aorta,,40.0,exact,both,with an anterior-posterior diameter of 40 mm.
+valid_571_a,aorta,,,26.0,exact,ours,of the descending aorta was measured as 26 mm.
+valid_571_a,nodule,right adrenal gland,right,9.0,exact,both,lesion with a diameter of approximately 9 mm was obser
+valid_571_a,nodule,left kidney,left,24.0,exact,both,dense nodular lesion with a diameter of 24 mm was obser
+valid_572_a,lymph_node,,both,10.0,lt,ours,of both hilar short axis not exceeding 1 cm.
+valid_572_a,consolidation,upper lobe,right,10.0,lt,ours,ded consolidation area of approximately 1 cm accompani
+valid_572_a,nodule,pleura,left,5.0,exact,both,A subpleural 5 mm diameter
+valid_576_a,nodule,right lung lower lobe,right,5.0,exact,both,A 5 mm diameter
+valid_577_a,aorta,heart ascending aorta,,42.0,exact,both,"a, which was selected as suboptimal, is 4.2 cm and it ha"
+valid_577_a,hernia,,,50.0,exact,ours,ic defect was measured as approximately 5 cm.
+valid_577_a,focal_lesion,right adrenal gland,right,30.0,exact,both,ensity with a diameter of approximately 3x2.5 cm is observ
+valid_577_a,other,liver,right,40.0,exact,both,Hypodense areas of approximately 4x4 cm are obser
+valid_577_a,other,abdominal tissue,right,30.0,exact,both,e is an appearance that may belong to a 3 cm diameter
+valid_578_a,nodule,right lung upper lobe,right,2.0,exact,both,2 mm diameter
+valid_578_a,nodule,right lung,right,3.0,exact,both,A nonspecific nodule with a diameter of 3 mm is observ
+valid_578_a,nodule,left lung,left,5.0,exact,both,There is a 5x3 mm nodule wi
+valid_579_a,nodule,lung,right,2.0,exact,both,A 2 mm diameter
+valid_579_a,nodule,upper lobe,left,4.0,exact,ours,There is a 4 mm diameter
+valid_579_a,nodule,lower lobe,left,4.0,exact,ours,"e superior segment of the lower lobe, a 4 mm diameter"
+valid_579_a,nodule,left lung upper lobe,left,5.0,exact,both,There is a 5 mm diameter
+valid_580_a,focal_lesion,abdominal tissue,,45.0,exact,both,on of hypodense fluid density measuring 45 mm in diamet
+valid_581_a,aorta,heart ascending aorta,,55.0,exact,both,The diameter of the ascending aorta is 55 mm and there
+valid_581_a,lymph_node,right upper,right,10.0,max,ours,ed lymph nodes with short axes reaching 1 cm are prese
+valid_582_a,aorta,aorta,,32.0,exact,both,The aortic arch calibration is 32 mm wider tha
+valid_582_a,pulmonary_artery,pulmonary artery,right,28.0,exact,both,The right pulmonary artery is 28 mm above nor
+valid_583_a,other,right kidney,right,3.0,exact,both,There is a stone with a diameter of 3 mm in the mi
+valid_585_a,focal_lesion,liver,left,25.0,exact,both,ypodense lesion measuring approximately 25 mm in diamet
+valid_586_a,aorta,aorta,,45.0,exact,both,ng aorta diameter slightly increased by 45 mm.
+valid_586_a,pleural_effusion,pleura,right,10.0,exact,both,"ion is observed, reaching a diameter of 1 cm."
+valid_589_a,nodule,lower lobe,right,4.0,exact,ours,ic pulmonary nodules with a diameter of 4 mm in the ri
+valid_589_a,nodule,lower lobe,right,3.0,exact,ours,ht lung lower lobe superior segment and 3 mm in diamet
+valid_589_a,nodule,,,12.0,exact,ours,There is a 12 mm diameter
+valid_590_a,lymph_node,,bilateral,7.0,exact,ours,"rinal area and with a short diameter of 7 mm, are obse"
+valid_591_a,pleural_effusion,,left,15.0,max,ours,Pleural effusion reaching 1.5 cm thickness
+valid_591_a,pleural_effusion,,left,5.0,exact,ours,g 1.5 cm thickness in the left lung and 0.5 cm in the le
+valid_592_a,other,heart,,39.0,exact,both,onus is noticeably wider than normal at 39 mm.
+valid_592_a,pericardial_effusion,,,9.0,exact,ours,ed in the pericardial area and measured 9 mm at its de
+valid_592_a,effusion,heart,,9.0,exact,radgenome,effusion [9 mm]
+valid_593_a,aorta,,,37.0,exact,ours,ter of the ascending aorta increased by 37mm.
+valid_593_a,pulmonary_artery,,,30.0,exact,ours,Pulmonary trunk diameter increased to 30mm at the up
+valid_593_a,aorta,,both,13.0,exact,ours,"ns, the largest measuring approximately 13x12mm in the pr"
+valid_593_a,pleural_effusion,pleura,right,18.0,exact,both,", there is a pleural effusion measuring 18 mm in its th"
+valid_593_a,pleural_effusion,pleura,left,8.0,exact,both,ere is a pleural effusion approximately 8 mm deep on t
+valid_593_a,nodule,lung,both,3.0,lt,both,Nonspecific nodules less than 3 mm were obse
+valid_593_a,other,mediastinal tissue,,13.0,exact,radgenome,laps [13x12mm]
+valid_594_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,Pulmonary trunk caliber 30 mm wider tha
+valid_594_a,focal_lesion,right adrenal gland,right,25.0,exact,both,usiform-looking lesion of approximately 25x10 mm in size w
+valid_595_a,lymph_node,,,15.0,exact,ours,arinal area and their short diameter is 15 mm.
+valid_595_a,lymph_node,,,10.0,exact,ours,s of these lymph nodes were measured as 10 mm in the sh
+valid_595_a,other,spleen,,140.0,exact,both,The vertical length of the spleen was 140 mm and was l
+valid_596_a,nodule,lung,both,3.0,lt,both,non-specific nodular lesions less than 3 mm in diamet
+valid_597_a,lymph_node,,,10.0,lt,ours,des with short axes measuring less than 1 cm and not r
+valid_600_a,other,left kidney,left,3.0,exact,both,ogy stones in the gallbladder lumen and 3 mm in size i
+valid_604_a,other,,,11.0,exact,ours,Accessory spleen with 11 mm diameter
+valid_605_a,lymph_node,,,8.5,exact,ours,Lymph nodes measuring 8.5 mm in the sh
+valid_605_a,nodule,right lung upper lobe,right,3.5,exact,both,c parenchymal nodule with a diameter of 3.5 mm was obser
+valid_606_a,focal_lesion,,left,7.0,exact,ours,ic hypodense lesions with a diameter of 7 mm in the me
+valid_606_a,focal_lesion,,left,8.0,exact,ours,the medial segment of the left lobe and 8x7 mm in the an
+valid_608_a,aorta,,,37.5,exact,ours,"ior diameter of the ascending aorta was 37.5 mm, and the"
+valid_608_a,aorta,,,27.7,exact,ours,or diameter of the descending aorta was 27.7 mm.
+valid_608_a,nodule,lung,both,5.0,lt,both,nspecific millimetric nodules less than 5 mm in diamet
+valid_611_b,lymph_node,,,7.0,exact,ours,"ation, lymph nodes with a short axis of 7 mm are obser"
+valid_613_a,other,,,40.0,exact,ours,"nation, it reaches a thickness of about 4 cm at its th"
+valid_613_a,mass,,,95.0,exact,ours,ss lesion with the widest dimensions of 95x85 mm at the le
+valid_613_a,mass,,,200.0,exact,ours,ortic arch and a craniocaudal length of 20 cm is observ
+valid_613_a,nodule,,left,30.0,exact,ours,escribed in the current examination are 30x20 mm (40x30 mm
+valid_613_a,nodule,,left,40.0,exact,ours,n the current examination are 30x20 mm (40x30 mm in the pr
+valid_613_a,lymph_node,,,10.0,lt,ours,mph nodes with short axes not exceeding 1 cm are obser
+valid_614_a,nodule,upper lobe,left,2.0,exact,ours,e nonspecific nodule with a diameter of 2 mm in the up
+valid_614_a,cyst,right kidney,right,18.0,exact,both,"kidney, the largest of which is 23 and 18 mm in diamet"
+valid_615_a,nodule,right lung upper lobe,both,4.5,exact,both,"are observed, the size of which reaches 4.5 mm."
+valid_618_a,lymph_node,right upper,right,10.0,lt,ours,"m, lymph nodes with diameters less than 1 cm located i"
+valid_619_a,lymph_node,,,10.0,lt,ours,"inum with a short diameter of less than 1 cm, oval con"
+valid_622_a,lymph_node,,right,6.7,exact,ours,Calcified lymph nodes measuring 6.7 mm in the sh
+valid_622_a,nodule,,both,5.1,exact,ours,le hyperdense nodular lesions measuring 5.1 mm in diamet
+valid_622_a,nodule,right lung upper lobe,right,3.0,exact,both,c parenchymal nodule with a diameter of 3 mm was obser
+valid_623_a,lymph_node,right upper,right,13.0,max,ours,Lymph nodes with a short axis reaching 13 mm in diamet
+valid_623_a,pleural_effusion,pleura,left,13.0,max,both,Pleural effusion reaching 13 mm in diamet
+valid_624_a,nodule,lower lobe,right,3.9,exact,ours,A parenchymal nodule measuring 3.9 mm (2.1 mm i
+valid_624_a,nodule,lower lobe,right,2.1,exact,ours,A parenchymal nodule measuring 3.9 mm (2.1 mm in the pr
+valid_624_a,nodule,left adrenal gland,left,12.0,exact,both,"tion, nodular lesion with a diameter of 12 mm is observ"
+valid_624_b,nodule,left lung lower lobe,left,9.5,exact,both,"guration, the largest of which measured 9.5x8 mm in the po"
+valid_625_a,nodule,upper lobe,right,25.0,exact,ours,located nodule measuring approximately 25x15 mm was obser
+valid_625_a,nodule,lung,both,5.0,exact,both,", the largest of which is approximately 5 mm in diamet"
+valid_627_a,nodule,lung,,3.0,exact,both,A 3 mm diameter
+valid_627_a,nodule,lung,,2.0,exact,both,There is a 2 mm diameter
+valid_628_a,nodule,left lung upper lobe,both,4.0,exact,both,Calcific nodules with a diameter of 4 mm were obse
+valid_630_a,aorta,aorta,,30.0,exact,both,Calibration of the aortic arch is 30 mm wider tha
+valid_630_a,other,,,15.0,exact,ours,"sured in the subcarinal area, measuring 15x9 mm."
+valid_631_a,aorta,heart ascending aorta,,37.0,exact,both,with an anterior-posterior diameter of 37 mm.
+valid_631_a,focal_lesion,liver,right,25.0,exact,both,"he sections, a hypodense lesion area of 25x12 mm in diamet"
+valid_634_a,lymph_node,,,10.0,lt,ours,There are short lymph nodes less than 1 cm in diamet
+valid_634_a,lymph_node,,,7.0,exact,ours,described lymph nodes was approximately 7 mm.
+valid_635_a,pericardial_effusion,,,9.0,max,ours,Effusion reaching 9 mm thickness
+valid_635_a,effusion,,both,22.0,max,ours,"s observed in both hemithorax, reaching 2.2 cm in the de"
+valid_635_a,effusion,,both,21.0,exact,ours,cm in the deepest part on the right and 2.1 cm in the de
+valid_635_a,effusion,heart,,9.0,max,radgenome,effusion [9 mm]
+valid_636_a,other,,,38.0,exact,ours,"Pulmonary conus calibration is 38 mm, wider th"
+valid_636_b,pulmonary_artery,pulmonary artery,,37.0,exact,both,ameter of the main pulmonary artery was 37 mm and showe
+valid_636_b,lymph_node,,,7.0,exact,ours,"area, lymph nodes with a short axis of 7 mm are obser"
+valid_636_b,pleural_effusion,,right,11.0,exact,ours,ee pleural effusion with a thickness of 11 mm on the ri
+valid_636_b,pleural_effusion,,right,4.0,exact,ours,h a thickness of 11 mm on the right and 4 mm on the le
+valid_637_a,nodule,left lung lower lobe,both,3.5,exact,both,"in millimetric dimensions, measured at 3.5 mm in size,"
+valid_639_a,nodule,left lung upper lobe,left,3.0,max,both,Small nodules measuring up to 3 mm are obser
+valid_640_a,lymph_node,,bilateral,5.0,lt,ours,ions with a short diameter of less than 5 mm.
+valid_640_a,nodule,left lung lower lobe,both,6.0,exact,both,There are several nodules measuring 3.5x6 mm in both l
+valid_641_a,lymph_node,,right,27.0,max,ours,onglomerate lymph nodes measuring up to 27x17 mm are obser
+valid_643_a,lymph_node,,right,13.0,exact,ours,"wo lymph nodes, the largest of which is 13x10 mm in size,"
+valid_643_a,nodule,right lung upper lobe,right,5.0,exact,both,"s background, a nodule of approximately 5x3 mm in size i"
+valid_643_b,lymph_node,,,10.0,lt,ours,ph nodes with a short axis smaller than 1 cm were obse
+valid_643_b,nodule,right lung upper lobe,right,5.7,exact,both,Two parenchymal nodules measuring 5.7 mm in diamet
+valid_644_a,nodule,lung,both,4.5,exact,both,"l nodules, the largest of which reached 4.5 mm in diamet"
+valid_645_a,cyst,lung,both,10.0,exact,both,"everal air cysts, the largest measuring 1 cm in diamet"
+valid_645_b,cyst,lung,both,10.0,exact,both,"everal air cysts, the largest measuring 1 cm in diamet"
+valid_645_c,nodule,bronchie,both,10.0,exact,both,"oximal trachea, the largest of which is 10x5.5 mm, projecti"
+valid_645_c,nodule,right lung upper lobe,right,2.0,exact,both,e is a stable nodule with a diameter of 2 mm in the an
+valid_645_c,nodule,spleen,,9.0,exact,both,"n the anterior of the spleen, measuring 9x5 mm, which is"
+valid_646_a,other,liver,right,3.0,exact,both,Calcifications measuring 3 mm in size a
+valid_647_a,aorta,,,40.0,exact,ours,"ior diameter of the ascending aorta was 40 mm, and the"
+valid_647_a,aorta,,,30.0,exact,ours,"or diameter of the descending aorta was 30 mm, which is"
+valid_647_a,other,right kidney,right,2.0,exact,both,"Two calculi, the largest of which was 2 mm in diamet"
+valid_649_a,nodule,left lung lower lobe,both,4.6,exact,both,t lung lower lobe anteromedial segment (4.6 mm).
+valid_650_a,other,right lower,right,15.0,exact,ours,"The shortest diameter was measured 15 mm, the larg"
+valid_650_a,pulmonary_artery,,right,34.0,exact,ours,"ter of the pulmonary trunk increased by 34 mm, the diam"
+valid_650_a,pulmonary_artery,,right,22.0,exact,ours,meter of the left main pulmonary artery 22 mm.
+valid_650_a,lymph_node,,right,6.0,exact,ours,fic lymph node with a short diameter of 6 mm is observ
+valid_650_a,cyst,right kidney,right,10.0,exact,both,A 10 mm diameter
+valid_651_a,nodule,right lung upper lobe,right,5.0,exact,both,d parenchymal nodule with a diameter of 5 mm was obser
+valid_652_a,lymph_node,,bilateral,5.0,max,ours,ph nodes with a short diameter of up to 5 mm were obse
+valid_652_a,nodule,right lung upper lobe,right,4.5,exact,both,nodule with a diameter of approximately 4.5 mm was obser
+valid_653_a,aorta,aorta,,32.0,exact,both,The aortic arch calibration is 32 mm wider tha
+valid_653_a,focal_lesion,,right,55.0,exact,ours,the muscle structures of approximately 55x29 mm.
+valid_655_a,nodule,spleen,,12.0,exact,both,spleen with a diameter of approximately 12 mm.
+valid_658_a,other,,,18.0,exact,ours,Measured 18mm deep at i
+valid_658_a,nodule,pleura,both,6.0,exact,both,"in both lungs, the largest of which is 6x3 mm in size w"
+valid_659_a,aorta,heart ascending aorta,,42.0,exact,both,The ascending aorta measures 42 mm.
+valid_660_a,mass,left lung upper lobe,left,37.0,exact,both,There is a 37 mm long axis
+valid_662_a,lymph_node,right upper,right,12.0,exact,ours,lymph node with a short axis measuring 12 mm in the ri
+valid_662_a,mass,right lung upper lobe,right,64.0,exact,both,lesion with irregular borders measuring 64 mm in long a
+valid_665_a,nodule,lung,left,2.0,exact,both,A superposed 2 mm diameter
+valid_665_a,lymph_node,,left,12.0,exact,ours,"ally calcified, the largest of which is 12x7 mm in size."
+valid_666_a,lymph_node,,bilateral,7.0,exact,ours,ed lymph nodes with a short diameter of 7 mm were obse
+valid_669_a,nodule,lower lobe,left,4.0,exact,ours,2 parenchymal nodules measuring 4 mm in size i
+valid_669_a,nodule,lower lobe,left,4.5,exact,ours,segment of the left lung lower lobe and 4.5 mm in size i
+valid_673_a,lymph_node,,,10.0,exact,ours,"bcarinal level, with short diameters of 10 mm and 9 mm,"
+valid_673_a,lymph_node,,,9.0,exact,ours,"evel, with short diameters of 10 mm and 9 mm, respecti"
+valid_673_a,nodule,left lung lower lobe,left,5.5,exact,both,specific nodule measuring approximately 5.5 mm in diamet
+valid_675_a,pericardial_effusion,,,12.0,exact,ours,cardial effusion reaching a diameter of 12 mm is observ
+valid_675_b,pericardial_effusion,,,14.0,exact,ours,There is an effusion measuring 14 mm in the wi
+valid_675_b,pleural_effusion,,bilateral,35.0,exact,ours,"leaves, free pleural effusion measuring 35 mm in thickn"
+valid_675_b,pleural_effusion,,bilateral,34.0,exact,ours,ing 35 mm in thickness on the right and 34 mm on the le
+valid_675_b,other,,right,23.0,exact,ours,ular hypodense areas with a diameter of 23 mm and 15 mm
+valid_675_b,other,,right,15.0,exact,ours,ense areas with a diameter of 23 mm and 15 mm with irre
+valid_675_b,effusion,heart tissue,,14.0,exact,radgenome,effusion [14 mm]
+valid_675_c,pericardial_effusion,,,14.0,exact,ours,There is an effusion measuring 14 mm in the wi
+valid_675_c,pleural_effusion,,bilateral,59.0,exact,ours,ee pleural effusion with a thickness of 59 mm on the ri
+valid_675_c,pleural_effusion,,bilateral,49.0,exact,ours,h a thickness of 59 mm on the right and 49 mm on the le
+valid_675_c,other,,right,23.0,exact,ours,ular hypodense areas with a diameter of 23 mm and 15 mm
+valid_675_c,other,,right,15.0,exact,ours,ense areas with a diameter of 23 mm and 15 mm with irre
+valid_675_c,effusion,myocardium,,14.0,exact,radgenome,effusion [14 mm]
+valid_676_a,nodule,lower lobe,both,5.0,exact,ours,the largest pleural-based approximately 5x4.5 mm in the lo
+valid_676_a,nodule,lower lobe,both,7.0,exact,ours,l segment on the left and approximately 7x3 mm in size o
+valid_677_a,other,upper lobe,right,5.0,exact,ours,The longest diameter was measured 5 mm in the mi
+valid_678_a,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta measures 39 mm in diamet
+valid_678_a,lymph_node,,,8.0,exact,ours,There are lymph nodes measuring 8 mm in the sh
+valid_678_a,other,,,10.0,exact,ours,"the liver dome localization, there is a 1 cm diameter"
+valid_681_a,nodule,right lung upper lobe,both,5.5,exact,both,parenchymal nodules with a diameter of 5.5 mm were obse
+valid_682_a,nodule,lower lobe,right,8.0,exact,ours,tly irregularly circumscribed nodule of 8 mm in size w
+valid_685_a,lymph_node,,both,10.0,lt,ours,Lymph nodes with short axes below 1 cm that did
+valid_685_a,nodule,pleura,left,15.0,exact,both,A pleural-based nodule measuring 15x11mm was obser
+valid_685_a,nodule,pleura,both,5.7,exact,both,ific pleural nodules with a diameter of 5.7 mm were obse
+valid_687_a,nodule,right lung upper lobe,right,4.0,exact,both,A nodule with a diameter of 4 mm is observ
+valid_687_a,nodule,lower lobe,,4.0,exact,ours,"e, there are nodules with a diameter of 4 mm in the la"
+valid_687_a,nodule,lower lobe,,4.0,exact,ours,o additional nodules with a diameter of 4 mm towards t
+valid_687_a,nodule,upper lobe,left,3.0,exact,ours,There are nodules with a diameter of 3 mm in the ap
+valid_687_a,nodule,upper lobe,left,3.0,exact,ours,segment of the left lung upper lobe and 3 mm in diamet
+valid_690_a,aorta_vessel,,,35.0,exact,ours,level of the pulmonary conus was noted (35 mm).
+valid_690_a,lymph_node,,left,14.0,exact,ours,"e stations, lymphadenopathies measuring 14 mm in diamet"
+valid_690_a,nodule,left lung upper lobe,left,10.0,exact,both,"Two nodules, the largest of which is 10x5 mm in size,"
+valid_690_a,pleural_effusion,,right,113.0,exact,ours,An effusion measuring 113 mm in the de
+valid_690_a,pleural_effusion,,right,22.0,exact,ours,"s in the supine position, and measuring 22 mm in the de"
+valid_690_a,nodule,,left,42.0,exact,ours,scribed nodular lesion of approximately 42x27 mm fat densi
+valid_691_a,pleural_effusion,pleura,right,39.0,exact,both,An effusion measuring 39 mm in size i
+valid_691_a,other,right lower,right,62.0,exact,ours,"obasal segment, measuring approximately 43x62 mm, sitting"
+valid_691_a,focal_lesion,thoracic cavity,,33.0,exact,both,he lesion was measured as approximately 33x23 mm.
+valid_692_a,lymph_node,,bilateral,7.0,exact,ours,There are lymph nodes measuring 7mm on the sh
+valid_693_a,pleural_effusion,pleura,,30.0,exact,both,The pleural effusion measured 30 mm at its th
+valid_693_a,lymph_node,,,13.0,exact,ours,of the largest of these lymph nodes was 13 mm.
+valid_694_a,nodule,liver,,13.0,exact,both,arance with a diameter of approximately 13 mm is observ
+valid_694_b,other,,,5.0,exact,ours,"the breast skin, reaching a diameter of 5 mm, is obser"
+valid_694_b,nodule,right lung lower lobe,right,3.0,exact,both,eral nonspecific nodules with a size of 3 mm were obse
+valid_695_a,lymph_node,,bilateral,6.0,exact,ours,"some of which have a short diameter of 6 mm, are obse"
+valid_695_a,lymph_node,,right,6.0,exact,ours,"al lymph nodes, the largest of which is 6 mm in diamet"
+valid_698_a,nodule,lung,both,5.0,lt,both,nonspecific pulmonary nodules less than 5 mm in diamet
+valid_699_a,pleural_effusion,pleura,right,90.0,exact,both,nt was lying down and was approximately 9 cm at the le
+valid_701_a,lymph_node,,both,12.0,max,ours,nodes with a short axis measuring up to 12 mm in both a
+valid_704_a,nodule,pleura,both,6.2,exact,both,"ungs, parenchymal-subpleural nodules of 6.2x5.1 mm in size w"
+valid_704_a,nodule,right lung upper lobe,right,8.0,exact,both,rcumscribed semi-solid nodule measuring 7.8x8 mm was obser
+valid_705_a,aorta,,,38.0,exact,ours,The aortic arch calibration is 38 mm.
+valid_707_a,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta measures 39 mm in diamet
+valid_707_a,pleural_effusion,pleura,left,18.0,exact,both,Pleural effusion measuring 18 mm in thickn
+valid_707_a,cyst,,right,17.0,exact,ours,A hypodense lesion with a diameter of 17 mm was obser
+valid_707_a,focal_lesion,liver,,17.0,exact,radgenome,hypodense lesion [17 mm]
+valid_709_a,lymph_node,right upper,right,17.0,exact,ours,"lymph nodes, the largest of which were 17x12 mm in size,"
+valid_710_a,nodule,right lung lower lobe,both,4.0,exact,both,"ific nodules of millimetric dimensions, 4 mm in diamet"
+valid_711_a,aorta,,,36.0,exact,ours,The ascending aorta measures 36 mm in diamet
+valid_711_a,lymph_node,,,7.0,exact,ours,Lymph nodes measuring 7 mm in the sh
+valid_711_a,nodule,upper lobe,both,6.0,exact,ours,-specific parenchymal nodules measuring 6 mm in diamet
+valid_712_a,other,,,11.0,exact,ours,Accessory spleen with 11 mm diameter
+valid_713_a,nodule,right lung,right,3.5,exact,both,A 3.5 mm diameter
+valid_713_b,nodule,right lung,right,3.5,exact,both,A 3.5 mm diameter
+valid_713_c,nodule,right lung,right,3.5,exact,both,imetric nonspecific parenchymal nodule (3.5 mm) was obse
+valid_715_a,nodule,pleura,left,3.0,exact,both,A nonspecific nodule with a diameter of 3 mm is observ
+valid_717_a,nodule,,both,20.0,exact,ours,"s are observed, the largest of which is 2 cm in diamet"
+valid_717_a,lymph_node,,right,26.0,exact,ours,"e stations, lymphadenopathies measuring 26 mm in size a"
+valid_717_b,lymph_node,thoracic cavity,right,24.0,exact,both,with a short diameter of approximately 24 mm.
+valid_717_c,lymph_node,,,42.0,exact,ours,arinal level and measured approximately 42x28 mm.
+valid_717_c,focal_lesion,left lung lower lobe,left,13.0,exact,both,he largest of which reach approximately 13 mm in the po
+valid_717_c,cyst,,left,20.0,exact,ours,ypodense appearances with a diameter of 2 cm were obse
+valid_717_c,other,left kidney,,20.0,exact,radgenome,hypodense appearances [2 cm]
+valid_718_a,aorta,heart ascending aorta,,41.0,exact,both,The ascending aorta measures 41 mm in diamet
+valid_718_a,cyst,mediastinal tissue,,43.0,exact,both,l-circumscribed cystic lesion measuring 43x40 mm was obser
+valid_718_a,pleural_effusion,,right,90.0,max,ours,despread free pleural effusion reaching 9 cm in its th
+valid_718_a,lymph_node,abdominal tissue,right,15.0,exact,both,"on, the short axis of the largest being 15 mm."
+valid_720_a,nodule,upper lobe,right,3.0,exact,ours,A small nodule of 3 mm in size w
+valid_722_a,aorta,aorta,,42.0,exact,both,The diameter of the ascending aorta was 42 mm and showe
+valid_722_b,aorta,aorta,,37.0,exact,both,aortic arch calibration was measured as 37 mm and was w
+valid_723_a,lymph_node,,,10.0,lt,ours,short axis of the largest not exceeding 1 cm.
+valid_724_a,other,spleen,,138.0,exact,both,Spleen measured 138 mm in K.C ax
+valid_725_a,focal_lesion,upper lobe,right,105.0,exact,ours,"posterobasal segment, the long axis is 105 mm in the ax"
+valid_725_a,focal_lesion,upper lobe,right,98.0,exact,ours,"g axis is 105 mm in the axial sections, 98 mm (target 1"
+valid_725_a,focal_lesion,upper lobe,right,100.0,exact,ours,obe posterobasal-laterobasal segment is 100 mm in the cu
+valid_725_a,other,,,80.0,exact,ours,It was measured as 80 mm in PET CT
+valid_725_a,lymph_node,,,10.0,lt,ours,"us, with a short diameter not exceeding 1 cm."
+valid_728_a,aorta,aorta,,44.0,exact,both,The ascending aorta measures 44 mm in anteri
+valid_729_a,other,,,15.0,exact,ours,An accessory spleen with a diameter of 1.5 cm was obser
+valid_730_a,lymph_node,,,7.0,exact,ours,ved: the short muscle of the largest is 7 mm in millim
+valid_732_a,effusion,,right,78.0,exact,ours,There are effusions of 78 mm on the ri
+valid_732_a,effusion,,right,65.0,exact,ours,are effusions of 78 mm on the right and 65 mm on the le
+valid_736_a,pulmonary_artery,,both,33.0,exact,ours,d both pulmonary arteries were measured 33 mm and 28 mm
+valid_736_a,pulmonary_artery,,both,28.0,exact,ours,"monary arteries were measured 33 mm and 28 mm, respecti"
+valid_736_a,pulmonary_artery,,,36.0,exact,ours,"scribed, benign cystic lesion measuring 27x23x36 mm was obser"
+valid_736_a,nodule,pleura,right,14.0,exact,both,"In addition, a 14x10 mm subpleura"
+valid_736_a,nodule,,left,29.0,exact,ours,nodular mass lesion with dimensions of 29x24mm and a den
+valid_737_a,focal_lesion,liver,,41.0,exact,both,"hich was at segment 4A level, measuring 41x36 mm in size."
+valid_738_a,lymph_node,,left,12.0,max,ours,d lymph node with a short axis reaching 12 mm is seen i
+valid_738_a,nodule,upper lobe,left,26.0,exact,ours,e bronchial tree with an AP diameter of 26x26 mm at its wi
+valid_738_a,nodule,upper lobe,left,46.0,exact,ours,"est point and a length of approximately 46 mm, which su"
+valid_738_a,nodule,right lower,both,14.0,exact,ours,"in both lungs, the largest of which is 14 mm in the po"
+valid_738_a,nodule,right lower,both,5.0,exact,ours,"al right lower lobe, and the others are 5 mm or less."
+valid_738_a,nodule,left adrenal gland,left,24.0,exact,both,"nation, a nodular lesion with a size of 24 mm is observ"
+valid_739_a,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 10 mm in the me
+valid_740_a,aorta,,,46.0,exact,ours,"The ascending aorta is 46 mm, the desc"
+valid_740_a,aorta,,,36.0,exact,ours,"ng aorta is 46 mm, the descending aorta 36 mm wider tha"
+valid_740_a,aorta,aorta,,32.0,exact,both,"The aortic arch calibration is 32 mm, wider th"
+valid_740_a,pulmonary_artery,,right,29.0,exact,ours,"Right pulmonary artery calibration is 29 mm, left pul"
+valid_740_a,pulmonary_artery,,right,28.0,exact,ours,"m, left pulmonary artery calibration is 28 mm, wider th"
+valid_740_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,"Pulmonary trunk calibration is 30 mm, wider th"
+valid_740_a,nodule,lower lobe,left,5.0,exact,ours,There is a parenchymal band and a 5 mm diameter
+valid_741_a,nodule,pleura,right,4.0,exact,both,nodule with a diameter of approximately 4 mm is observ
+valid_741_b,nodule,pleura,right,4.0,exact,both,uela calcific nodule with a diameter of 4 mm is observ
+valid_743_a,aorta_vessel,upper lobe,right,24.0,exact,ours,al necrotic appearance of approximately 24x23 mm surroundi
+valid_743_a,mass,right lung,right,25.0,exact,both,There is a 25x21 mm spiculate
+valid_743_a,nodule,left lung,left,13.0,exact,both,"d at the apex, the larger one measuring 13x11 mm."
+valid_743_a,nodule,lower lobe,left,14.0,exact,ours,uperior lower lobe of the left lung was 14 mm in the cu
+valid_743_a,nodule,lower lobe,left,12.0,exact,ours,as 14 mm in the current examination and 12 mm in the pr
+valid_743_a,focal_lesion,upper lobe,right,14.0,exact,ours,"t examination, a soft tissue density of 14x7 mm located i"
+valid_743_a,focal_lesion,,right,45.0,exact,ours,"current examination, its long axis was 45 mm, while it"
+valid_743_a,focal_lesion,,right,29.0,exact,ours,"is was 45 mm, while it was increased by 29 mm in the pr"
+valid_743_a,mass,thoracic vertebrae 10 (t10),,57.0,exact,both,"the posterior paravertebral muscles, a 57x40 mm mass lesi"
+valid_743_a,focal_lesion,right lung upper lobe,,24.0,exact,radgenome,soft tissue lesion [24x23 mm]
+valid_744_a,focal_lesion,,,10.0,exact,ours,"included in the sections, a splenul of 10 mm in size i"
+valid_744_a,other,spleen,,10.0,exact,radgenome,splenul [10 mm]
+valid_745_a,lymph_node,,,8.0,max,ours,short axis lymph nodes measuring up to 8 mm in the me
+valid_745_a,other,left kidney,left,4.0,exact,both,There is a 4 mm calculus
+valid_746_a,nodule,right lung,right,3.0,lt,both,ere are 2 nonspecific nodules less than 3 mm in the ri
+valid_747_a,lymph_node,,,28.0,exact,ours,arinal region and its short diameter is 28 mm.
+valid_749_a,aorta,aorta,,30.0,exact,both,"uctures, the aortic arch calibration is 30 mm."
+valid_750_a,aorta,heart ascending aorta,,44.0,exact,both,The diameter of the ascending aorta was 44 mm at its wi
+valid_750_a,focal_lesion,,,13.0,exact,ours,re hypodense lesions with a diameter of 13 mm at the le
+valid_750_a,focal_lesion,,,11.0,exact,ours,mm at the level of liver segment 8 and 11 mm at the le
+valid_753_a,nodule,pleura,right,3.0,exact,both,A subpleural 3 mm diameter
+valid_753_a,nodule,lower lobe,right,5.0,exact,ours,A subpleural 5x3 mm diameter
+valid_753_a,nodule,pleura,left,4.0,exact,both,A subpleural nodule with a diameter of 4 mm is observ
+valid_754_a,other,spleen,,154.0,exact,both,The spleen has increased in size (154 mm).
+valid_756_a,nodule,pleura,left,1.0,exact,both,There is a subpleural 1 mm diameter
+valid_757_a,aorta,,,43.0,exact,ours,"ior diameter of the ascending aorta was 43 mm, and the"
+valid_757_a,aorta,,,32.0,exact,ours,"or diameter of the descending aorta was 32 mm, larger t"
+valid_757_a,lymph_node,lower lobe,right,14.5,exact,ours,A linear density increase of 14.5x5 mm was obser
+valid_758_a,cyst,,left,9.0,exact,ours,"A hypodense finding of 9 mm in size,"
+valid_761_a,lymph_node,,,8.0,exact,ours,"acheal area, with the largest measuring 8x6 mm in the pr"
+valid_761_a,nodule,right lung,right,4.0,exact,both,nodule with a diameter of approximately 4 mm is observ
+valid_764_a,lymph_node,,,11.0,max,ours,short axis lymph nodes measuring up to 11 mm in the ca
+valid_767_a,lymph_node,,bilateral,6.0,exact,ours,"hilar regions, the largest of which is 6 mm in diamet"
+valid_768_a,lymph_node,,right,5.0,lt,ours,"ar area, with a short axis of less than 5 mm in the ri"
+valid_768_a,other,upper lobe,right,80.0,exact,ours,Widespread bulla formations measuring 8 cm on the ri
+valid_768_a,other,upper lobe,right,60.0,exact,ours,mations measuring 8 cm on the right and 6 cm on the le
+valid_768_a,nodule,right lung upper lobe,right,4.0,exact,both,d parenchymal nodule with a diameter of 4 mm was obser
+valid_768_a,cyst,,right,12.0,exact,ours,A hypodense lesion with a diameter of 12 mm was obser
+valid_768_a,focal_lesion,right kidney,,12.0,exact,radgenome,hypodense lesion [12 mm]
+valid_771_a,aorta,heart ascending aorta,,40.0,exact,both,The ascending aorta is 40 mm and is ec
+valid_771_a,lymph_node,,,10.0,exact,ours,Lymph nodes with a diameter of 10 mm were obse
+valid_771_a,nodule,left lung lower lobe,both,5.0,exact,both,Several nodules with a diameter of 5 mm were obse
+valid_771_b,aorta,,,40.0,exact,ours,"The diameter of the ascending aorta was 40 mm, and the"
+valid_771_b,pulmonary_artery,,,30.0,exact,ours,the diameter of the pulmonary trunk was 30 mm and incre
+valid_771_b,lymph_node,,bilateral,5.0,lt,ours,h nodes with a short diameter less than 5 mm are obser
+valid_771_b,nodule,left lung lower lobe,both,4.5,exact,both,Several nodules with a diameter of 4.5 mm are obser
+valid_771_b,cyst,,left,15.0,exact,ours,15 mm diameter
+valid_771_b,focal_lesion,left kidney,,15.0,exact,radgenome,low-density hypodense lesion [15 mm]
+valid_772_a,nodule,lung,both,5.0,lt,both,nonspecific pulmonary nodules less than 5 mm in diamet
+valid_773_a,nodule,left lung upper lobe,left,15.0,exact,both,uela calcific nodule with a diameter of 1.5 cm is observ
+valid_775_a,nodule,right lung lower lobe,,2.0,exact,both,A subpleural 2 mm diameter
+valid_775_a,nodule,lower lobe,right,2.0,exact,ours,A 2 mm diameter
+valid_775_a,nodule,upper lobe,left,2.0,exact,ours,There is a subpleural 2 mm diameter
+valid_775_a,nodule,left lung upper lobe,left,3.0,exact,both,A nonspecific nodule with a diameter of 3 mm is observ
+valid_777_a,lymph_node,right upper,right,10.0,exact,ours,"a few of them narrow diameter exceeding 1 cm, others m"
+valid_777_a,pleural_effusion,,bilateral,55.0,max,ours,"pleural effusion is observed, reaching 5.5 cm in the ri"
+valid_777_a,pleural_effusion,,bilateral,25.0,exact,ours,hing 5.5 cm in the right hemithorax and 2.5 cm in the le
+valid_778_a,aorta,aorta,left,58.0,exact,both,ll-defined lesion area of approximately 58x48 mm was obser
+valid_778_a,focal_lesion,myocardium,,58.0,exact,radgenome,lesion [58x48 mm]
+valid_778_b,aorta,,,55.0,exact,ours,A cystic structure of approximately 5.5x2.5 cm is observ
+valid_778_b,cyst,mediastinal tissue,,55.0,exact,radgenome,cystic structure [5.5x2.5 cm]
+valid_780_a,nodule,pleura,left,7.0,exact,both,"er lobe laterobasal segment, there is a 7x4 mm nodular a"
+valid_780_a,nodule,lung,both,5.0,lt,both,"this, nonspecific nodules not exceeding 5 mm were obse"
+valid_781_a,nodule,,right,17.0,exact,ours,Hypodense nodules with a diameter of 17 mm were obse
+valid_781_a,focal_lesion,,both,10.0,exact,ours,podense lesion areas with a diameter of 1 cm were obse
+valid_782_a,nodule,lung,both,5.0,lt,both,A few nonspecific nodules less than 5 mm in diamet
+valid_783_a,nodule,middle lobe,right,17.0,exact,ours,dular lesion with a longest diameter of 17 mm and a thi
+valid_783_a,nodule,middle lobe,right,3.0,exact,ours,st diameter of 17 mm and a thickness of 3 mm is observ
+valid_784_a,pleural_effusion,,both,30.0,exact,ours,", reaching a thickness of approximately 3 cm on the ri"
+valid_784_a,pleural_effusion,,both,25.0,exact,ours,ely 3 cm on the right and approximately 2.5 cm on the le
+valid_785_a,other,,right,5.5,exact,ours,Hyperdense stones of 5.5x4 mm in size i
+valid_785_a,other,,right,3.2,exact,ours,the middle zone of the right kidney and 3.2 mm in diamet
+valid_786_a,lymph_node,,,8.0,exact,ours,"nd hilar regions, the largest measuring 8 mm in short"
+valid_787_c,nodule,pleura,right,3.0,exact,both,Two subpleural nodules with 2-3 mm diameter
+valid_787_c,nodule,,,2.0,exact,ours,e is a stable nodule with a diameter of 2 mm at the la
+valid_787_c,cyst,,right,11.0,exact,ours,e with a cortical cyst of approximately 11 mm in diamet
+valid_789_a,nodule,middle lobe,right,9.0,exact,ours,odular appearance evaluated in favor of 9x6 mm subpelvra
+valid_790_a,nodule,right lung lower lobe,right,9.0,exact,both,A low-density semisolid nodule of 9x8.3 mm was obser
+valid_791_a,nodule,liver,left,7.0,exact,both,dense nodular lesion with a diameter of 7 mm that cann
+valid_792_a,lymph_node,,,4.0,max,ours,ph nodes with a short diameter of up to 4 mm were obse
+valid_795_a,thyroid,thyroid gland,right,36.0,exact,both,An AP diameter of approximately 36 mm is observ
+valid_795_a,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta is 39 mm and sligh
+valid_795_a,nodule,right lung middle lobe,bilateral,4.5,max,both,Bilateral large nodules reaching 4.5 mm in diamet
+valid_795_a,other,mediastinal tissue,,36.0,exact,radgenome,coarse calcification [36 mm]
+valid_797_a,aorta,aorta,,30.0,exact,both,"The aortic arch calibration is 30 mm, slightly"
+valid_797_a,nodule,pleura,right,2.0,exact,both,There is a 2 mm diameter
+valid_797_a,nodule,lung,,5.0,exact,both,A 5x3 mm nodule is
+valid_797_a,nodule,pleura,left,7.0,exact,both,A 7x3 mm subpleura
+valid_797_a,nodule,,both,19.0,exact,ours,n the right and measuring approximately 19x9 mm.
+valid_803_a,lymph_node,,,8.0,exact,ours,"he mediastinum, the largest of which is 8x6 mm."
+valid_803_a,nodule,right lung upper lobe,right,4.0,exact,both,ground-glass nodule with a diameter of 4mm is observ
+valid_803_a,nodule,pleura,left,5.0,exact,both,A subpleural 5x3mm nodule is
+valid_803_a,nodule,upper lobe,,3.0,exact,ours,A 3mm diameter
+valid_804_a,pleural_effusion,pleura,,30.0,exact,both,The pleural effusion measured 30 mm at its th
+valid_809_a,other,gallbladder,,15.0,exact,both,"tion area, there are calcules measuring 15 mm in diamet"
+valid_809_a,focal_lesion,left kidney,left,10.0,exact,both,A hypodense lesion with a diameter of 10 mm containin
+valid_813_a,cyst,left kidney,left,48.0,exact,both,A 48 mm diameter
+valid_815_a,lymph_node,,,8.0,exact,ours,"pretracheal area, with a short axis of 8 mm in diamet"
+valid_815_a,pleural_effusion,pleura,left,20.0,exact,both,Pleural effusion reaching approximately 2 cm in the th
+valid_815_b,pleural_effusion,,left,30.0,exact,ours,ural effusion with a thickness of about 3 cm in the wi
+valid_815_b,pleural_effusion,,right,8.0,exact,ours,Pleural effusion reaching approximately 8 mm in the th
+valid_816_a,cyst,left kidney,left,40.0,exact,both,"In the upper abdomen sections, a 4 cm diameter"
+valid_817_a,aorta,heart ascending aorta,,42.0,exact,both,The diameter of the ascending aorta is 42 mm and shows
+valid_817_a,pulmonary_artery,pulmonary artery,,35.0,exact,both,The main pulmonary artery measures 35 mm and shows
+valid_820_a,lymph_node,right upper,right,10.0,lt,ours,"rinal short axis, lymph nodes less than 1 cm in pathol"
+valid_820_a,nodule,left lung,left,17.0,exact,both,"dition, millimetric calcific nodules of 17x10 mm were obse"
+valid_820_a,nodule,left kidney,left,19.0,exact,both,A 19x14 mm nodular h
+valid_821_a,other,,,40.0,exact,ours,er of the ascending middle was measured 40 mm and is wi
+valid_822_a,lymph_node,,,10.0,lt,ours,e are nonspecific lymph nodes less than 1 cm in diamet
+valid_825_a,nodule,,left,8.8,exact,ours,Nodules of 8.8x3.2 mm in size w
+valid_825_b,nodule,,left,8.8,exact,ours,Nodules of 8.8x3.2 mm in size w
+valid_828_a,pleural_effusion,,left,20.0,max,ours,Pleural effusion reaching 2 cm in thickn
+valid_829_a,pleural_effusion,pleura,left,90.0,max,both,There is a pleural effusion reaching 9 cm at its wi
+valid_829_b,aorta,,,39.0,exact,ours,"rior diameter of the ascending aorta is 39 mm, and the"
+valid_829_b,aorta,,,30.0,exact,ours,"ior diameter of the descending aorta is 30 mm, larger t"
+valid_829_b,pericardial_effusion,heart tissue,,7.5,exact,both,Pericardial effusion measuring 7.5 mm in its th
+valid_829_b,effusion,,left,75.0,exact,ours,"erved in the left hemithorax, measuring 75 mm in its th"
+valid_829_b,other,,,121.0,exact,ours,"e previous examination, it was measured 121 mm at its th"
+valid_830_b,nodule,,right,15.0,exact,ours,"raaortic area, the largest of which was 15x10.6 mm in size,"
+valid_830_b,mass,mediastinal tissue,,15.0,exact,radgenome,mass lesions [15x10.6 mm]
+valid_832_b,other,,,10.0,exact,ours,It was measured as 10 mm in the pr
+valid_836_a,nodule,lung,,7.0,exact,both,of these nodules measured approximately 7x6 mm.
+valid_836_a,lymph_node,mediastinal tissue,right,15.0,exact,both,the midline and their short diameter is 15 mm.
+valid_836_a,focal_lesion,,right,45.0,exact,ours,"pomatous lesion measuring approximately 24x45 mm, with exo"
+valid_837_a,lymph_node,right upper,right,8.0,exact,ours,with significant hilar fat content and 8 mm in diamet
+valid_837_a,nodule,right lung middle lobe,right,5.0,exact,both,"fissure-based nodule with a diameter of 5 mm, which al"
+valid_838_a,aorta,heart ascending aorta,,45.0,exact,both,The ascending aorta measures 45 mm in diamet
+valid_838_a,lymph_node,,,10.0,lt,ours,ph nodes with a short axis smaller than 1 cm were obse
+valid_838_a,pleural_effusion,pleura,left,10.0,lt,both,e is minimal pleural effusion measuring 1 cm in thickn
+valid_838_a,cyst,,,30.0,exact,ours,A hypodense lesion with a diameter of 3 cm was obser
+valid_838_a,focal_lesion,kidney,,30.0,exact,radgenome,hypodense lesion [3 cm]
+valid_839_a,nodule,pleura,right,10.0,exact,both,A 1 cm diameter
+valid_840_a,nodule,,left,4.0,exact,ours,There is a 4 mm nodule in
+valid_841_a,mass,,left,17.0,exact,ours,"sion with irregular contours, measuring 17x14 mm, which di"
+valid_841_a,other,,,181.0,exact,ours,Liver craniocaudal length increased by 181 mm.
+valid_842_a,lymph_node,,,10.0,lt,ours,ymph nodes with short axes not reaching 1 cm are obser
+valid_842_a,pleural_effusion,pleura,left,45.0,exact,both,pleural effusion reaching approximately 4.5 cm in thickn
+valid_843_a,lymph_node,,,16.0,max,ours,specially in the carina measuring up to 16 mm.
+valid_846_a,nodule,,both,15.0,exact,ours,"few calcific nodules, some of which are 1.5 cm in diamet"
+valid_846_a,aorta,,,40.0,exact,ours,The diameter of the ascending aorta was 40 mm and incre
+valid_846_a,lymph_node,,bilateral,5.0,lt,ours,h nodes with a short diameter less than 5 mm are obser
+valid_847_a,aorta,aorta,,30.0,exact,both,The aortic arch was calibrated at 30 mm and was w
+valid_847_a,other,,,16.0,exact,ours,n the subcarinal area and approximately 16x9 mm.
+valid_847_a,nodule,pleura,right,3.0,exact,both,There is a subpleural 3 mm diameter
+valid_847_a,nodule,left lung lower lobe,,5.0,exact,both,lar appearance with a diameter of about 5 mm.
+valid_847_a,nodule,middle lobe,right,6.0,exact,ours,There is also a subpleural 6x4 mm nodule in
+valid_847_a,nodule,lower lobe,left,5.0,exact,ours,"everal nodules, the largest of which is 5 mm in diamet"
+valid_847_a,nodule,,,3.0,exact,ours,There is a 3 mm diameter
+valid_847_a,nodule,lingula,,3.0,exact,ours,There is also a subpleural 3 mm diameter
+valid_847_a,nodule,lower lobe,,3.0,exact,ours,There is a 3 mm diameter
+valid_849_a,consolidation,right lung upper lobe,right,12.0,exact,both,"the right lung, the largest of which is 12 mm in diamet"
+valid_849_a,nodule,pleura,left,8.0,exact,both,An 8x6 mm subpleura
+valid_850_b,aorta,aorta,,45.0,exact,both,The ascending aorta measures 45 mm in anteri
+valid_850_c,aorta,heart ascending aorta,,44.0,exact,both,The ascending aorta measures 44 mm in diamet
+valid_850_d,aorta,heart ascending aorta,,45.0,exact,both,with an anterior-posterior diameter of 45 mm.
+valid_850_e,aorta,,,40.0,exact,ours,e ascending aorta diameter increased by 40 mm.
+valid_850_f,aorta,,,40.0,exact,ours,e ascending aorta diameter increased by 40 mm.
+valid_855_a,lymph_node,,,10.0,lt,ours,"short fusiform configuration, less than 1 cm in diamet"
+valid_857_a,lymph_node,,,5.0,exact,ours,on lymph nodes with a short diameter of 5 mm were obse
+valid_857_a,cyst,left lung upper lobe,left,11.0,exact,both,There is an air cyst of approximately 11 mm in diamet
+valid_859_a,lymph_node,,,9.0,exact,ours,"section, several lymph nodes measuring 9 mm in the sh"
+valid_861_a,lymph_node,,,7.0,exact,ours,lymph nodes measuring 7 mm in the sh
+valid_863_a,other,right kidney,right,4.0,exact,both,There is a stone of approximately 4 mm in diamet
+valid_867_a,nodule,thyroid gland,left,13.0,exact,both,A hypodense nodule with a diameter of 13 mm was obser
+valid_870_a,lymph_node,right lower,bilateral,10.0,exact,ours,Several lymph nodes with a diameter of 1 cm are obser
+valid_870_a,other,liver,,190.0,exact,both,Liver AP diameter was measured 190 mm and incre
+valid_870_a,other,gallbladder,,40.0,exact,both,"nsverse diameter of the gallbladder was 40 mm, and the"
+valid_875_a,nodule,,both,5.0,lt,ours,nspecific parenchymal nodules less than 5 mm in diamet
+valid_876_a,nodule,,left,12.0,exact,ours,in favor of adenoma with a diameter of 12 mm in the le
+valid_876_a,nodule,,left,11.0,exact,ours,of 12 mm in the left adrenal gland and 11 mm in diamet
+valid_876_a,mass,left breast,left,18.0,exact,both,solid lesions with a diameter of 26 and 18 mm in the ou
+valid_876_b,nodule,,left,12.0,exact,ours,in favor of adenoma with a diameter of 12 mm in the le
+valid_876_b,nodule,,left,11.0,exact,ours,of 12 mm in the left adrenal gland and 11 mm in diamet
+valid_876_b,mass,left breast,left,18.0,exact,both,solid lesions with a diameter of 26 and 18 mm in the ou
+valid_877_a,aorta,,,35.0,exact,ours,The aortic arch calibration is 35 mm.
+valid_879_a,aorta,heart ascending aorta,,41.0,exact,both,The diameter of the ascending aorta was 41 mm and showe
+valid_880_a,lymph_node,,,8.0,max,ours,rt lymph nodes with a diameter of up to 8 mm are obser
+valid_882_a,cyst,,both,13.0,max,ours,findings with cortical dimensions up to 13 mm in both k
+valid_883_a,aorta,heart ascending aorta,,41.0,exact,both,The diameter of the ascending aorta is 41 mm and shows
+valid_883_a,lymph_node,,,20.0,exact,ours,There is a 20x13 mm lesion sh
+valid_883_a,pericardial_effusion,,,12.0,exact,ours,There is an effusion measuring 12 mm in thickn
+valid_883_a,nodule,middle lobe,right,5.5,exact,ours,Parenchymal nodules with a diameter of 5.5 mm in the pe
+valid_883_a,nodule,middle lobe,right,5.3,exact,ours,area in the right lung middle lobe and 5.3 mm in diamet
+valid_883_a,effusion,heart,,12.0,exact,radgenome,effusion [12 mm]
+valid_884_b,lymph_node,right upper,right,10.0,lt,ours,rtic pulmonary lymph nodes smaller than 1 cm are obser
+valid_884_b,nodule,left lung lower lobe,left,3.0,exact,both,on-specific nodule with a diameter of 2-3 mm is observ
+valid_884_b,nodule,spleen,,18.0,exact,both,the accessory spleen with a diameter of 18 mm.
+valid_885_a,pericardial_effusion,heart,,9.0,max,both,Pericardial effusion up to 9 mm was obser
+valid_885_a,lymph_node,,,18.0,exact,ours,"bcarinal area, the largest of which was 18x11mm in the up"
+valid_885_a,lymph_node,,,15.0,exact,ours,"ew lymph nodes, the largest of which is 15x11mm in size,"
+valid_886_a,nodule,left lower,both,7.5,exact,ours,"tiple nodules, the largest of which are 7.5 mm in the me"
+valid_886_a,nodule,left lower,both,5.5,exact,ours,"asal region in the left lower lobe, and 5.5 mm in the ri"
+valid_886_a,focal_lesion,right kidney,right,1.5,exact,both,"ded in the sections, a stone density of 1.5 mm in size i"
+valid_887_a,nodule,,right,8.0,exact,ours,There is an 8 mm diameter
+valid_887_a,aorta,,,39.0,exact,ours,The diameter of the ascending aorta was 39 mm and incre
+valid_887_a,lymph_node,mediastinal tissue,bilateral,14.0,exact,both,"hilar regions, the largest of which is 14 mm in diamet"
+valid_887_a,pleural_effusion,,right,90.0,exact,ours,There is a 9 cm thick ple
+valid_887_a,pleural_effusion,,right,60.0,exact,ours,al effusion in the right hemithorax and 6 cm in the le
+valid_887_a,other,gallbladder,,15.0,exact,both,There is a 1.5 cm diameter
+valid_887_a,lymph_node,,,10.0,exact,ours,"l lymph nodes, the largest of which are 1 cm in diamet"
+valid_890_a,lymph_node,,bilateral,5.0,lt,ours,h nodes with a short diameter less than 5 mm are obser
+valid_890_a,nodule,right lung middle lobe,both,3.5,exact,both,Several nodules with a diameter of 3.5 mm are obser
+valid_894_a,aorta,aorta,,40.0,exact,both,ior diameter of the ascending aorta was 40 mm and above
+valid_894_a,nodule,lung,both,5.0,lt,both,nspecific parenchymal nodules less than 5 mm in diamet
+valid_895_a,nodule,lung,,3.0,lt,both,nspecific millimetric nodules less than 3 mm in diamet
+valid_895_a,nodule,left adrenal gland,left,10.0,exact,both,"A nodular lesion with a diameter of 1 cm, which ca"
+valid_898_a,nodule,pleura,right,3.0,exact,both,c parenchymal nodule with a diameter of 3 mm located s
+valid_899_a,lymph_node,mediastinal tissue,,15.0,exact,both,bcarinal area and its short diameter is 15 mm.
+valid_900_a,lymph_node,,right,12.0,exact,ours,"ar areas, the largest of which measures 12 mm on the sh"
+valid_902_a,lymph_node,left lower,bilateral,10.0,max,ours,lymph nodes with a short axis reaching 1 cm at the le
+valid_902_a,mass,pleura,left,115.0,exact,both,"A mass of approximately 11.5x5.5 cm in size,"
+valid_904_a,lymph_node,,,10.0,exact,ours,al lymph nodes with a short diameter of 1 cm were obse
+valid_908_a,nodule,left lung lower lobe,both,6.0,exact,both,"both lungs, nodules with a diameter of 6 mm are obser"
+valid_910_a,aorta,,,43.0,exact,ours,"ior diameter of the ascending aorta was 43 mm, and the"
+valid_910_a,aorta,,,37.0,exact,ours,or diameter of the descending aorta was 37 mm.
+valid_910_a,pulmonary_artery,,right,31.0,exact,ours,eft pulmonary arteries were measured as 31 mm and 29 mm
+valid_910_a,pulmonary_artery,,right,29.0,exact,ours,"ary arteries were measured as 31 mm and 29 mm, respecti"
+valid_910_a,nodule,lower lobe,left,1.0,exact,ours,dular density increase of approximately 1 mm in diamet
+valid_910_a,nodule,,both,50.0,exact,ours,ar lesion areas with a fluid density of 5 cm in diamet
+valid_914_a,nodule,upper lobe,right,2.0,exact,ours,There is a 2 mm diameter
+valid_914_a,nodule,upper lobe,right,2.0,exact,ours,r segment lateral subpleural area and a 2 mm diameter
+valid_920_a,lymph_node,,,10.0,exact,ours,"diastinum, the largest of which reaches 10 mm in diamet"
+valid_921_a,lymph_node,,,12.0,exact,ours,There are small lymph nodes measuring 12 mm in the ca
+valid_921_a,lymph_node,,right,11.0,exact,ours,There is an 11 mm calcific
+valid_924_a,other,,,13.5,exact,ours,wo accessory spleens with a diameter of 13.5 mm were obse
+valid_925_a,focal_lesion,liver,,22.0,exact,both,dense lesion with lobulated contours of 22x16 mm was obser
+valid_926_a,nodule,mediastinal tissue,,10.0,lt,both,nodules with a short axis not exceeding 1 cm were obse
+valid_926_a,nodule,lung lower lobe,both,5.0,max,both,A few nodules up to 5 mm in diamet
+valid_926_a,focal_lesion,gallbladder,,20.0,exact,both,A stone density of 20 mm in size w
+valid_927_a,lymph_node,mediastinal tissue,,30.0,exact,both,aratracheal region and is approximately 30x25 mm in size.
+valid_927_a,nodule,right lung lower lobe,,5.0,exact,both,d its longest diameter is approximately 5 mm.
+valid_927_a,lymph_node,abdominal tissue,,13.0,exact,both,ymphadenopathies measured approximately 13 mm.
+valid_928_b,lymph_node,,,7.0,lt,ours,ph nodes with a short axis smaller than 7 mm were obse
+valid_929_a,aorta,aorta,,38.0,exact,both,The ascending aorta measures 38 mm in diamet
+valid_932_a,nodule,pleura,,2.0,exact,both,"superior segment, a partially calcific 2 mm diameter"
+valid_933_a,nodule,left lung lower lobe,left,5.5,exact,both,"onary nodules, the largest of which are 5.5 mm in diamet"
+valid_933_a,cyst,right kidney,right,14.0,exact,both,"ons, a cortical cyst with a diameter of 14 mm was obser"
+valid_934_a,nodule,right lung,right,2.0,exact,both,fic pulmonary nodule with a diameter of 2 mm was obser
+valid_934_a,other,gallbladder,,20.0,exact,both,"ns that entered the examination area, a 2 cm diameter"
+valid_934_a,focal_lesion,right kidney,right,10.0,exact,both,A hypodense lesion of 1 cm in diamet
+valid_936_a,nodule,mediastinal tissue,,20.0,exact,both,nodular lesion measuring approximately 20x16 mm in the an
+valid_936_b,nodule,mediastinal tissue,,21.0,exact,both,As far as can be observed: A 21x15 mm nodular l
+valid_937_a,nodule,right lung lower lobe,right,9.5,exact,both,mscribed nodule measuring approximately 9.5 mm in diamet
+valid_937_a,lymph_node,,,10.0,lt,ours,There are short lymph nodes less than 1 cm in diamet
+valid_937_h,focal_lesion,lung upper lobe,both,25.0,exact,both,re appearances of air density measuring 25 mm in the th
+valid_937_h,lymph_node,,,10.0,lt,ours,ph nodes with short diameters less than 1 cm.
+valid_940_a,aorta,aorta,,42.0,exact,both,The diameter of the ascending aorta was 42 mm and showe
+valid_940_a,pulmonary_artery,,,33.0,exact,ours,ameter of the main pulmonary artery was 33 mm and incre
+valid_940_a,pleural_effusion,pleura,left,10.0,exact,both,A free pleural effusion measuring 1 cm in thickn
+valid_940_a,cyst,,,10.0,exact,ours,1 cm in diamet
+valid_940_a,focal_lesion,right kidney,,10.0,exact,radgenome,hypodense lesion [1 cm]
+valid_941_a,aorta,aorta,left,30.0,exact,both,-circumscribed hypodense lesion area of 30x25 mm was obser
+valid_942_a,nodule,right lung lower lobe,right,3.0,exact,both,A 3 mm diameter
+valid_942_a,nodule,left lung,left,2.0,exact,both,A 2 mm diameter
+valid_942_a,nodule,lower lobe,,4.0,exact,ours,There are subpleural 4 mm diameter
+valid_942_a,nodule,lower lobe,,3.0,exact,ours,the superior lower lobe and low density 3 mm diameter
+valid_942_a,nodule,upper lobe,,2.0,exact,ours,A 2 mm diameter
+valid_943_a,lymph_node,,,5.0,exact,ours,small short axis lymph nodes measuring 5 mm in the me
+valid_944_a,aorta,heart ascending aorta,,36.0,exact,both,The ascending aorta is 36 mm and is ec
+valid_944_a,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm are obser
+valid_945_a,nodule,right lung lower lobe,right,5.0,lt,both,glass nodules with diameters less than 5 mm were obse
+valid_948_a,pulmonary_artery,pulmonary artery,,32.0,exact,both,Pulmonary trunk calibration is 32 mm.
+valid_948_a,pulmonary_artery,pulmonary artery,left,29.0,exact,both,y calibration is greater than normal at 29 mm.
+valid_948_a,lymph_node,,,11.0,exact,ours,e largest of which is the short axis of 11 mm.
+valid_948_a,pleural_effusion,,right,60.0,max,ours,"e right lung, pleural effusion reaching 6 cm at its wi"
+valid_948_a,nodule,right lung middle lobe,right,5.0,exact,both,nodule with a diameter of approximately 5 mm is observ
+valid_950_a,nodule,left lung upper lobe,left,5.0,exact,both,developed nonspecific nodule measuring 5 mm in the up
+valid_951_a,nodule,right lung middle lobe,both,6.0,exact,both,"in both lungs, the largest of which is 6 mm in long d"
+valid_952_a,nodule,left thyroid,left,9.0,exact,both,A hypodense nodule with a diameter of 9 mm was obser
+valid_960_a,focal_lesion,right lung middle lobe,right,50.0,exact,both,ypodense lesion measuring approximately 50x20 mm was obser
+valid_960_a,focal_lesion,upper lobe,left,30.0,exact,ours,pearance lesion measuring approximately 30x10 mm in the le
+valid_960_a,other,lower lobe,left,8.0,exact,ours,"eural thickness measuring approximately 8x2.5 mm, accompan"
+valid_960_a,nodule,,left,17.0,exact,ours,a low-density nodular lesion measuring 17x14 mm in size w
+valid_963_a,lymph_node,,,14.0,exact,ours,acheal region and its short diameter is 14 mm.
+valid_965_a,nodule,thyroid gland,left,55.0,exact,both,odular lesion with an axial diameter of 55x40 mm is observ
+valid_965_a,aorta,aorta,,40.0,max,both,There is ectasia reaching 40 mm in the as
+valid_965_a,nodule,right lung,both,5.0,max,both,Nodules up to 5 mm in diamet
+valid_967_a,aorta,heart ascending aorta,,40.0,exact,both,The ascending aorta measures 40 mm in diamet
+valid_968_a,pericardial_effusion,,,7.5,exact,ours,An effusion measuring 7.5 mm in its wi
+valid_968_a,lymph_node,right upper,right,10.0,exact,ours,bcarinal multiple lymph nodes measuring 10x5 mm in size w
+valid_968_a,pleural_effusion,,right,42.0,exact,ours,reas of free pleural effusion measuring 42 mm in the th
+valid_968_a,pleural_effusion,,right,25.0,exact,ours,m in the thickest part on the right and 25 mm in the th
+valid_968_a,effusion,heart tissue,,7.5,exact,radgenome,effusion [7.5 mm]
+valid_968_b,pericardial_effusion,,,10.0,exact,ours,There is an effusion about 10 mm in diamet
+valid_968_b,lymph_node,,,10.0,exact,ours,"ulmonary areas, the largest of which is 10x5 mm in size i"
+valid_968_b,pleural_effusion,lower lobe,bilateral,19.0,exact,ours,Bilateral pleural effusion measuring 19 mm in the th
+valid_968_b,pleural_effusion,lower lobe,bilateral,44.0,exact,ours,9 mm in the thickest part on the right (44 mm in the ol
+valid_968_b,pleural_effusion,lower lobe,bilateral,5.0,exact,ours,ight (44 mm in the old examination) and 5 mm in the de
+valid_968_b,pleural_effusion,lower lobe,bilateral,15.0,exact,ours,d 5 mm in the deepest part on the left (15 mm in the fo
+valid_968_b,nodule,upper lobe,right,15.0,exact,ours,with air bronchograms in approximately 15 mm diameter
+valid_968_b,effusion,myocardium,,10.0,exact,radgenome,effusion [10 mm]
+valid_968_c,pericardial_effusion,,,10.0,exact,ours,e is a pericardial effusion measured at 10 mm in the cu
+valid_968_c,other,,,12.0,exact,ours,(measured as 12 mm in the ol
+valid_968_c,effusion,,right,30.0,exact,ours,There is an effusion measuring 30 mm in the de
+valid_968_c,effusion,,right,9.0,exact,ours,mm in the deepest part on the right and 9 mm in the de
+valid_968_d,aorta,aorta,,37.0,exact,both,with an anterior-posterior diameter of 37 mm.
+valid_968_d,pericardial_effusion,,,8.5,exact,ours,An effusion measuring 8.5 mm was obser
+valid_968_d,lymph_node,right upper,right,10.0,lt,ours,"monary, subcarinal short axes less than 1 cm were obse"
+valid_968_d,effusion,,right,33.0,exact,ours,There is an effusion measuring 33 mm in the de
+valid_968_d,effusion,,right,12.0,exact,ours,mm in the deepest part on the right and 12 mm in the de
+valid_968_d,effusion,heart tissue,,8.5,exact,radgenome,effusion [8.5 mm]
+valid_970_a,lymph_node,,,10.0,lt,ours,Short lymph nodes less than 1 cm in diamet
+valid_971_a,nodule,right lung,right,2.0,exact,both,There is a 2 mm diameter
+valid_971_a,nodule,right lung,right,3.0,exact,both,A nodule with a diameter of 3 mm is observ
+valid_971_a,nodule,,,2.0,exact,ours,There is a subpleural 2 mm diameter
+valid_971_a,nodule,lung,,4.0,exact,both,"ecific nodules, the largest of which is 4x3 mm."
+valid_971_a,nodule,lung,,5.0,exact,both,A 5x4 mm nodule is
+valid_971_a,focal_lesion,,left,5.0,exact,ours,mpatible with calculus of approximately 5x3.5 mm is observ
+valid_971_a,cyst,,,35.0,exact,ours,there is hypodensity compatible with a 35mm diameter
+valid_971_a,nodule,right breast,right,30.0,exact,both,"f 6, a nodular density of approximately 30x12 mm is observ"
+valid_971_a,other,left kidney,,5.0,exact,radgenome,calculus [5x3.5 mm]
+valid_971_b,other,left kidney,left,6.0,exact,both,nding in the left kidney with a size of 6 mm located i
+valid_973_a,other,right kidney,right,3.0,exact,both,"largest of which reached a diameter of 3 mm, were obs"
+valid_974_a,nodule,middle lobe,right,3.1,exact,ours,parenchymal nodules with a diameter of 3.1 mm in the ri
+valid_974_a,nodule,middle lobe,right,2.2,exact,ours,middle lobe lateral segment and 4.8 and 2.2 mm in diamet
+valid_974_a,nodule,,left,5.4,exact,ours,"On the left, 5.4x2 mm oval-shap"
+valid_975_a,lymph_node,right lower,bilateral,15.0,exact,ours,Multiple lymph nodes with a diameter of 15 mm are obser
+valid_976_a,nodule,right breast,right,26.0,exact,both,A 26x18 mm fluid den
+valid_977_a,other,gallbladder,,10.0,exact,both,ere are stones in the gallbladder about 1 cm in diamet
+valid_981_a,nodule,lower lobe,left,3.0,exact,ours,A fissure-based nodule of 3 mm in diamet
+valid_983_a,other,,,13.0,exact,ours,An accessory spleen with a diameter of 13 mm was obser
+valid_984_a,nodule,,right,21.0,exact,ours,A 21 mm diameter
+valid_984_a,aorta,,,45.0,exact,ours,ased in the distal section and measured 45 mm.
+valid_984_a,nodule,left adrenal gland,left,6.0,exact,both,erized because of its small diameter of 6 mm.
+valid_985_a,pleural_effusion,,right,24.0,exact,ours,ee pleural effusion with a thickness of 24 mm on the ri
+valid_985_a,pleural_effusion,,right,12.0,exact,ours,h a thickness of 24 mm on the right and 12 mm on the le
+valid_987_a,nodule,middle lobe,both,4.0,exact,ours,"lungs, and there are nodules measuring 4x2 mm in the ri"
+valid_989_a,nodule,upper lobe,right,4.0,exact,ours,"4 mm in size,"
+valid_990_a,nodule,lung,both,4.5,exact,both,ic pulmonary nodules with a diameter of 4.5 mm were obse
+valid_991_b,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta is 39 mm and ectat
+valid_992_a,nodule,right lung lower lobe,right,6.0,exact,both,A 6x4.5 mm nonspecif
+valid_994_a,aorta,,,40.0,exact,ours,e AP diameter of the ascending aorta is 4 cm and wider
+valid_994_a,nodule,upper lobe,right,3.6,exact,ours,Nonspecific nodules with a diameter of 3.6 mm in the lu
+valid_994_a,nodule,upper lobe,right,5.3,exact,ours,"mm in the lung apex of the right lung, 5.3 mm in diamet"
+valid_994_a,nodule,upper lobe,right,3.0,exact,ours,"he right lung, others in millimeters, 2-3 mm in diamet"
+valid_994_a,nodule,upper lobe,right,3.0,exact,ours,"lower lobe superior segment, and 2 and 3 mm in diamet"
+valid_996_a,nodule,thyroid gland,right,14.0,exact,both,There is a 14 mm diameter
+valid_996_a,nodule,,left,14.0,exact,ours,A nodular lesion compatible with a 14 mm diameter
+valid_1002_a,aorta,heart ascending aorta,,38.0,exact,both,The ascending aorta measures 38 mm in diamet
+valid_1002_a,pulmonary_artery,pulmonary artery,,38.0,exact,both,ameter of the main pulmonary artery was 38 mm and it sh
+valid_1002_a,pleural_effusion,,bilateral,17.0,exact,ours,slight free pleural effusion measuring 17 mm thick on
+valid_1002_a,pleural_effusion,,bilateral,13.0,exact,ours,measuring 17 mm thick on the right and 13 mm on the le
+valid_1002_a,aorta,aorta,,32.0,exact,both,Abdominal aorta diameter is 32 mm and it sh
+valid_1004_a,aorta,heart ascending aorta,,30.0,exact,both,A 30x13 mm loculated
+valid_1004_a,lymph_node,,bilateral,20.0,exact,ours,Lymph nodes with a short axis measuring 2 cm in diamet
+valid_1004_a,nodule,lung,both,5.0,exact,both,multiple parenchymal nodules measuring 5 mm in diamet
+valid_1005_a,lymph_node,,,7.0,exact,ours,"bcarinal area, the largest of which was 7 mm in the sh"
+valid_1005_a,other,heart tissue,,11.0,exact,both,and the calcification area was measured 11 mm in its wi
+valid_1005_a,pleural_effusion,,right,26.0,exact,ours,usion and atelectatic changes measuring 26 mm in thickn
+valid_1005_b,pericardial_effusion,heart tissue,,55.0,exact,both,ardial effusion measuring approximately 55 mm in its th
+valid_1005_b,pleural_effusion,pleura,,20.0,exact,both,pleural effusion measured approximately 20 mm at its th
+valid_1005_b,other,thoracic cavity,,22.0,exact,both,with an anterior-posterior diameter of 22 mm at its wi
+valid_1006_a,consolidation,,right,18.0,exact,ours,"ght lateral of the sternum, the size is 18x11 mm, and the"
+valid_1006_a,consolidation,,right,15.0,max,ours,"tic area in the upper abdomen are up to 15 mm, 12 mm an"
+valid_1006_a,consolidation,,right,12.0,exact,ours,"a in the upper abdomen are up to 15 mm, 12 mm and 29 mm"
+valid_1006_a,consolidation,,right,29.0,exact,ours,"pper abdomen are up to 15 mm, 12 mm and 29 mm, which is"
+valid_1006_b,pleural_effusion,pleura,,30.0,exact,both,The pleural effusion measured 30 mm at its th
+valid_1006_b,other,stomach,,220.0,exact,both,there is a collection of approximately 105x220 mm in antero
+valid_1006_c,pleural_effusion,,right,30.0,exact,ours,effusion is observed with a diameter of 3 cm between t
+valid_1006_c,pleural_effusion,,right,15.0,exact,ours,ween the leaves of the right pleura and 1.5 cm between t
+valid_1007_a,lymph_node,,,10.0,exact,ours,"he mediastinum, the largest of which is 10 mm in short"
+valid_1009_a,other,,left,10.0,exact,ours,There is a 10 mm hypodense
+valid_1011_a,nodule,right lung upper lobe,right,5.5,exact,both,A few nonspecific nodules measuring 5.5 mm in size a
+valid_1013_a,pleural_effusion,,bilateral,49.0,exact,ours,ee pleural effusion with a thickness of 49 mm on the ri
+valid_1013_a,pleural_effusion,,bilateral,36.0,exact,ours,h a thickness of 49 mm on the right and 36 mm on the le
+valid_1014_a,pericardial_effusion,heart tissue,,12.0,max,both,is pericardial effusion measuring up to 12 mm in thickn
+valid_1015_a,nodule,right lung lower lobe,right,6.0,exact,both,d parenchymal nodule with a diameter of 6 mm was obser
+valid_1016_a,aorta_vessel,,,45.0,exact,ours,ft tissue density lesion with a size of 45x21 mm at the pr
+valid_1016_a,lymph_node,,bilateral,13.0,exact,ours,"Apart from this, lymph nodes measuring 13x8 mm in size w"
+valid_1016_a,nodule,lower lobe,both,16.0,exact,ours,"Multiple nodular lesions measuring 16x10 mm in size,"
+valid_1016_a,nodule,lower lobe,both,16.0,exact,ours,"in both lungs, the largest of which was 16x10 mm in the le"
+valid_1016_a,nodule,pleura,left,10.0,exact,both,"In addition, there is a 10x5 mm nodular t"
+valid_1016_b,other,,right,20.0,exact,ours,Measured 20 mm on the ri
+valid_1016_b,other,,,25.0,exact,ours,It was measured as 25 mm in the pr
+valid_1016_b,other,,,31.0,exact,ours,"CT examination, and it was measured as 31 mm in the cu"
+valid_1016_b,lymph_node,,,10.0,lt,ours,"r and size, short in diameter less than 1 cm, have a f"
+valid_1016_b,pleural_effusion,pleura,,20.0,exact,radgenome,effusion [20 mm]
+valid_1016_c,nodule,lower lobe,both,16.0,exact,ours,"gs, the largest measuring approximately 16x12 mm in the po"
+valid_1016_c,pleural_effusion,pleura,both,30.0,max,both,"both pleural spaces, an effusion up to 30 mm in depth"
+valid_1016_d,lymph_node,,right,9.0,exact,ours,hilar region and its short diameter is 9 mm.
+valid_1016_d,mass,,,48.0,exact,ours,The longest diameter of the mass was 48 mm.
+valid_1016_d,nodule,left lung lower lobe,left,12.0,exact,both,left lung and the longest diameter was 12 mm.
+valid_1016_e,lymph_node,,,11.0,exact,ours,"the mediastinum, lymph nodes measuring 11 mm in diamet"
+valid_1016_e,lymph_node,,both,9.0,exact,ours,"previous CT examination was measured as 9 mm, and ther"
+valid_1016_e,other,,right,15.0,exact,ours,It measures 15 mm on the ri
+valid_1016_e,pleural_effusion,pleura,,15.0,exact,radgenome,effusion [15 mm]
+valid_1016_f,pleural_effusion,pleura,both,20.0,exact,both,epest point at a depth of approximately 20 mm on the ri
+valid_1018_a,other,mediastinal tissue,,6.0,exact,both,"in the anterior mediastinum, measuring 6 mm in its th"
+valid_1019_a,pericardial_effusion,heart,,7.0,max,both,Pericardial effusion reaching 7 mm was obser
+valid_1019_a,lymph_node,,bilateral,22.0,exact,ours,"st on the left, measuring approximately 22x16 mm."
+valid_1019_a,lymph_node,,bilateral,13.0,exact,ours,"n, lymph nodes with a short diameter of 13 mm in oval a"
+valid_1019_a,mass,lung lower lobe,right,57.0,exact,both,"rface, with dimensions of approximately 57x38 mm."
+valid_1019_a,mass,pleura,left,28.0,exact,both,A pleural-based mass lesion measuring 24x28 mm was obser
+valid_1019_d,aorta,,,30.0,exact,ours,"The aortic arch calibration is 30 mm, slightly"
+valid_1019_d,lymph_node,,right,24.0,exact,ours,there is a lymph node of approximately 24x16 mm on the ri
+valid_1019_d,other,,,18.0,exact,ours,In the old review it is 18x12 mm.
+valid_1019_d,other,,,125.0,exact,ours,The AP size is approximately 125 mm.
+valid_1021_a,other,,,12.0,exact,ours,An accessory spleen with a diameter of 12 mm was obser
+valid_1022_a,other,,,14.0,exact,ours,cessory spleens with diameters of 7 and 14 mm were obse
+valid_1023_a,nodule,right lung upper lobe,right,5.4,exact,both,A nonspecific nodule with a diameter of 5.4 mm is observ
+valid_1024_a,nodule,left kidney,left,25.0,exact,both,nodular lesion area with a diameter of 2.5 cm and fluid
+valid_1028_a,pulmonary_artery,pulmonary artery,,42.0,exact,both,The main pulmonary artery is 42 mm and is ec
+valid_1028_a,aorta,heart ascending aorta,,41.0,exact,both,The ascending aorta is 41 mm and is ec
+valid_1028_a,lymph_node,,,15.0,max,ours,"stinguished, lymph nodes reaching up to 15 mm in the sh"
+valid_1028_a,pleural_effusion,,bilateral,40.0,max,ours,re bilateral pleural effusions reaching 40 mm on the ri
+valid_1028_a,pleural_effusion,,bilateral,30.0,exact,ours,fusions reaching 40 mm on the right and 30 mm on the le
+valid_1029_a,nodule,middle lobe,right,13.0,max,ours,d glass nodular density measuring up to 13 mm in size w
+valid_1030_a,lymph_node,,,19.0,exact,ours,ith the largest measuring approximately 19x9 mm in the su
+valid_1030_a,nodule,right lung upper lobe,right,3.0,exact,both,There are several nonspecific nodules 2-3 mm in size i
+valid_1030_a,nodule,left lung lower lobe,left,7.0,exact,both,A 7x4 mm nodule is
+valid_1031_a,aorta,heart ascending aorta,,37.0,exact,both,The ascending aorta is 37 mm and sligh
+valid_1031_a,pulmonary_artery,pulmonary artery,right,28.0,exact,both,The right pulmonary artery is 28 mm and sligh
+valid_1031_a,lymph_node,,,11.0,max,ours,re lymph nodes with short axes reaching 11 mm in diamet
+valid_1031_a,effusion,,bilateral,49.0,exact,ours,"lateral hemithorax, effusions measuring 49 mm on the ri"
+valid_1031_a,effusion,,bilateral,45.0,exact,ours,usions measuring 49 mm on the right and 45 mm on the le
+valid_1033_a,other,left adrenal gland,left,11.0,exact,both,is a finding in favor of an adenoma of 11 mm in the le
+valid_1034_a,aorta,heart ascending aorta,,40.0,exact,both,with an anterior-posterior diameter of 40 mm.
+valid_1034_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,The diameter of the pulmonary trunk was 30 mm and wider
+valid_1034_a,other,stomach,,25.0,exact,both,", a diverticula measuring approximately 25x21 mm filled wi"
+valid_1038_a,nodule,,right,7.0,exact,ours,arly contoured density of approximately 7x4 mm with punc
+valid_1038_a,nodule,right lung upper lobe,right,4.5,exact,both,oured nodular lesion with a diameter of 4.5 mm is observ
+valid_1038_a,nodule,right lung lower lobe,right,6.0,exact,both,a low density nodule with a diameter of 6 mm (IMA 47)
+valid_1038_a,nodule,middle lobe,right,3.5,exact,ours,obe of the right lung and a diameter of 3.5 mm in the ap
+valid_1038_a,other,right lung upper lobe,,7.0,exact,radgenome,punctate calcification [7x4 mm]
+valid_1040_a,nodule,pleura,right,3.5,exact,both,A 3.5 mm diameter
+valid_1041_a,aorta,,,33.0,exact,ours,aortic arch calibration is 33 mm.
+valid_1041_a,nodule,,,6.0,exact,ours,sal level and a nodule of approximately 6x4 mm are obser
+valid_1041_c,aorta,,,29.0,exact,ours,arcus aorta calibration was measured as 29 mm and it wa
+valid_1041_c,lymph_node,,,25.0,exact,ours,"area, with dimensions of approximately 25x11 mm, although"
+valid_1041_c,pleural_effusion,,right,20.0,max,ours,"g, there is a pleural effusion reaching 20 mm in its th"
+valid_1041_c,lymph_node,,both,21.0,exact,ours,the largest on the right and measuring 21x13 mm.
+valid_1042_a,aorta,aorta,,41.0,exact,both,cending aorta diameter has increased by 41 mm.
+valid_1042_a,nodule,left lung,left,4.0,exact,both,"ary nodules, the largest of which reach 4 mm in diamet"
+valid_1043_a,lymph_node,,,10.0,max,ours,There are lymph nodes measuring up to 10 mm in the sh
+valid_1043_a,lymph_node,,,17.0,exact,ours,uring up to 10 mm in the short axis and 17 mm in the lo
+valid_1047_a,lymph_node,,,7.0,exact,ours,A lymph node with a diameter of 7 mm is observ
+valid_1049_a,aorta,,,38.0,exact,ours,"rior diameter of the ascending aorta is 38 mm, and the"
+valid_1049_a,aorta,,,29.0,exact,ours,"ior diameter of the descending aorta is 29 mm, which is"
+valid_1049_a,lymph_node,right upper,right,9.5,exact,ours,"al dimensions, the largest of which was 9.5 mm in the sh"
+valid_1051_a,pulmonary_artery,pulmonary artery,,33.0,exact,both,Pulmonary trunk calibration is 33 mm and wider
+valid_1057_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,The main pulmonary artery diameter was 30 mm and wider
+valid_1060_a,aorta,heart ascending aorta,,40.0,exact,both,The ascending aorta measures 40 mm in diamet
+valid_1060_a,cyst,mediastinal tissue,,55.0,exact,both,bed thin-walled cystic lesion measuring 55x38 mm in the an
+valid_1060_a,other,right kidney,right,13.0,exact,both,"sections included in the study area, a 13 mm diameter"
+valid_1060_a,other,left kidney,left,2.0,exact,both,millimetric calculus with a diameter of 2 mm in the mi
+valid_1061_a,nodule,left lung lower lobe,left,5.0,exact,both,A nonspecific nodule measuring 5 mm in size i
+valid_1064_a,lymph_node,,,17.0,exact,ours,of which is in the subcarinal area and 17x10 mm in size.
+valid_1064_a,nodule,left lung upper lobe,left,5.0,exact,both,A partially calcific nodule measuring 5x2 mm is observ
+valid_1064_a,focal_lesion,,left,2.0,exact,ours,Density compatible with 2 mm diameter
+valid_1067_a,effusion,,,85.0,exact,ours,-posterior diameter of the effusion was 85 mm at its wi
+valid_1067_b,pulmonary_artery,pulmonary artery,,30.0,exact,both,ation is slightly larger than normal at 30 mm.
+valid_1067_b,aorta,aorta,,36.0,exact,both,aortic arch calibration was measured as 36 mm and was l
+valid_1067_b,pleural_effusion,pleura,left,12.0,exact,both,"the left lung, whose thickness reached 12 mm in the pr"
+valid_1067_c,aorta,,,41.0,exact,ours,"rior diameter of the ascending aorta is 41 mm, and the"
+valid_1067_c,aorta,,,31.0,exact,ours,"ior diameter of the descending aorta is 31 mm, which is"
+valid_1067_c,other,,,30.0,exact,ours,ation is slightly larger than normal at 30 mm.
+valid_1067_c,lymph_node,right upper,right,13.0,exact,ours,pathological lymph nodes with a size of 13 mm on the sh
+valid_1067_c,lymph_node,,,8.5,exact,ours,"ort axis of the largest was measured as 8.5 mm, and ther"
+valid_1067_c,lymph_node,,,10.0,lt,ours,r lymph nodes with short axes less than 1 cm are also
+valid_1067_c,effusion,,right,35.0,exact,ours,"ght hemithorax, reaching a thickness of 3.5 cm in its th"
+valid_1067_c,effusion,thoracic cavity,left,46.0,max,both,An effusion reaching 4.6 cm in thickn
+valid_1067_c,pulmonary_artery,pulmonary artery,,30.0,exact,radgenome,larger than normal [30 mm]
+valid_1067_d,aorta,,,41.0,exact,ours,"rior diameter of the ascending aorta is 41 mm, and the"
+valid_1067_d,aorta,,,31.0,exact,ours,"ior diameter of the descending aorta is 31 mm, which is"
+valid_1067_d,other,,,30.0,exact,ours,ation is slightly larger than normal at 30 mm.
+valid_1067_d,lymph_node,right upper,right,9.0,exact,ours,al aortopulmonary lymph nodes measuring 9 mm in the sh
+valid_1067_d,lymph_node,,,15.0,exact,ours,"ort axis of the largest was measured as 15 mm, and ther"
+valid_1067_d,pleural_effusion,pleura,right,35.0,max,both,A pleural effusion reaching 3.5 cm in thickn
+valid_1068_a,nodule,spleen,,8.0,exact,both,spleen with a diameter of approximately 8 mm.
+valid_1069_a,aorta,heart ascending aorta,,41.0,exact,both,The diameter of the ascending aorta is 41 mm and shows
+valid_1069_a,pulmonary_artery,pulmonary artery,,31.0,exact,both,ameter of the main pulmonary artery was 31 mm and it sh
+valid_1069_a,pericardial_effusion,,,10.0,max,ours,There is an effusion reaching 1 cm in the wi
+valid_1069_a,lymph_node,,,10.0,max,ours,"nal localization, lymph nodes measuring 1 cm in the sh"
+valid_1069_a,pleural_effusion,,bilateral,38.0,exact,ours,"leaves, free pleural effusion measuring 38 mm in thickn"
+valid_1069_a,pleural_effusion,,bilateral,10.0,max,ours,ing 38 mm in thickness on the right and 10 mm on the le
+valid_1069_a,nodule,,both,33.0,exact,ours,with adrenal adenoma with a diameter of 33 mm in the ri
+valid_1069_a,nodule,,both,30.0,exact,ours,of 33 mm in the right adrenal gland and 30 mm in the le
+valid_1069_a,effusion,heart tissue,,10.0,max,radgenome,effusion [1 cm]
+valid_1069_b,aorta,heart ascending aorta,,40.0,exact,both,The ascending aorta is ectatic (40 mm).
+valid_1069_b,focal_lesion,,right,30.0,exact,ours,"nt with adenoma are observed, measuring 30x13 mm on the ri"
+valid_1069_b,focal_lesion,,right,27.0,exact,ours,"ed, measuring 30x13 mm on the right and 27x21 mm on the le"
+valid_1072_a,lymph_node,,left,5.0,exact,ours,cified lymph nodes with a short axis of 5 mm are obser
+valid_1072_a,cyst,left kidney,left,30.0,exact,both,A cortical cyst of 3 cm in diamet
+valid_1074_a,cyst,left kidney,both,120.0,exact,both,Cystic lesions measuring 120x106 mm were obse
+valid_1074_a,cyst,,left,14.0,exact,ours,ly hyperdense lesion with a diameter of 14 mm was obser
+valid_1074_a,focal_lesion,left kidney,,14.0,exact,radgenome,hyperdense lesion [14 mm]
+valid_1076_a,lymph_node,,,12.0,exact,ours,"rved in the prevascular area, measuring 12 mm in short"
+valid_1078_a,pleural_effusion,pleura,,70.0,exact,both,The pleural effusion measured 70 mm at its th
+valid_1082_a,pulmonary_artery,,,40.0,exact,ours,"y has increased, reaching a diameter of 40 mm at its wi"
+valid_1082_a,pulmonary_artery,,right,27.0,exact,ours,eft pulmonary arteries were measured as 27 mm and 23 mm
+valid_1082_a,pulmonary_artery,,right,23.0,exact,ours,"ary arteries were measured as 27 mm and 23 mm, respecti"
+valid_1082_a,lymph_node,mediastinal tissue,,12.0,exact,both,"paratracheal area, with a short axis of 12 mm in diamet"
+valid_1082_a,pleural_effusion,,both,67.0,exact,ours,eural effusions reaching a thickness of 67 mm on the le
+valid_1082_a,pleural_effusion,,both,35.0,exact,ours,ng a thickness of 67 mm on the left and 35 mm on the ri
+valid_1082_b,pulmonary_artery,pulmonary artery,,41.0,exact,both,Pulmonary artery is 41 mm and ectat
+valid_1082_b,pleural_effusion,,bilateral,42.0,exact,ours,"lateral hemithorax, pleural effusion of 42 mm on the ri"
+valid_1082_b,pleural_effusion,,bilateral,11.0,exact,ours,ural effusion of 42 mm on the right and 11 mm on the le
+valid_1083_a,nodule,lower lobe,left,3.5,exact,ours,"in the left lung, the largest measuring 3.5 mm in the lo"
+valid_1083_a,nodule,lower lobe,left,3.0,exact,ours,the lower lobe laterobasal segment and 3 mm in diamet
+valid_1083_a,cyst,,left,13.0,exact,ours,the left kidney midzone and there is a 13 mm diameter
+valid_1084_a,pleural_effusion,pleura,right,35.0,max,both,There is an effusion up to 35 mm on the ri
+valid_1084_a,lymph_node,mediastinal tissue,bilateral,18.0,exact,both,"t the right paratracheal level, and the 18 mm diameter."
+valid_1084_a,nodule,upper lobe,left,20.0,exact,ours,"central part, measured in approximately 20x10 mm, and eval"
+valid_1085_a,nodule,lung,,5.0,lt,both,ecific nodules with diameters less than 5 mm are obser
+valid_1088_a,lymph_node,,bilateral,7.0,exact,ours,Several lymph nodes with a diameter of 7 mm are obser
+valid_1091_a,nodule,pleura,right,7.0,exact,both,A 7x4 mm subpleura
+valid_1092_a,lymph_node,,bilateral,9.0,max,ours,ph nodes with a short diameter of up to 9 mm were obse
+valid_1092_a,mass,left lung lower lobe,left,62.0,exact,both,A mass of approximately 62x32 mm in size w
+valid_1092_a,mass,,,8.0,exact,ours,largest of which reached approximately 8 mm in diamet
+valid_1092_a,nodule,right lung lower lobe,right,4.0,exact,both,nodule with a diameter of approximately 4 mm was obser
+valid_1092_a,focal_lesion,left kidney,left,20.0,exact,both,lesion with a diameter of approximately 2 cm was obser
+valid_1092_a,other,left lung lower lobe,,8.0,exact,radgenome,satellite masses [8 mm]
+valid_1094_a,nodule,right lung,right,3.0,exact,both,There is a 3 mm diameter
+valid_1094_a,cyst,,right,45.0,exact,ours,Cysts of 4.5 cm and 5.5 c
+valid_1094_a,cyst,,right,55.0,exact,ours,Cysts of 4.5 cm and 5.5 cm were obse
+valid_1095_a,aorta,aorta,,30.0,exact,both,The aortic arch calibration is 30 mm.
+valid_1095_a,pulmonary_artery,,,27.0,exact,ours,Pulmonary trunk calibration is 27 mm.
+valid_1095_a,pulmonary_artery,,right,30.0,exact,ours,"Right pulmonary artery calibration is 30 mm, left pul"
+valid_1095_a,pulmonary_artery,,right,25.0,exact,ours,"m, left pulmonary artery calibration is 25 mm."
+valid_1095_a,other,,right,33.0,exact,ours,Its thickness reaches 33 mm on the ri
+valid_1095_a,other,,right,20.0,exact,ours,hickness reaches 33 mm on the right and 20 mm on the le
+valid_1095_a,other,left kidney,left,16.0,exact,both,mation with a diameter of approximately 16 mm is observ
+valid_1097_a,nodule,upper lobe,left,4.5,exact,ours,A nodule with a diameter of 4.5 mm in the an
+valid_1097_a,nodule,upper lobe,left,5.5,exact,ours,"or segment of the left lung upper lobe, 5.5 mm in diamet"
+valid_1097_a,nodule,upper lobe,left,3.5,exact,ours,"ter in the lower lobe superior segment, 3.5 mm in diamet"
+valid_1097_a,nodule,upper lobe,left,5.5,exact,ours,"m in diameter immediately adjacent, and 5.5 mm in diamet"
+valid_1097_a,nodule,right lung lower lobe,right,2.5,exact,both,A 2.5 mm diameter
+valid_1097_b,nodule,lung upper lobe,both,4.5,exact,both,"were observed, the largest of which was 4.5 mm in the an"
+valid_1097_b,focal_lesion,,left,28.0,exact,ours,ns of hypodense fluid density measuring 28 mm in diamet
+valid_1097_b,focal_lesion,,left,25.0,exact,ours,"the upper pole of the left kidney, and 25 mm in diamet"
+valid_1097_c,nodule,left lung upper lobe,both,4.0,exact,both,ic pulmonary nodules with a diameter of 4 mm are obser
+valid_1097_c,other,,,9.0,exact,ours,hypodense appearance with a diameter of 9 mm is observ
+valid_1097_c,cyst,,right,25.0,exact,ours,hypodense appearance with a diameter of 2.5 cm with exop
+valid_1097_c,cyst,,left,27.0,exact,ours,l-defined appearance with a diameter of 27 mm is observ
+valid_1097_c,other,right kidney,,25.0,exact,radgenome,hypodense appearance [2.5 cm]
+valid_1098_a,pleural_effusion,pleura,,50.0,exact,both,at its thickest point at a thickness of 50 mm.
+valid_1099_a,other,lung,both,6.0,exact,both,"calcific LAPs, the largest of which is 6x4 mm, in both"
+valid_1099_a,nodule,lower lobe,right,4.3,exact,ours,"monary nodules, the largest of which is 4.3 mm in diamet"
+valid_1099_a,nodule,lower lobe,right,6.7,exact,ours,"diobasal segment in the right lung, and 6.7 mm in diamet"
+valid_1103_a,nodule,right lung,right,25.0,exact,both,ed solid nodule measuring approximately 25x20 mm in antero
+valid_1105_a,aorta,right upper,right,11.0,exact,ours,phadenomegaly with a narrow diameter of 11 mm in the la
+valid_1105_a,aorta,aorta,,33.0,exact,both,The patterned aorta is 33 mm and has a
+valid_1105_a,pleural_effusion,,right,15.0,max,ours,ht hemithorax with a thickness of up to 1.5 cm.
+valid_1105_a,other,mediastinal tissue,,11.0,exact,radgenome,mediastinal lymphadenomegaly [11 mm]
+valid_1106_a,aorta,,,32.0,exact,ours,The aortic arch calibration is 32 mm.
+valid_1106_a,lymph_node,,,10.0,lt,ours,h nodes with a short axis not exceeding 1 cm are obser
+valid_1107_a,other,left kidney,left,4.0,exact,both,There is a stone with a diameter of 4 mm in the mi
+valid_1110_a,nodule,right lung,right,4.0,exact,both,A 4x2 mm nodule is
+valid_1110_a,nodule,right lung upper lobe,right,2.0,exact,both,A 2 mm diameter
+valid_1110_a,nodule,pleura,right,3.0,exact,both,A 3 mm diameter
+valid_1111_a,other,,,37.0,exact,ours,n fluid attenuation with a dimension of 37 mm at the pa
+valid_1111_a,cyst,right kidney,right,32.0,max,both,han one parapelvic cyst measuring up to 32 mm on the ri
+valid_1117_a,lymph_node,,bilateral,5.0,lt,ours,h nodes with a short diameter less than 5 mm are obser
+valid_1117_a,cyst,right lung upper lobe,right,10.0,exact,both,A 1 cm diameter
+valid_1120_a,lymph_node,,,10.0,max,ours,ph nodes with a short diameter of up to 1 cm are obser
+valid_1120_a,lymph_node,,right,10.0,max,ours,Right hilar short lymph nodes measuring 1 cm in diamet
+valid_1120_a,nodule,upper lobe,right,66.0,exact,ours,seated in the pleura with a diameter of 66 mm in the ri
+valid_1120_a,nodule,upper lobe,right,55.0,exact,ours,and left anterior-posterior diameter of 55 mm is observ
+valid_1120_a,nodule,pleura,,10.0,max,both,"ellite nodules, the largest of which is 1 cm, in the s"
+valid_1121_a,lymph_node,,bilateral,5.0,exact,ours,A few lymph nodes with a diameter of 5 mm are obser
+valid_1121_a,nodule,lower lobe,both,3.0,exact,ours,"or segment of the left lung lower lobe, 3 mm in diamet"
+valid_1122_a,nodule,right middle,both,6.5,exact,ours,sequelae changes and nodules measuring 6.5 mm in size a
+valid_1123_a,nodule,,left,18.0,exact,ours,nodule with a diameter of approximately 18 mm with mill
+valid_1123_a,pulmonary_artery,,,32.0,exact,ours,Pulmonary trunk calibration is 32 mm.
+valid_1123_a,aorta,aorta,,30.0,exact,both,"The aortic arch calibration was 30 mm, slightly"
+valid_1123_a,focal_lesion,left adrenal gland,left,20.0,exact,both,lesion with dimensions of approximately 20x18 mm and a den
+valid_1124_a,aorta,,,35.0,exact,ours,"the thoracic aorta, with a diameter of 35 mm at its wi"
+valid_1124_a,cyst,right kidney,right,18.0,exact,both,There is a cortical cyst of 18 mm in diamet
+valid_1125_a,opacity,left lung upper lobe,left,2.0,exact,both,"upper lobe of the left lung, there is a 2 mm diameter"
+valid_1125_a,nodule,pleura,,4.0,exact,both,There is a 4 mm diameter
+valid_1126_b,pulmonary_artery,,left,12.0,exact,ours,"tery on the left, and its short axis is 12 mm."
+valid_1126_b,other,,right,85.0,exact,ours,"In the right lung, it reaches 8.5 cm in thickn"
+valid_1126_b,pleural_effusion,pleura,left,15.0,exact,both,pleural effusion reaching approximately 1.5 cm in thickn
+valid_1126_c,pulmonary_artery,pulmonary artery,,35.0,exact,both,"Pulmonary trunk calibration is 35 mm, larger t"
+valid_1126_c,pulmonary_artery,pulmonary artery,right,28.0,exact,both,"pulmonary artery measures approximately 28 mm, wider th"
+valid_1126_c,aorta,aorta,,31.0,exact,both,"The aortic arch calibration is 31 mm, wider th"
+valid_1126_c,other,,right,120.0,exact,ours,Its thickness reaches approximately 12 cm in the ri
+valid_1126_c,other,,right,80.0,exact,ours,"its most prominent location, and it was 8 cm in the pr"
+valid_1127_a,pleural_effusion,pleura,left,5.0,exact,both,minimal free pleural effusion measuring 5 mm at its th
+valid_1127_a,other,,,12.0,exact,ours,an accessory spleen with a diameter of 12 mm is observ
+valid_1127_a,cyst,,right,16.0,exact,ours,A hypodense lesion with a diameter of 16 mm is observ
+valid_1127_a,focal_lesion,right kidney,,16.0,exact,radgenome,hypodense lesion [16 mm]
+valid_1131_a,other,right kidney,right,8.0,exact,both,"e sections, hyperdense stones measuring 8x5.5 mm in millim"
+valid_1132_a,nodule,pleura,right,5.0,exact,both,"monary nodules, the largest of which is 5 mm in diamet"
+valid_1135_a,pericardial_effusion,heart,,16.0,exact,both,ere is a pericardial effusion measuring 16mm in its th
+valid_1137_a,nodule,thyroid gland,left,15.0,exact,both,A hypodense nodule with a diameter of 15 mm is observ
+valid_1137_a,nodule,left lung lower lobe,left,4.5,exact,both,"ric dimensions, the largest of which is 4.5 mm in the po"
+valid_1142_a,nodule,thyroid gland,right,15.0,exact,both,"the parenchyma, the largest of which is 15 mm in diamet"
+valid_1142_a,lymph_node,,,3.0,lt,ours,re a few nonspecific millimetric size (<3 mm) lymph no
+valid_1144_a,focal_lesion,abdominal tissue,,20.0,exact,both,ypodense lesion measuring approximately 20x13 mm in size i
+valid_1144_a,focal_lesion,,left,5.0,exact,ours,", a hypodense lesion with a diameter of 5 mm with a co"
+valid_1146_a,aorta,aorta,,35.0,exact,both,with an anterior-posterior diameter of 35 mm.
+valid_1146_a,nodule,liver,,9.0,exact,both,"odular lesions, the largest of which is 9 mm in diamet"
+valid_1147_b,other,thoracic vertebrae 5 (t5),,7.0,exact,both,"hemangioma in the first plan, measuring 7 mm in size."
+valid_1148_a,lymph_node,,,6.0,max,ours,lymph nodes with a short axis reaching 6 mm were obse
+valid_1148_a,nodule,lower lobe,right,6.0,max,ours,There is a stable nodule of 6 mm in the su
+valid_1148_a,nodule,lower lobe,right,6.5,exact,ours,the superior lobe of the right lung and 6.5 mm in the po
+valid_1148_a,nodule,right lower,right,2.5,exact,ours,"In the right lower lobe posterobasal, a 2.5 mm nodule is"
+valid_1148_a,other,right lung lower lobe,,2.5,exact,radgenome,parenchymal changes [2.5 mm]
+valid_1148_b,nodule,lower lobe,right,6.5,exact,ours,A stable nodule with a size of 6.5 mm in the su
+valid_1148_b,nodule,lower lobe,right,2.5,exact,ours,the superior lobe of the right lung and 2.5 mm in the po
+valid_1151_a,lymph_node,,,17.0,max,ours,e are small lymph nodes measuring up to 17 mm in the me
+valid_1154_a,nodule,left lung lower lobe,left,9.0,exact,both,ipheral area and measures approximately 6x9 mm in size.
+valid_1154_a,pulmonary_artery,pulmonary artery,,38.0,exact,both,The main pulmonary artery diameter was 38 mm and wider
+valid_1155_a,pulmonary_artery,pulmonary artery,,29.0,exact,both,"Pulmonary trunk calibration is 29 mm, wider th"
+valid_1155_a,aorta,aorta,,30.0,exact,both,"The aortic arch calibration is 30 mm, wider th"
+valid_1155_a,nodule,right adrenal gland,right,8.0,exact,both,se nodular formation with a diameter of 8 mm is observ
+valid_1158_a,nodule,right lung upper lobe,right,2.5,exact,both,c parenchymal nodule with a diameter of 2.5 mm was obser
+valid_1159_a,nodule,pleura,right,7.0,exact,both,A subpleural nodule of 7 mm in diamet
+valid_1159_a,other,liver,,210.0,exact,both,nsion of the liver is above normal with 21 cm as far as
+valid_1159_a,cyst,right kidney,right,54.0,exact,both,"phytic cortical cyst with a diameter of 5.4 cm, lobulate"
+valid_1163_a,nodule,right lung,right,3.0,exact,both,c parenchymal nodule with a diameter of 3 mm was obser
+valid_1167_a,mass,,,51.0,exact,ours,The longest diameter of the mass was 51 mm at its wi
+valid_1167_a,nodule,lower lobe,left,5.0,exact,ours,"nges, there is another nodule measuring 5 mm in diamet"
+valid_1167_a,lymph_node,,,9.0,exact,ours,arinal region and its short diameter is 9 mm.
+valid_1169_a,nodule,lung,bilateral,5.0,max,both,A few bilateral nodules up to 5 mm in size w
+valid_1170_a,pulmonary_artery,,,36.0,exact,ours,"ameter of the main pulmonary artery was 36 mm, increase"
+valid_1170_a,other,right kidney,right,3.0,exact,both,3 mm diameter
+valid_1170_b,pulmonary_artery,pulmonary artery,,36.0,exact,both,The main pulmonary artery diameter was 36 mm and wider
+valid_1170_b,lymph_node,,,12.0,exact,ours,acheal region and its short diameter is 12 mm.
+valid_1170_b,other,right kidney,right,4.0,exact,both,There is a stone with a diameter of 4 mm in the lo
+valid_1173_a,nodule,right lung upper lobe,right,3.0,exact,both,nodule with a diameter of approximately 3 mm is observ
+valid_1173_a,nodule,left lung lower lobe,left,4.0,exact,both,A nonspecific nodule with a diameter of 4 mm is observ
+valid_1173_a,nodule,,left,5.0,exact,ours,There is a 5x3 mm nonspecif
+valid_1175_a,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta measures 39 mm in diamet
+valid_1175_a,nodule,right lung middle lobe,right,5.5,exact,both,c parenchymal nodule with a diameter of 5.5 mm was obser
+valid_1178_a,focal_lesion,,left,13.0,exact,ours,"er dark areas, the largest of which was 13x10 mm, showing"
+valid_1178_a,lymph_node,,both,26.0,exact,ours,ly appeared lymphadenopathies measuring 26x17 mm on the ri
+valid_1178_a,lymph_node,,both,21.0,exact,ours,ies measuring 26x17 mm on the right and 21x10 mm on the le
+valid_1184_a,cyst,pleura,right,14.0,exact,both,There is a 14 mm thin-wall
+valid_1184_b,cyst,right lung lower lobe,right,16.0,exact,both,An air cyst with a diameter of 16 mm was obser
+valid_1184_c,cyst,right lung lower lobe,right,16.0,exact,both,An air cyst with a diameter of 16 mm was obser
+valid_1186_a,nodule,right breast,right,21.0,exact,both,ll-circumscribed nodular lesion area of 21x18 mm was obser
+valid_1186_a,nodule,pleura,both,3.0,exact,both,ic subpleural nodule with a diameter of 3 mm was obser
+valid_1191_a,nodule,pleura,both,3.0,max,both,ural subpleural nodules measuring up to 3 mm are obser
+valid_1192_a,nodule,lower lobe,both,13.0,exact,ours,"CC in both lungs, the size of which was 13 mm in the lo"
+valid_1192_a,nodule,lower lobe,both,10.0,exact,ours,"segment on the right, and approximately 10 mm in the le"
+valid_1192_b,pleural_effusion,pleura,right,20.0,exact,both,"In addition, 20 mm deep free"
+valid_1196_a,nodule,left lung lower lobe,left,4.0,exact,both,4 mm in diamet
+valid_1197_a,lymph_node,right upper,right,15.0,exact,ours,racheal area and measures approximately 15x9 mm.
+valid_1199_a,aorta,aorta,,33.0,exact,both,The aortic arch measures 33 mm.
+valid_1199_a,nodule,pleura,right,3.0,exact,both,A subpleural 3 mm diameter
+valid_1199_a,nodule,left lung upper lobe,left,2.0,exact,both,A nonspecific nodule with a diameter of 2 mm is observ
+valid_1200_a,cyst,right kidney,right,88.0,max,both,consistent with a cyst measuring up to 78x88 mm is observ
+valid_1202_a,aorta,heart ascending aorta,,41.0,exact,both,rior diameter of the ascending aorta is 41 mm and is mi
+valid_1203_a,aorta,aorta,,31.0,exact,both,The aortic arch calibration is 31 mm wider tha
+valid_1203_a,lymph_node,,,14.0,exact,ours,nary window and measuring approximately 14x9 mm.
+valid_1203_a,nodule,right lung upper lobe,right,2.0,exact,both,A 2 mm diameter
+valid_1203_a,nodule,left lung,,4.0,exact,both,"A little more caudally, there is a 4x2 mm nodule in"
+valid_1203_a,nodule,lingula,left,4.0,exact,ours,A 4x2 mm nodule is
+valid_1203_a,nodule,lung lower lobe,left,3.0,exact,both,A subpleural nodule with a diameter of 3 mm is observ
+valid_1203_a,nodule,lower lobe,,3.0,exact,ours,A subplebral nodule with a diameter of 3 mm is observ
+valid_1209_a,lymph_node,,,11.0,max,ours,ore than one short axis measuring up to 11 mm are obser
+valid_1209_a,other,right lung,right,44.0,max,both,"ed in the main fissure, measuring up to 44 mm in size."
+valid_1209_a,cyst,,left,41.0,exact,ours,ucture with fluid attenuation measuring 41 mm in the le
+valid_1211_a,pulmonary_artery,pulmonary artery,,29.0,exact,both,Pulmonary artery calibration was 29mm and fusif
+valid_1211_a,pleural_effusion,,bilateral,32.0,exact,ours,"aves, a free pleural effusion measuring 32 mm in thickn"
+valid_1211_a,pleural_effusion,,bilateral,19.0,exact,ours,ring 32 mm in thickness on the left and 19 mm on the ri
+valid_1211_a,other,,,12.0,exact,ours,an accessory spleen with a diameter of 12 mm was obser
+valid_1212_a,nodule,left lung,left,7.0,exact,both,There is a 7 mm diameter
+valid_1213_a,lymph_node,,,8.0,exact,ours,"monary window, with a short diameter of 8 mm and witho"
+valid_1213_a,nodule,upper lobe,right,5.5,exact,ours,There is a nodule measuring 5x5.5 mm in the an
+valid_1214_a,lymph_node,,,8.0,exact,ours,lymph nodes with a short axis measuring 8 mm in the pa
+valid_1214_a,nodule,left lung upper lobe,left,6.0,exact,both,patchy nodular ground-glass density of 6 mm in diamet
+valid_1216_a,aorta,aorta,,30.0,exact,both,"The aortic arch calibration is 30 mm, slightly"
+valid_1216_a,focal_lesion,,right,3.0,exact,ours,"ved, the largest in the middle part and 3 mm in diamet"
+valid_1216_a,focal_lesion,,left,2.0,exact,ours,There is also a density compatible with 2 mm diameter
+valid_1216_a,other,right kidney,,3.0,exact,radgenome,3 calculi [3 mm]
+valid_1219_a,consolidation,pleura,right,102.0,exact,both,ight lung lower lobe basal and measured 102x36 mm.
+valid_1223_a,nodule,left lung lower lobe,both,5.0,exact,both,nspecific parenchymal nodules measuring 5 mm in diamet
+valid_1226_a,other,right kidney,right,4.0,exact,both,upper calyceal stone with a diameter of 4 mm in the ri
+valid_1226_a,other,spleen,,122.0,exact,both,The spleen is slightly enlarged with 122x67 mm.
+valid_1227_a,nodule,liver,left,11.0,exact,both,odense nodular lesion compatible with a 11 mm diameter
+valid_1228_a,focal_lesion,liver,,7.5,exact,both,A hypodense lesion with a diameter of 7.5 mm was obser
+valid_1230_a,lymph_node,,right,5.0,exact,ours,"egion, the short axis of the largest is 5 mm, some of"
+valid_1230_a,nodule,right lung middle lobe,right,7.5,exact,both,c parenchymal nodule with a diameter of 7.5 mm was obser
+valid_1230_a,nodule,right lung upper lobe,right,4.0,exact,both,c parenchymal nodule with a diameter of 4 mm was obser
+valid_1231_a,pulmonary_artery,,right,31.0,exact,ours,"eft pulmonary arteries were measured as 31 mm, 27 mm an"
+valid_1231_a,pulmonary_artery,,right,27.0,exact,ours,"monary arteries were measured as 31 mm, 27 mm and 24 mm"
+valid_1231_a,pulmonary_artery,,right,24.0,exact,ours,"eries were measured as 31 mm, 27 mm and 24 mm, respecti"
+valid_1231_a,lymph_node,,,10.0,lt,ours,"inum, lymph nodes with short axes below 1 cm that did"
+valid_1231_a,pleural_effusion,,left,44.0,max,ours,An effusion reaching 4.4 cm in diamet
+valid_1231_a,nodule,right lung upper lobe,right,4.6,exact,both,Parenchymal nodules with a diameter of 4.6 mm were obse
+valid_1231_a,nodule,left kidney,left,11.0,exact,both,A hyperdense nodular lesion with 11 mm diameter
+valid_1234_a,nodule,right thyroid,right,10.0,exact,both,s a hypodense nodule with a diameter of 10 mm in the ri
+valid_1235_a,nodule,lower lobe,left,5.0,exact,ours,"of the left lung lower lobe, there is a 5 mm-sized nod"
+valid_1235_b,nodule,left lung lower lobe,left,5.0,exact,both,d glass density measuring approximately 5 mm in diamet
+valid_1237_a,cyst,right kidney,right,44.0,exact,both,A 44x22 mm cortical
+valid_1238_a,nodule,thyroid gland,right,25.0,exact,both,", the largest of which is approximately 25 mm in diamet"
+valid_1238_a,nodule,left adrenal gland,left,17.0,exact,both,A nodular appearance of approximately 17 mm in diamet
+valid_1239_a,lymph_node,,,8.0,max,ours,tinum with a short axis measuring up to 8 mm.
+valid_1240_a,other,,,15.0,exact,ours,Its diameter was measured as 15 mm adjacent
+valid_1240_a,other,,,25.0,exact,ours,he short diameter of the larger one was 2.5 cm.
+valid_1240_a,other,,,20.0,exact,ours,It is 2 cm in the ol
+valid_1241_a,lymph_node,,both,11.0,exact,ours,ymph nodes with a fatty hilus measuring 11 mm in diamet
+valid_1241_a,lymph_node,,both,11.0,exact,ours,"st on the left, and a short diameter of 11 mm."
+valid_1241_a,nodule,pleura,left,7.5,exact,both,A pleural-based nodule of 7.5x4 mm in size i
+valid_1247_a,nodule,right lung lower lobe,both,5.5,exact,both,There are nonspecific nodules measuring 5.5 mm in size i
+valid_1247_a,focal_lesion,,right,2.5,exact,ours,"Hepatosteatosis, a 2.5 mm stone in"
+valid_1247_a,focal_lesion,,right,10.0,exact,ours,"right kidney, and a hypodense lesion of 10 mm diameter"
+valid_1248_a,lymph_node,,right,10.0,exact,ours,odes with a short axis of approximately 1 cm are obser
+valid_1248_a,nodule,lower lobe,right,14.0,exact,ours,A 14 mm diameter
+valid_1248_a,other,pleura,,4.0,exact,both,ated hyperdense area with a diameter of 4 mm with a ba
+valid_1250_a,lymph_node,,,9.0,exact,ours,"meter of the largest were approximately 9 mm, were not"
+valid_1252_a,aorta,,,38.0,exact,ours,"rior diameter of the ascending aorta is 38 mm, which is"
+valid_1252_a,other,,right,2.0,exact,ours,2 mm diameter
+valid_1253_a,aorta,aorta,,46.0,exact,both,"the mediastinum, the ascending aorta is 46 mm and is ec"
+valid_1253_a,lymph_node,,right,13.0,exact,ours,"Lymph nodes with increasing size (13x10 mm, the larg"
+valid_1253_a,lymph_node,,right,24.0,max,ours,"g size (13x10 mm, the largest) reaching 24x17 mm, especial"
+valid_1253_a,nodule,right lower,both,13.0,exact,ours,"s are observed, the largest of which is 13 mm in the me"
+valid_1253_a,nodule,right lower,both,15.0,exact,ours,sal segment in the right lower lobe and 15 mm in the le
+valid_1254_a,cyst,,,40.0,exact,ours,a well-defined hypodense lesion area of 40x34 mm was obser
+valid_1254_a,focal_lesion,liver,,40.0,exact,radgenome,hypodense lesion [40x34 mm]
+valid_1258_a,nodule,lung,both,10.0,exact,both,"oth lungs, the largest of which reaches 10 mm in diamet"
+valid_1258_a,focal_lesion,upper lobe,left,28.0,exact,ours,A soft tissue density of 28x8 mm is observ
+valid_1258_a,focal_lesion,,,19.0,exact,ours,"inal organs included in the sections, a 19 mm hypodense"
+valid_1258_b,nodule,left lung upper lobe,left,13.0,exact,both,"parate lesions, the largest of which is 13x7 mm."
+valid_1259_a,nodule,pleura,right,6.5,exact,both,nspecific parenchymal nodules measuring 6.5 mm in diamet
+valid_1262_a,lymph_node,,bilateral,10.0,lt,ours,es with nonspecific diameters less than 1 cm.
+valid_1263_a,aorta,aorta,,39.0,exact,both,ior diameter of the ascending aorta was 39 mm and was a
+valid_1263_a,other,,right,2.0,exact,ours,"right kidney, the largest of which was 2 mm in diamet"
+valid_1263_a,other,,right,3.0,exact,ours,"of the left kidney, with a diameter of 3 mm."
+valid_1263_a,nodule,left kidney,left,2.5,exact,both,dense nodular lesion with a diameter of 2.5 mm was obser
+valid_1263_a,other,gallbladder,,20.0,exact,both,"Two stones, the size of which reached 2 cm, were obs"
+valid_1265_a,nodule,left lower,left,14.0,exact,ours,a bud tree appearance of approximately 10x14 mm in the po
+valid_1265_a,other,left lung lower lobe,,14.0,exact,radgenome,infective pathology [10x14 mm]
+valid_1266_a,effusion,,bilateral,39.0,exact,ours,"In the bilateral hemithorax, 39 mm effusion"
+valid_1266_a,effusion,,bilateral,45.0,exact,ours,"thorax, 39 mm effusion on the right and 45 mm on the le"
+valid_1266_a,nodule,left lung upper lobe,both,11.0,exact,both,"ung parenchyma, the largest of which is 11 mm in diamet"
+valid_1266_a,nodule,lingula,left,11.0,exact,ours,There are also 11 mm diameter
+valid_1266_a,lymph_node,,,8.0,exact,ours,erging lymph nodes with a short axis of 8 mm located i
+valid_1267_a,lymph_node,,bilateral,10.0,lt,ours,ph nodes with a short axis smaller than 1 cm persist i
+valid_1267_b,nodule,thyroid gland,left,24.0,exact,both,ral hypodense nodule with a diameter of 24 mm was obser
+valid_1267_b,lymph_node,,bilateral,22.5,exact,ours,"le lymph nodes, the largest of which is 22.5x14 mm in size."
+valid_1267_b,consolidation,lower lobe,left,24.0,exact,ours,Focal consolidation of 24x19 mm (15x13 mm
+valid_1267_b,consolidation,lower lobe,left,15.0,exact,ours,Focal consolidation of 24x19 mm (15x13 mm in the pr
+valid_1267_b,mass,liver,,28.0,exact,both,g subcapsular lesion with a diameter of 28 mm with fain
+valid_1267_c,nodule,thyroid gland,left,24.0,exact,both,is a hypodense nodule of approximately 24x22 mm in the le
+valid_1267_c,pericardial_effusion,,,9.0,exact,ours,"of the heart, and an effusion measuring 9 mm in the de"
+valid_1267_c,lymph_node,,bilateral,8.0,exact,ours,"al hilus level, the largest of which is 8 mm in diamet"
+valid_1267_c,nodule,lower lobe,left,7.0,exact,ours,he nodule was measured as approximately 7x6 mm.
+valid_1268_a,nodule,left lung lower lobe,left,2.0,exact,both,There is a 2 mm diameter
+valid_1269_a,nodule,right lung upper lobe,both,4.0,exact,both,imetric nodules measuring approximately 4 mm in diamet
+valid_1271_a,aorta,,,39.0,exact,ours,The ascending aorta was measured 39 mm and the d
+valid_1271_a,aorta,,,30.0,exact,ours,measured 39 mm and the descending aorta 30 mm.
+valid_1273_a,nodule,right lung,right,3.0,lt,both,Two nonspecific nodular densities below 3 mm in diamet
+valid_1275_a,pulmonary_artery,,,30.0,exact,ours,The main pulmonary artery diameter was 30 mm and it wa
+valid_1277_a,aorta,heart ascending aorta,,40.0,exact,both,"rior diameter of the ascending aorta is 40 mm, above no"
+valid_1277_a,lymph_node,right upper,right,10.0,lt,ours,ith aortopulmonary short axes less than 1 cm were obse
+valid_1281_a,nodule,,left,12.0,exact,ours,parenchyma is smaller than normal and a 12 mm suspiciou
+valid_1281_a,lymph_node,,,29.0,max,ours,Multiple lymph nodes measuring up to 29x18 mm are obser
+valid_1281_a,effusion,thoracic cavity,right,34.0,exact,both,There is an effusion measuring 34 mm in thickn
+valid_1282_a,lymph_node,,both,10.0,lt,ours,mph nodes with short axes not exceeding 1 cm are obser
+valid_1284_a,lymph_node,,left,8.3,exact,ours,Lymph nodes measuring 8.3 mm in the sh
+valid_1284_a,lymph_node,,left,11.6,exact,ours,.3 mm in the short axis of the largest (11.6 mm in the pr
+valid_1284_a,nodule,,left,10.0,lt,ours,"axilla, there are lymph nodes less than 1 cm in short"
+valid_1284_a,nodule,right upper,right,10.0,lt,ours,r lymph nodes with short axes less than 1 cm were obse
+valid_1284_a,pleural_effusion,pleura,left,16.0,max,both,Pleural effusion reaching 16 mm in thickn
+valid_1287_a,other,,right,3.0,exact,ours,3 mm diameter
+valid_1289_a,pulmonary_artery,pulmonary artery,,30.0,exact,both,The main pulmonary artery diameter was 30 mm and wider
+valid_1291_a,lymph_node,,,10.0,lt,ours,mph nodes with short axes not exceeding 1 cm in the me
+valid_1292_a,other,,,50.0,exact,ours,Tracheostomy cannula ending 5 cm proximal
+valid_1294_a,other,,,40.0,exact,ours,Measured at 40mm.
+valid_1294_a,lymph_node,,,10.0,lt,ours,"ymph nodes, some of which do not exceed 1 cm in short"
+valid_1294_a,lymph_node,,,5.0,lt,ours,h nodes with a short axis not exceeding 5 mm are obser
+valid_1294_a,pleural_effusion,,right,35.0,max,ours,There is pleural effusion reaching 3.5 cm at its wi
+valid_1295_a,aorta,heart ascending aorta,,39.0,exact,both,The ascending aorta is 39 mm and ectat
+valid_1295_a,lymph_node,,right,9.0,max,ours,Lymph nodes with short axes reaching 9 mm are obser
+valid_1295_a,lymph_node,,right,25.0,exact,ours,y lesion (lymph node?) of approximately 25x20 mm in the sc
+valid_1295_a,mass,upper lobe,right,79.0,exact,ours,"the right lung, with an AP diameter of 79 mm at its wi"
+valid_1295_a,nodule,lung lower lobe,both,7.0,exact,both,"ung parenchyma, the largest of which is 7 mm in diamet"
+valid_1295_a,nodule,,right,22.0,exact,ours,"nodular lesions are observed, measuring 22x13 mm in the ge"
+valid_1295_a,nodule,,right,14.0,exact,ours,he genus of the right adrenal gland and 14x13 mm in the ge
+valid_1298_a,nodule,right lung lower lobe,right,8.0,max,both,spiculated contours and measuring up to 8 mm in size i
+valid_1299_a,aorta,heart ascending aorta,,45.0,exact,both,The ascending aorta is ectatic (45 mm).
+valid_1299_a,other,,,131.0,exact,ours,Spleen size increased (131 mm).
+valid_1303_a,lymph_node,,,20.0,exact,ours,area and its short axis is measured as 20 mm.
+valid_1303_a,aorta,,,32.0,exact,ours,he diameter of the descending aorta was 32 mm at its wi
+valid_1303_a,nodule,pleura,both,5.0,exact,both,"pleural region, the largest of which is 5 mm in diamet"
+valid_1303_a,aorta,,,29.0,exact,ours,horacic aorta at the inferior level was 29 mm.
+valid_1304_a,focal_lesion,right breast,right,25.0,exact,both,A well-defined lesion area of 25x22 mm was obser

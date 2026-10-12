@@ -1,0 +1,138 @@
+# MedARC Variant B -- select+merge per anatomy, variable-length output.
+#
+# Same writer / schedule / LoRA / DDP-2 launch as Variant A. Only difference:
+# the pool function per anatomy is MedARC's full select+merge (adaptive K_k
+# primary tokens covering cumulative-mass tau, plus C_k=max(rho*n_k, 1) merged
+# context anchors), instead of a single weighted mean.
+#
+# Expected sequence length: measured on 8 val scans with the defaults below,
+# average ~640 tokens/scan (range ~525-720). Between mean-pool (K=63) and
+# global Perceiver (L=1728). The number is data-dependent per scan -- the
+# model's collator right-pads to the batch max and supplies a per-position
+# vmask that the LM's attention_mask consumes.
+#
+# eff-batch stays at 24, but per-device batch is smaller because the LLM
+# context is longer (~150-300 vs 63 tokens); if step time or VRAM becomes a
+# concern, tune per_device_batch_size and gradient_accumulation_steps to keep
+# eff-batch=24.
+
+# ---- Models
+qwen_model_id: Qwen/Qwen3.5-2B-Base
+attn_implementation: flash_attention_2
+
+# ---- LoRA (matched to Variant A + Anat arms)
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+# ---- Vision pool: MedARC select+merge per anatomy (variable length out)
+vision_pool_mode: anatomical_medarc_selectmerge
+anatomical_labels_config: image_route/configs/anatomical_labels_v2.yaml
+num_anatomies: 63
+
+# MedARC hyperparameters -- paper defaults from
+# paper/MedARC/Qwen-VL-Series-Finetune/src/eval/eval_med_volume_dins_common.py
+# (build_parser: tau=0.9, ρ=0.05, T_vfm=0.2). K_max_per_anatomy is our own cap
+# to keep any pathological anatomy from swallowing the token budget.
+#
+# weights_threshold=0.3 is our deviation from a strict "majority ownership"
+# rule (0.5). Rationale: thin/tubular anatomies (bronchi, subclavian arteries,
+# pulmonary vein, left atrial appendage) are <8mm across; at patch size 8mm
+# they never dominate any single patch, so a 0.5 threshold drops them
+# entirely. Empirically on 8 val scans:
+#     thr  active/63  tokens/scan
+#     0.5     42.4       494
+#     0.3     51.9       639     <- +10 anatomies for +30% tokens; sweet spot
+#     0.2     53.8       718
+#     0.1     54.8       820
+# 0.5->0.3 recovers airway + all thin vessels for only ~145 more tokens/scan.
+# Boundary patches will double-count under adjacent slots (LUL + LLL, etc.);
+# the LLM's attention + LoRA is expected to learn to weight informative
+# vs redundant tokens rather than us hand-tuning them out.
+medarc_kwargs:
+  tau: 0.9                  # cumulative-mass threshold for primary selection
+  rho: 0.05                 # contextual-anchor rate
+  T_vfm: 0.2                # importance temperature
+  K_max_per_anatomy: 8      # safety cap on primary tokens per anatomy
+  weights_threshold: 0.3    # includes thin vessels/airways (see table above)
+  # Empty-ids slots in the YAML (47=global_mean, 48=global_attn) are handled
+  # by NAME to preserve Anat-63 parity:
+  #   slot 47 -> arithmetic mean over all 13824 patches (1 token)
+  #   slot 48 -> COLIPRI's frozen AttentionPool1D over all 13824 patches (1 token)
+  # No config knob needed -- classify_empty_ids_slots() dispatches on name.
+  #
+  # include_whole_volume_digest ADDITIONALLY appends a MedARC-selectmerge
+  # segment over the whole volume (K_max + global_slot_C_max = 28 tokens) at
+  # the end of every sample. This is a SEPARATE channel from slots 47, 48 and
+  # provides multi-token coverage of unlabeled anatomy / pathology (chest wall
+  # lesions, subcutaneous edema, mediastinal fat stranding, breast findings,
+  # foreign bodies) that no VISTA slot captures individually.
+  global_slot_C_max: 20               # anchor cap for whole-volume runs
+  include_whole_volume_digest: true   # append 28 more tokens per scan (default on)
+
+# ---- Chat template mode -- OFF
+use_chat_template: false
+use_vision_sentinels: false
+
+# ---- Precision
+projector_dtype: fp32
+
+# ---- Data (identical to Variant A -- same caches)
+ct_rate_root: /workspace/data/ct_rate
+train_reports_csv: /workspace/data/ct_rate/reports/train_stratified_seed0_reports.csv
+val_reports_csv:   /workspace/data/ct_rate/reports/dev_stratified_seed0_reports.csv
+# Stratified dev CSV lists volumes from CT-RATE TRAIN, so the val cache paths
+# point at the same TRAIN cache as train_reports_csv -- Dataset._exists filters
+# to just the dev-subset stems. Held-out CT-RATE val is reserved for the
+# post-training eval scripts, which override these paths.
+embeddings_dir_train: /workspace/data/ct_rate_embeddings/train
+embeddings_dir_val:   /workspace/data/ct_rate_embeddings/train
+weights_dir_train:    /workspace/data/ct_rate_embeddings/anatomical_weights/train
+weights_dir_val:      /workspace/data/ct_rate_embeddings/anatomical_weights/train
+preprocess_cache_train: /workspace/data/ct_rate/_colipri_cache/train
+preprocess_cache_val:   /workspace/data/ct_rate/_colipri_cache/validation
+train_max_samples: null
+val_max_samples: null
+max_response_tokens: 640
+
+image_size: 192
+
+# ---- Optimizer / schedule
+# Same eff-batch 24 as Variant A. If OOM at bs=8 (longer sequences than
+# Variant A), drop per_device_batch_size to 6 and bump accum to 4.
+per_device_batch_size: 8
+per_device_eval_batch_size: 8
+gradient_accumulation_steps: 3
+epochs: 16
+projector_lr: 1.0e-3
+llm_lr: 3.0e-4
+learning_rate: 3.0e-4
+warmup_steps: 0
+lr_scheduler_type: cosine
+two_stage_warmup:
+  stage1_frac: 0.25
+  stage2_frac: 0.0625
+weight_decay: 0.0
+projector_weight_decay: 0.01
+adam_epsilon: 1.0e-6
+max_grad_norm: 1.0
+seed: 0
+
+# ---- I/O
+output_dir: /workspace/checkpoints/anatomical_medarc_selectmerge_qwen3_5_2b
+run_name: anatomical_medarc_selectmerge_qwen3_5_2b
+wandb_project: vlm_rrg
+num_workers: 6
+prefetch_factor: 2
+gradient_checkpointing: false
+logging_steps: 20
+eval_strategy: epoch
+eval_steps: 999999
+save_strategy: epoch
+save_steps: 999999
+save_total_limit: 3
+
+# ---- Inference defaults
+gen_temperature: 0.7
+gen_top_p: 0.9

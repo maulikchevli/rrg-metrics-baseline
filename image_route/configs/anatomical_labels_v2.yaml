@@ -1,0 +1,90 @@
+# Extended anatomy slot list (K=63): 47 individual anatomies + 2 global +
+# 10 SYSTEM tokens + 4 VISTA-3D lesion tokens.
+#
+# This is a SUPERSET of anatomical_labels.yaml (K=49). Extraction runs once
+# and produces K=63 .pt files; training configs slice via `num_anatomies`:
+#   - num_anatomies=59 -> anatomical + systems arm (drops lesion slots 59-62)
+#   - num_anatomies=63 -> anatomical + systems + lesions arm (full K)
+#
+# Slot ordering below MUST match the v1 config for slots 0-48 exactly (so a
+# K=63 cache also serves as a superset of the K=49 cache — same underlying
+# pooled vectors at those positions).
+
+num_slots: 63
+
+slots:
+  # ---- Slots 0-46: 47 individual anatomies (unchanged from K=49 config) ----
+  - {slot: 0,  name: left_lung_upper_lobe,        ids: [28]}
+  - {slot: 1,  name: left_lung_lower_lobe,        ids: [29]}
+  - {slot: 2,  name: right_lung_upper_lobe,       ids: [30]}
+  - {slot: 3,  name: right_lung_middle_lobe,      ids: [31]}
+  - {slot: 4,  name: right_lung_lower_lobe,       ids: [32]}
+  - {slot: 5,  name: trachea,                     ids: [57]}
+  - {slot: 6,  name: airway,                      ids: [132]}
+  - {slot: 7,  name: thyroid_gland,               ids: [126]}
+  - {slot: 8,  name: esophagus,                   ids: [11]}
+  - {slot: 9,  name: brachiocephalic_trunk,       ids: [109]}
+  - {slot: 10, name: left_subclavian_artery,      ids: [123]}
+  - {slot: 11, name: right_subclavian_artery,     ids: [124]}
+  - {slot: 12, name: left_brachiocephalic_vein,   ids: [110]}
+  - {slot: 13, name: right_brachiocephalic_vein,  ids: [111]}
+  - {slot: 14, name: heart,                       ids: [115]}
+  - {slot: 15, name: aorta,                       ids: [6]}
+  - {slot: 16, name: pulmonary_vein,              ids: [119]}
+  - {slot: 17, name: left_atrial_appendage,       ids: [108]}
+  - {slot: 18, name: superior_vena_cava,          ids: [125]}
+  - {slot: 19, name: inferior_vena_cava,          ids: [7]}
+  - {slot: 20, name: vertebrae_thoracic,          ids: [38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49]}
+  - {slot: 21, name: vertebrae_lumbar,            ids: [33, 34, 35, 36, 37]}
+  - {slot: 22, name: vertebrae_cervical,          ids: [50, 51]}
+  - {slot: 23, name: vertebrae_sacral,            ids: [127]}
+  - {slot: 24, name: ribs_left,                   ids: [63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74]}
+  - {slot: 25, name: ribs_right,                  ids: [75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86]}
+  - {slot: 26, name: left_humerus,                ids: [87]}
+  - {slot: 27, name: right_humerus,               ids: [88]}
+  - {slot: 28, name: left_scapula,                ids: [89]}
+  - {slot: 29, name: right_scapula,               ids: [90]}
+  - {slot: 30, name: left_clavicula,              ids: [91]}
+  - {slot: 31, name: right_clavicula,             ids: [92]}
+  - {slot: 32, name: spinal_cord,                 ids: [121]}
+  - {slot: 33, name: sternum,                     ids: [122]}
+  - {slot: 34, name: costal_cartilages,           ids: [114]}
+  - {slot: 35, name: liver,                       ids: [1]}
+  - {slot: 36, name: spleen,                      ids: [3]}
+  - {slot: 37, name: left_kidney,                 ids: [14]}
+  - {slot: 38, name: right_kidney,                ids: [5]}
+  - {slot: 39, name: pancreas,                    ids: [4]}
+  - {slot: 40, name: gallbladder,                 ids: [10]}
+  - {slot: 41, name: stomach,                     ids: [12]}
+  - {slot: 42, name: left_adrenal_gland,          ids: [9]}
+  - {slot: 43, name: right_adrenal_gland,         ids: [8]}
+  - {slot: 44, name: small_bowel,                 ids: [19]}
+  - {slot: 45, name: duodenum,                    ids: [13]}
+  - {slot: 46, name: colon,                       ids: [62]}
+
+  # ---- Slots 47-48: 2 global tokens (unchanged from K=49) ----
+  - {slot: 47, name: global_mean,                 ids: []}       # arithmetic mean over all 13,824 patches
+  - {slot: 48, name: global_attn,                 ids: []}       # COLIPRI's own frozen AttentionPool1D
+
+  # ---- Slots 49-58: 10 SYSTEM tokens (unions of existing anatomy labels) ----
+  # Lungs get 3 tokens (L/R/whole) per user's brief. Other systems get one union
+  # each, mirroring the slide groupings 1:1.
+  - {slot: 49, name: left_lung,          ids: [28, 29]}                                                             # LUL + LLL
+  - {slot: 50, name: right_lung,         ids: [30, 31, 32]}                                                          # RUL + RML + RLL
+  - {slot: 51, name: whole_lung,         ids: [28, 29, 30, 31, 32]}                                                  # all 5 lobes
+  - {slot: 52, name: airway_system,      ids: [57, 132]}                                                             # trachea + bronchial airway
+  - {slot: 53, name: mediastinum_all,    ids: [11, 109, 123, 124, 110, 111]}                                         # esophagus + 5 vessels
+  - {slot: 54, name: heart_all,          ids: [115, 6, 119, 108, 125, 7]}                                            # heart + aorta + PV + LAA + SVC + IVC
+  - {slot: 55, name: vertebrae_all,      ids: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 127]}  # 20 vertebrae union
+  - {slot: 56, name: ribs_all,           ids: [63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86]}  # 24 ribs
+  - {slot: 57, name: long_bones_all,     ids: [87, 88, 89, 90, 91, 92]}                                              # L/R humerus/scapula/clavicula
+  - {slot: 58, name: abdomen_all,        ids: [1, 3, 14, 5, 4, 10, 12, 9, 8, 19, 13, 62]}                            # 12 abdominal organs
+
+  # ---- Slots 59-62: 4 VISTA-3D LESION tokens ----
+  # These are the only lesion labels VISTA-3D exposes; pleural/pericardial
+  # effusion + nodules would require running TotalSegmentator's pathology heads
+  # (see project notes). Low-prevalence tokens will have presence=0 on most scans.
+  - {slot: 59, name: lung_tumor,         ids: [23]}                # nodule proxy, coarser than true nodule masks
+  - {slot: 60, name: left_kidney_cyst,   ids: [116]}
+  - {slot: 61, name: right_kidney_cyst,  ids: [117]}
+  - {slot: 62, name: bone_lesion,        ids: [128]}

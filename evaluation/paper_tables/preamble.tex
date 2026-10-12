@@ -1,0 +1,13 @@
+% Packages and macros used by evaluation/paper_tables/tables/*.tex (put \input{preamble} in the paper preamble).
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\definecolor{cigrey}{gray}{0.45}
+% a value with its 95% CI underneath (smaller, grey), both centred
+\newcommand{\cival}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-0.9ex]{\tiny\color{cigrey}[#2,\,#3]}\end{tabular}}
+% dagger after a value: no gain over chance (95% CI of the chance-corrected gain includes 0), or, for changes and
+% differences, a CI that includes 0; zero width, so the number stays centred
+\newcommand{\nochance}{\rlap{$^{\dagger}$}}
+% two-line cells: column heads (centred) and names (left)
+\newcommand{\hd}[1]{\begin{tabular}[b]{@{}c@{}}#1\end{tabular}}
+\newcommand{\nm}[1]{\begin{tabular}[t]{@{}l@{}}#1\end{tabular}}

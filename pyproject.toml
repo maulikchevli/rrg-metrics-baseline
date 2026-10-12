@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vlm-rrg"
+version = "0.1.0"
+description = "CT report generation: text route (segmentation worksheet + writer), image route (CoLiPRI + Qwen connectors), location/size evaluation."
+requires-python = ">=3.11"
+dependencies = [
+    "colipri>=0.1.2",
+    "torchio>=0.20",
+    "SimpleITK>=2.4",
+    "nibabel>=5",
+    "transformers>=4.51",
+    "accelerate>=1.0",
+    "peft>=0.13",
+    "safetensors>=0.4",
+    "tokenizers>=0.20",
+    "sentencepiece>=0.2",
+    "torch>=2.4",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "einops>=0.8",
+    "pyyaml>=6",
+    "tqdm>=4.66",
+    "wandb>=0.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+colipri-preprocess = "colipri_preprocess.cli:main"
+
+# setuptools flat-layout: explicitly list the two top-level packages so it
+# doesn't get confused by the sibling folders (paper/, configs/, scripts/, ...).
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["colipri_preprocess*", "medregion_preprocess*", "vlm_rrg*"]
+exclude = ["configs*", "scripts*", "docs*", "runs*", "baselines*", "evaluation*", "image_route*", "text_route*", "shared*", "outputs*"]

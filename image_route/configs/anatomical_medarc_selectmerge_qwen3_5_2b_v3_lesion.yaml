@@ -1,0 +1,118 @@
+# MedARC Variant B -- lesion arm.
+#
+# Identical to anatomical_medarc_selectmerge_qwen3_5_2b.yaml (headline 0.436
+# on CT-RATE val) EXCEPT the four VISTA-3D lesion slots (59-62) get per-slot
+# overrides that:
+#   - grow the mask by 1 patch on the 24^3 grid (peri-lesion context;
+#     3-patch nodule -> ~15-patch region covering nodule + immediate parenchyma)
+#   - raise rho from 0.05 -> 0.3 (more anchor budget for small masks)
+#   - cap total anchor count per slot at 8 (so a big dilated cyst can't emit
+#     more than K_max + C_max = 8 + 8 = 16 tokens)
+#   - K_max_per_anatomy stays at 8 (paper's safety cap; same as anatomy slots)
+#
+# Design decision (see chat 2026-09-20 audit): NO per-lesion fallback when the
+# mask is empty. Rationale -- would double-count with the parent anatomy slot
+# (identical VFM centroid over the same whole-lung/kidney/bone token set) and
+# the existing whole-volume digest (28 tokens) already provides encoder-driven
+# atypicality detection when VISTA misses a lesion.
+#
+# Expected token delta vs MedARC B: +40-60 tokens/scan when lesions are
+# present, 0 when absent. On CT-RATE val (~5-10% of scans have any of these
+# four VISTA lesion labels active), average sequence length grows from ~669
+# to ~675-685. Trainable-param count unchanged.
+
+# ---- Models
+qwen_model_id: Qwen/Qwen3.5-2B-Base
+attn_implementation: flash_attention_2
+
+# ---- LoRA (matched to MedARC B headline)
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+# ---- Vision pool: MedARC select+merge per anatomy, with lesion overrides
+vision_pool_mode: anatomical_medarc_selectmerge
+anatomical_labels_config: image_route/configs/anatomical_labels_v3.yaml
+num_anatomies: 64
+
+medarc_kwargs:
+  tau: 0.9
+  rho: 0.12
+  T_vfm: 0.2
+  K_max_per_anatomy: 32
+  K_min_per_anatomy: 8
+  K_alpha: 0.04
+  weights_threshold: 0.10
+  global_slot_C_max: 120
+  include_whole_volume_digest: true
+  # v3 lesion overrides (5 active lesion slots after dropping the always-dead
+  # lung_tumor + bone_lesion). K=C=16 (was 8) so up to 32 tokens per firing slot:
+  # primary carries the finding identity, anchors carry spatial layout; both need
+  # room when the mask is large (effusions) or dilated context is broad.
+  slot_overrides:
+    59: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # left_kidney_cyst   (VISTA-116)
+    60: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # right_kidney_cyst  (VISTA-117)
+    61: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # lung_nodule        (LUNA external)
+    62: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # pleural_effusion   (TotalSeg external)
+    63: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # pericardial_effusion (TotalSeg external)
+
+# ---- Chat template mode -- OFF
+use_chat_template: false
+use_vision_sentinels: false
+
+# ---- Precision
+projector_dtype: fp32
+
+# ---- Data (identical to MedARC B -- same caches, same split)
+ct_rate_root: /workspace/data/ct_rate
+train_reports_csv: /workspace/data/ct_rate/reports/train_stratified_seed0_reports.csv
+val_reports_csv:   /workspace/data/ct_rate/reports/dev_stratified_seed0_reports.csv
+embeddings_dir_train: /workspace/data/ct_rate_embeddings/train
+embeddings_dir_val:   /workspace/data/ct_rate_embeddings/train
+weights_dir_train:    /workspace/data/ct_rate_embeddings/anatomical_weights_v3/train
+weights_dir_val:      /workspace/data/ct_rate_embeddings/anatomical_weights_v3/train
+preprocess_cache_train: /workspace/data/ct_rate/_colipri_cache/train
+preprocess_cache_val:   /workspace/data/ct_rate/_colipri_cache/validation
+train_max_samples: null
+val_max_samples: null
+max_response_tokens: 640
+
+image_size: 192
+
+# ---- Optimizer / schedule (matched to MedARC B; eff-batch 24)
+per_device_batch_size: 6
+per_device_eval_batch_size: 6
+gradient_accumulation_steps: 1
+epochs: 16
+projector_lr: 1.0e-3
+llm_lr: 3.0e-4
+learning_rate: 3.0e-4
+warmup_steps: 0
+lr_scheduler_type: cosine
+two_stage_warmup:
+  stage1_frac: 0.25
+  stage2_frac: 0.0625
+weight_decay: 0.0
+projector_weight_decay: 0.01
+adam_epsilon: 1.0e-6
+max_grad_norm: 1.0
+seed: 0
+
+# ---- I/O
+output_dir: /workspace/checkpoints/anatomical_medarc_selectmerge_qwen3_5_2b_v3_lesion
+run_name: anatomical_medarc_selectmerge_qwen3_5_2b_v3_lesion
+wandb_project: vlm_rrg
+num_workers: 6
+prefetch_factor: 2
+gradient_checkpointing: false
+logging_steps: 20
+eval_strategy: epoch
+eval_steps: 999999
+save_strategy: epoch
+save_steps: 999999
+save_total_limit: 3
+
+# ---- Inference defaults
+gen_temperature: 0.7
+gen_top_p: 0.9

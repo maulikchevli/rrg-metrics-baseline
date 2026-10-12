@@ -1,0 +1,72 @@
+# Perceiver + Qwen3.5-2B using the anatomical arm's exact train/dev split.
+# This preserves perceiver_qwen3vl_2b.yaml and changes only the data split paths.
+
+qwen_model_id: Qwen/Qwen3.5-2B-Base
+attn_implementation: flash_attention_2
+
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+vision_pool_mode: perceiver
+perceiver_kwargs:
+  in_dim: 768
+  num_latents: 1728
+  depth: 3
+  num_heads: 16
+  mlp_ratio: 4.0
+
+use_chat_template: false
+use_vision_sentinels: false
+chat_prompt: "Write the Findings section of this chest CT report."
+chat_system_message: "You are an expert radiologist specialized in chest CT interpretation."
+
+image_size: 192
+projector_dtype: fp32
+
+# Exact anatomical arm split: stratified train plus dev drawn from CT-RATE train.
+ct_rate_root: /workspace/data/ct_rate
+train_reports_csv: /workspace/data/ct_rate/reports/train_stratified_seed0_reports.csv
+val_reports_csv:   /workspace/data/ct_rate/reports/dev_stratified_seed0_reports.csv
+embeddings_dir_train: /workspace/data/ct_rate_embeddings/train
+embeddings_dir_val:   /workspace/data/ct_rate_embeddings/train
+preprocess_cache_train: /workspace/data/ct_rate/_colipri_cache/train
+preprocess_cache_val:   /workspace/data/ct_rate/_colipri_cache/train
+train_max_samples: null
+val_max_samples: 32
+max_response_tokens: 640
+
+per_device_batch_size: 8
+per_device_eval_batch_size: 8
+gradient_accumulation_steps: 3
+epochs: 16
+projector_lr: 5.0e-4
+llm_lr: 3.0e-4
+learning_rate: 3.0e-4
+warmup_steps: 0
+lr_scheduler_type: cosine
+two_stage_warmup:
+  stage1_frac: 0.25
+  stage2_frac: 0.0625
+weight_decay: 0.0
+projector_weight_decay: 0.01
+adam_epsilon: 1.0e-6
+max_grad_norm: 1.0
+seed: 0
+
+output_dir: /workspace/checkpoints/perceiver_qwen3vl_2b_anatomical_split
+run_name: perceiver_qwen3vl_2b_anatomical_split
+wandb_project: vlm_rrg
+num_workers: 10
+prefetch_factor: 4
+gradient_checkpointing: true
+logging_steps: 20
+eval_strategy: steps
+eval_steps: 500
+save_strategy: epoch
+save_steps: 999999
+save_total_limit: 3
+
+gen_temperature: 0.7
+gen_top_p: 0.9

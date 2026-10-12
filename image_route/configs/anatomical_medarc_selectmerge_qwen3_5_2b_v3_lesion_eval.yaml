@@ -1,0 +1,97 @@
+# Eval-only config for the MedARC lesion arm.
+#
+# Identical to anatomical_medarc_selectmerge_qwen3_5_2b_lesion.yaml EXCEPT
+# the val paths point at the HELD-OUT CT-RATE validation set (1564 scans),
+# not the stratified dev subset used during training. Loaded by
+# image_route/scripts/eval_anatomical_medarc_selectmerge_lesion_fullval.sh.
+
+# ---- Models
+qwen_model_id: Qwen/Qwen3.5-2B-Base
+attn_implementation: flash_attention_2
+
+# ---- LoRA (matched to training)
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+# ---- Vision pool: MedARC select+merge per anatomy, with lesion overrides
+vision_pool_mode: anatomical_medarc_selectmerge
+anatomical_labels_config: image_route/configs/anatomical_labels_v3.yaml
+num_anatomies: 64
+
+medarc_kwargs:
+  tau: 0.9
+  rho: 0.12
+  T_vfm: 0.2
+  K_max_per_anatomy: 32
+  K_min_per_anatomy: 8
+  K_alpha: 0.04
+  weights_threshold: 0.10
+  global_slot_C_max: 120
+  include_whole_volume_digest: true
+  slot_overrides:
+    59: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # left_kidney_cyst
+    60: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # right_kidney_cyst
+    61: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # lung_nodule (LUNA)
+    62: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # pleural_effusion (TotalSeg)
+    63: {K_max: 16, rho: 0.3, dilate_patches: 1, C_max: 16}   # pericardial_effusion (TotalSeg)
+
+# ---- Chat template mode -- OFF
+use_chat_template: false
+use_vision_sentinels: false
+
+# ---- Precision
+projector_dtype: fp32
+
+# ---- Data (val paths swapped to CT-RATE VALIDATION)
+ct_rate_root: /workspace/data/ct_rate
+train_reports_csv: /workspace/data/ct_rate/reports/train_stratified_seed0_reports.csv
+val_reports_csv:   /workspace/data/ct_rate/reports/validation_reports.csv                      # HELD-OUT TEST
+embeddings_dir_train: /workspace/data/ct_rate_embeddings/train
+embeddings_dir_val:   /workspace/data/ct_rate_embeddings/validation                            # CT-RATE val whole-scan cache
+weights_dir_train:    /workspace/data/ct_rate_embeddings/anatomical_weights_v3/train
+weights_dir_val:      /workspace/data/ct_rate_embeddings/anatomical_weights_v3/validation         # CT-RATE val weights cache
+preprocess_cache_train: /workspace/data/ct_rate/_colipri_cache/train
+preprocess_cache_val:   /workspace/data/ct_rate/_colipri_cache/validation
+train_max_samples: null
+val_max_samples: null
+max_response_tokens: 640
+
+image_size: 192
+
+# ---- Optimizer / schedule (unused for eval; kept for config parity)
+per_device_batch_size: 6
+per_device_eval_batch_size: 6
+gradient_accumulation_steps: 1
+epochs: 16
+projector_lr: 1.0e-3
+llm_lr: 3.0e-4
+learning_rate: 3.0e-4
+warmup_steps: 0
+lr_scheduler_type: cosine
+two_stage_warmup:
+  stage1_frac: 0.25
+  stage2_frac: 0.0625
+weight_decay: 0.0
+projector_weight_decay: 0.01
+adam_epsilon: 1.0e-6
+max_grad_norm: 1.0
+seed: 0
+
+# ---- I/O
+output_dir: /workspace/checkpoints/anatomical_medarc_selectmerge_qwen3_5_2b_v3_lesion
+run_name: anatomical_medarc_selectmerge_qwen3_5_2b_v3_lesion
+wandb_project: vlm_rrg
+num_workers: 6
+prefetch_factor: 2
+gradient_checkpointing: false
+logging_steps: 20
+eval_strategy: epoch
+eval_steps: 999999
+save_strategy: epoch
+save_steps: 999999
+save_total_limit: 3
+
+gen_temperature: 0.7
+gen_top_p: 0.9

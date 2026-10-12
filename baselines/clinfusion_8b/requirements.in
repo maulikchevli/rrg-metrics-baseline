@@ -1,0 +1,40 @@
+# ClinFusion-8B runner env (arm: clinfusion_8b). Python 3.11 (official install_from_scratch.sh).
+#
+# Source of truth: official requirements.txt @ 2db9d000f52479b42be75c952c1bac17d4868d07
+#   transformers==4.57.0, vllm==0.11.0, ray[default]==2.54.1, grpcio, protobuf, nibabel,
+#   backoff, scipy, open_clip_torch, matplotlib, deepspeed, accelerate, monai,
+#   flash_attn-2.8.3+cu128torch2.8-cp311-cp311-linux_x86_64.whl
+#
+# We keep every package the ClinFusion inference path (custom_model/ + eval/InferenceEngine/
+# models/utils.py) imports. Dropped: vllm / ray / grpcio / protobuf / backoff / matplotlib
+# (Ray orchestration, vLLM wrapper for *other* models, plotting); the ClinFusion adapter
+# (custom_model/medevalkit_adapter_qwen3_vl.py) runs plain HF `generate`.
+#
+# Versions: this file is compiled with `-c official.lock.txt`, i.e. the FULL official
+# requirements.txt resolved "as of" the official code release (2026-07-27, commit f0555b0;
+# custom_model/ and eval/ have not changed since), so every package here gets the version the
+# official env would have had (torch 2.8.0 / torchvision 0.23.0 come from vllm==0.11.0's pins,
+# numpy<2.3 from vllm's numba pin, monai/open_clip/timm/... = latest as of that date).
+# flash_attn is installed separately from the prebuilt wheel named in the official README
+# (setup_env.sh, sha256-pinned).
+
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.0
+accelerate
+monai
+nibabel
+scipy
+open_clip_torch
+deepspeed            # `import deepspeed` is unconditional in custom_model/openclip_encoder.py:11
+# flash_attn's own runtime deps
+einops
+# imported by custom_model/ (transitively pulled by the official requirements as well)
+timm
+numpy
+pillow
+packaging
+pyyaml
+huggingface_hub
+safetensors
+tqdm
