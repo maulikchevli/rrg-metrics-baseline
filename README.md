@@ -1,4 +1,4 @@
-# Anatomical grounding and transparent baselines for CT report generation — code release
+# No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines
 
 Anonymous code release accompanying the submission *"No More Half Measures: Anatomical Grounding and
 Transparent Baselines for CT Report Generation"*. It contains
@@ -12,6 +12,25 @@ Transparent Baselines for CT Report Generation"*. It contains
 
 The in-house cohort is private: no in-house images, reports, labels or generated reports are included. The code that
 processes it is included so the in-house pipeline can be inspected.
+
+## Order of a CT-RATE reproduction
+
+Note: To score the released reports only, steps 1–5 can be skipped.
+
+1. **Preprocess and extract tokens** — `image_route/scripts/preprocess_ctrate.sh`, `image_route/scripts/run_extract_{train,val}_embeddings.sh`.
+2. **Segment** — the four `scripts/run_*.sh` runners, then `text_route/vista_worksheets/00_masks.sh`.
+3. **Probes** — `text_route/probes/run_findings_ctrate.sh`.
+4. **Text route** — `bash text_route/pipeline/run_symbolic_ofix.sh` (worksheets, template, prompted writer, LoRA training-size sweep).
+5. **Image route** — `image_route/scripts/extract_anatomical_token_labels.py` / `extend_anatomical_weights_v3.py`, then the three `run_*_ddp4.sh` launchers and their `eval_*_fullval.sh` scripts (4 GPUs).
+6. **Score** — register report files in `evaluation/scoring/ci_arms.py` and run `ci_normalize → ci_lexical → ci_rescore → ci_mp_total → ci_crg → ci_ctfb → ci_bootstrap` from `evaluation/scoring/`; location with `evaluation/scores/loc/score_loc.py`; the controls and nulls with the `evaluation/story_checks/*/run_*.py` scripts; tables with `evaluation/paper_tables/build.sh`.
+
+
+## Not included
+
+- In-house data and anything derived from it (images, reports, labels, worksheets, generated reports).
+- Third-party code and weights (published systems, RATE, VISTA3D, TotalSegmentator). `baselines/*/PREPROCESSING.md` documents what each wrapper takes from the official code.
+- The NV-Reason-CT generation script, which runs inside a separate benchmarking framework; `baselines/rerun_fix/nvreason_gen_fixed.py` shows the orientation fix applied to it.
+- Reports of the published systems. Reg2RG and AdaRAG-CT reports are those released by their authors.
 
 ## Layout (paper section → code)
 
@@ -102,21 +121,3 @@ pip install -e .        # optional; or run with PYTHONPATH=/workspace/code
 Model weights are downloaded from the Hugging Face Hub on first use (CoLiPRI, Qwen3.5-2B, Qwen3-VL-2B-Instruct,
 Qwen3-30B-A3B for the CT-FineBench judge, VISTA3D, TotalSegmentator, the MONAI LUNA16 detector). CT-RATE must be
 downloaded under its own licence (CC BY-NC-SA 4.0).
-
-## Order of a CT-RATE reproduction
-
-1. **Preprocess and extract tokens** — `image_route/scripts/preprocess_ctrate.sh`, `image_route/scripts/run_extract_{train,val}_embeddings.sh`.
-2. **Segment** — the four `scripts/run_*.sh` runners, then `text_route/vista_worksheets/00_masks.sh`.
-3. **Probes** — `text_route/probes/run_findings_ctrate.sh`.
-4. **Text route** — `bash text_route/pipeline/run_symbolic_ofix.sh` (worksheets, template, prompted writer, LoRA training-size sweep).
-5. **Image route** — `image_route/scripts/extract_anatomical_token_labels.py` / `extend_anatomical_weights_v3.py`, then the three `run_*_ddp4.sh` launchers and their `eval_*_fullval.sh` scripts (4 GPUs).
-6. **Score** — register report files in `evaluation/scoring/ci_arms.py` and run `ci_normalize → ci_lexical → ci_rescore → ci_mp_total → ci_crg → ci_ctfb → ci_bootstrap` from `evaluation/scoring/`; location with `evaluation/scores/loc/score_loc.py`; the controls and nulls with the `evaluation/story_checks/*/run_*.py` scripts; tables with `evaluation/paper_tables/build.sh`.
-
-To score the released reports only, steps 1–5 can be skipped.
-
-## Not included
-
-- In-house data and anything derived from it (images, reports, labels, worksheets, generated reports).
-- Third-party code and weights (published systems, RATE, VISTA3D, TotalSegmentator). `baselines/*/PREPROCESSING.md` documents what each wrapper takes from the official code.
-- The NV-Reason-CT generation script, which runs inside a separate benchmarking framework; `baselines/rerun_fix/nvreason_gen_fixed.py` shows the orientation fix applied to it.
-- Reports of the published systems (pending licence checks); Reg2RG and AdaRAG-CT reports are those released by their authors.
