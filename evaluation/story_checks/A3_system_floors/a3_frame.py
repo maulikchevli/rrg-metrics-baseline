@@ -45,7 +45,7 @@ for i, (ds, title) in enumerate((("ctrate", r"A3 --- per-system floors: measurem
             r"$\max(1\,$mm$, 10\%)$, E2); null $=$ mean of $K{=}500$ study permutations")
     note = (meas + r". Localization (unchanged extractor/scorer): finding-aware side, lobe, segment F1, lobe F1$\,|\,$det., "
             r"lobe F1 any; null $=$ the system's reports against other studies' references, mean of $K{=}100$ random "
-            r"derangements. " + C.NET_DEF + r" [95\% CI, study bootstrap $B{=}1000$]. Control row: the localization tables' chance row (scores, one per cohort)."
+            r"derangements. " + C.NET_DEF + r" [95\% CI, patient bootstrap $B{=}1000$]. Control row: the localization tables' chance row (scores, one per cohort)."
             + (C.INHOUSE_IMG_NOTE if ds == "inhouse" else ""))
     tex = C.frame(title, ["system", "mR", "null", "mR NET\\%", "side NET\\%", "lobe F1", "null", "lobe NET\\%", "seg NET\\%",
                           r"lobe$|$det NET\%", "lobe any NET\\%"], rows, note, height="7.4cm")

@@ -21,7 +21,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 for p in (HERE.parent, HERE.parent / "B1_linked_sizes", HERE.parent / "A2_label_floors", HERE.parent / "A3_system_floors",
-          Path("/workspace/code/text_route/pipeline")):
+          Path("/workspace/code/runs/symbolic_loc")):
     sys.path.insert(0, str(p))
 import common as C  # noqa: E402
 from build_raw_loc import render  # noqa: E402
@@ -73,10 +73,10 @@ def main():
     gold = [extract(ref[s]) for s in keys]
     gsz = [by_class(extract_sizes(ref[s])) for s in keys]
     D = C.derangements(len(keys), K)
-    W = boot_weights(len(keys))
-    idx = C.boot_idx(len(keys))
+    W = boot_weights(keys)            # patient-level resample weights (common.boot_weights)
+    idx = W
     for name in texts:
-        out = {"labels": label_system(Y[name], yt)}
+        out = {"labels": label_system(Y[name], yt, lst)}
         preds = [extract(texts[name].get(s, "")) for s in keys]
         obs = counts_matrix(gold, preds)
         avg = np.zeros_like(obs); nulls = []
@@ -84,7 +84,7 @@ def main():
             c = counts_matrix([gold[j] for j in d], preds)
             avg += c; nulls.append(f1(c.sum(0)))
         avg /= K; nulls = np.array(nulls)
-        ob, nb, sc = f1(obs[idx].sum(1)), f1(avg[idx].sum(1)), f1(obs.sum(0))
+        ob, nb, sc = f1(C.bsum(W, obs)), f1(C.bsum(W, avg)), f1(obs.sum(0))
         out["location"] = {m: {"score": float(sc[i]), "ci": C.ci(ob[:, i]), "null": float(nulls[:, i].mean()),
                                "net": float(sc[i] - nulls[:, i].mean()), "net_ci": C.ci(ob[:, i] - nb[:, i]),
                                "net_norm": float(100 * (sc[i] - nulls[:, i].mean()) / (100 - nulls[:, i].mean())),
@@ -105,12 +105,13 @@ def main():
               f"(NET {out['location']['lobe']['net']:.1f})  size F1@2 lesion {out['sizes']['lesion']['F2']['score']:.1f}", flush=True)
     # ---- paired differences: template (with classifier block) - without
     A, Bn = res["systems"]["template"], res["systems"]["template_noclf"]
-    ia, ib = lboot(Y["template"], yt, C.boot_idx(len(lst))), lboot(Y["template_noclf"], yt, C.boot_idx(len(lst)))
+    Wl = C.boot_weights(lst)
+    ia, ib = lboot(Y["template"], yt, Wl), lboot(Y["template_noclf"], yt, Wl)
     sa, sb = lscore(Y["template"], yt), lscore(Y["template_noclf"], yt)
     diff = {f"labels {k}": {"diff": (sa[k] - sb[k]) * (1 if k == "crg" else 100),
                             "ci": C.ci((ia[k] - ib[k]) * (1 if k == "crg" else 100))} for k in ("macro_f1", "micro_f1", "crg")}
     for i, m in enumerate(LOCM):
-        da = f1(A["_obs_loc"][idx].sum(1))[:, i] - f1(Bn["_obs_loc"][idx].sum(1))[:, i]
+        da = f1(C.bsum(W, A["_obs_loc"]))[:, i] - f1(C.bsum(W, Bn["_obs_loc"]))[:, i]
         diff[f"location {m}"] = {"diff": A["location"][m]["score"] - Bn["location"][m]["score"], "ci": C.ci(da)}
     res["paired_template_minus_noclf"] = diff
     for s in res["systems"].values():

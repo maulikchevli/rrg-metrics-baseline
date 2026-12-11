@@ -23,7 +23,7 @@ LOCCI = json.loads((C.SCORES / "loc/bootstrap/loc_ci.json").read_text())
 _C3 = C.OUT / "C3_ctfb_null/c3_ctfb_null.json"          # CT-RATE CT-FineBench null (C3), when computed
 C3 = json.loads(_C3.read_text()) if _C3.exists() else {}
 TEX = (C.REPO / "combine_out/tables.tex").read_text()
-LEAD = {"ctrate": r"CT-RATE --- imaging-token vs.\ symbolic arms", "inhouse": r"in-house (internal German cohort"}
+LEAD = {"ctrate": r"CT-RATE --- imaging-token vs.\ symbolic arms", "inhouse": r"INHOUSE (internal German cohort"}
 INHOUSE_LABEL = {"lora (CT-RATE transfer) \\emph{EN out}": "lora (CT-RATE transfer, EN out)", "Lesion (MedARC v3)": "Lesion v3 (MedARC)"}
 
 
@@ -95,7 +95,7 @@ def main():
                                                  "size": cs["lesion"], "nod_bin": cs["NOD"].get("bin")}}
         lab = "RadBERT-18" if ds == "ctrate" else "RATE-87"
         note = (r"Each cell: score, and below it " + C.NET_DEF + r"; null $=$ the system's own reports against other "
-                rf"studies' references ($K{{=}}100$ derangements); NET\% in parentheses when its 95\% CI (study bootstrap "
+                rf"studies' references ($K{{=}}100$ derangements); NET\% in parentheses when its 95\% CI (patient bootstrap "
                 rf"$B{{=}}1000$) includes 0. mac-F1/CRG: {lab} labels (A2). "
                 rf"Side/lobe/segment: finding-aware localization F1 (A3). Linked sizes: pooled nodule/mass, lymph node, "
                 rf"opacity sizes linked to their finding, matched within 2\,mm (B1); bin $=$ nodule size-bin agreement. "

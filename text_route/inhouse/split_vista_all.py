@@ -3,7 +3,7 @@
 
 Geometry reads per-organ files <mask_dir>/<roi>.nii.gz; in-house VISTA is one multilabel per
 accnr on /workspace/data/cache. This joins the split organ files next to the effusion/nodule files
-already in each mask_dir. Runs as the user (mask dirs are write-protected to Claude).
+already in each mask_dir. Run it as the user who owns the mask dirs.
 """
 from __future__ import annotations
 import argparse, csv, os, sys

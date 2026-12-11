@@ -8,7 +8,8 @@ R = TP / reference sizes, F1 = 2TP / (emitted + reference) (micro over studies),
 Nodule bins (<6, 6-<8, 8-<15, >=15 mm): share of reference nodule sizes whose matched generated nodule size is in the
 same bin. Pooled lesion = NOD + LN + OPAC (matching stays within class).
 
-    python3 run_b1.py        (CPU; ~2-4 min on 64 cores)
+    python3 run_b1.py [--datasets ctrate inhouse]       (CPU; ~2-4 min on 64 cores; reads both cohorts' report texts)
+CIs: patient-level bootstrap (common.boot_weights). A run on a subset of cohorts keeps the other cohort's entries.
 """
 import json
 import sys
@@ -99,9 +100,9 @@ def _extract(t):
     return by_class(extract_sizes(t))
 
 
-def boot_weights(n):
-    idx = C.boot_idx(n)
-    return np.stack([np.bincount(r, minlength=n) for r in idx]).astype(float)       # (B, n)
+def boot_weights(keys):
+    """(B, n) patient-level resample weights of the studies `keys` (common.boot_weights)"""
+    return C.boot_weights(keys)
 
 
 def summarize(obs, null_avg=None, null_per_perm=None, W=None):
@@ -155,9 +156,13 @@ def run_system(job):
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--datasets", nargs="+", default=["ctrate", "inhouse"], choices=["ctrate", "inhouse"])
+    dss = ap.parse_args().datasets
     t0 = time.time()
     jobs = []
-    for ds in ("ctrate", "inhouse"):
+    for ds in dss:
         ref_txt, sy = C.reports(ds)
         keys = sorted(ref_txt)
         texts = [ref_txt[s] for s in keys]
@@ -167,7 +172,7 @@ def main():
         with Pool(64) as pool:
             ex = pool.map(_extract, texts, chunksize=64)
         n = len(keys)
-        G[ds] = {"keys": keys, "ref": ex[:n], "D": C.derangements(n, K), "W": boot_weights(n),
+        G[ds] = {"keys": keys, "ref": ex[:n], "D": C.derangements(n, K), "W": boot_weights(keys),
                  "gen": {k: ex[(i + 1) * n:(i + 2) * n] for i, k in enumerate(names)}}
         for a, b in C.ALIAS.items():
             if ds == "ctrate":
@@ -209,6 +214,10 @@ def main():
                 v["size_only_existing"] = {"recall": m["obs_recall"], "null": m["null_recall_mean"], "net": m["net"],
                                            "net_ci": m["net_ci"], "net_norm": m.get("net_norm"),
                                            "net_norm_ci": m.get("net_norm_ci")}
+    old = json.loads((HERE / "b1_linked_sizes.json").read_text()) if (HERE / "b1_linked_sizes.json").exists() else {}
+    for ds in ("ctrate", "inhouse"):
+        if ds not in res and ds in old:
+            res[ds] = old[ds]
     (HERE / "b1_linked_sizes.json").write_text(json.dumps(res, indent=1))
     print(f"done in {time.time() - t0:.0f}s")
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Dump the German report targets + patient/label frame from the in-house parquet.
 
-Claude's sandbox is deny-read on /workspace/data/inhouse_imaging_data*, so THIS runs as the
-user (their venv reads the parquet fine). Emits, per split:
+Run this as a user with read access to /workspace/data/inhouse_imaging_data* (their venv reads
+the parquet). Emits, per split:
   <out>/targets_<split>.csv   : accnr, befund      (befund = Findings-equivalent target)
   <out>/patients_<split>.csv  : accnr, PatientID, <87 label cols...>   (for the dev split)
 

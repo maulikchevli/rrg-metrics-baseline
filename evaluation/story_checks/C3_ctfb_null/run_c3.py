@@ -3,8 +3,8 @@
 score: the observed CTFB micro (the tables' value), recomputed from each run's per-study QA scores.
 null:  the same system's reports judged against other studies' questions (one derangement, build_null_inputs.py;
        judged by baselines/rerun_fix/ctfb_null.sh with the observed runs' scorer and judge).
-NET = score - null; NET% = 100 (score - null) / (100 - null) (common.NET_DEF). CIs: study bootstrap (B=1000, seed
-20261007) over the studies with CTFB questions, drawing the same studies for score and null.
+NET = score - null; NET% = 100 (score - null) / (100 - null) (common.NET_DEF). CIs: patient-level bootstrap (B=1000,
+seed 20261007; common.boot_weights) over the studies with CTFB questions, the same draws for score and null.
 Control row: another study's reference judged as the report (score_loc chance pairing).
     python3 run_c3.py        (CPU, seconds)  -> c3_ctfb_null.json, frame.tex
 """
@@ -35,11 +35,12 @@ def main():
     ctrl = per_study(RUN / "per_scan/control__chance_ctfb.json")
     studies = sorted(ctrl)
     n = np.array([ctrl[s][1] for s in studies], float)
-    idx = C.boot_idx(len(studies))
+    W = C.boot_weights(studies)
+    nb_ = C.bsum(W, n)
     cs = np.array([ctrl[s][0] for s in studies])
     res = {"ctrate": {"n_studies": len(studies), "n_qa": int(n.sum()), "systems": {},
                       "control": {"score": pct(cs.sum(), n.sum()),
-                                  "score_ci": C.ci([pct(cs[b].sum(), n[b].sum()) for b in idx])}}}
+                                  "score_ci": C.ci(pct(C.bsum(W, cs), nb_))}}}
     rows, cur = [], None
     groups = {"baseline": "Baselines", "image": "Imaging-token arms (this work)", "symbolic": "Symbolic arms (this work)"}
     for key, disp, g in C.systems("ctrate", ("baseline", "image", "symbolic")):
@@ -50,8 +51,8 @@ def main():
         o = np.array([obs[s][0] for s in studies])
         u = np.array([nul[s][0] for s in studies])
         sc, nu = pct(o.sum(), n.sum()), pct(u.sum(), n.sum())
-        bo = np.array([pct(o[b].sum(), n[b].sum()) for b in idx])
-        bu = np.array([pct(u[b].sum(), n[b].sum()) for b in idx])
+        bo = pct(C.bsum(W, o), nb_)
+        bu = pct(C.bsum(W, u), nb_)
         e = {"display": disp, "score": sc, "score_ci": C.ci(bo), "null": nu, "null_ci": C.ci(bu),
              "net": sc - nu, "net_ci": C.ci(bo - bu), "net_norm": 100 * (sc - nu) / (100 - nu),
              "net_norm_ci": C.ci(100 * (bo - bu) / (100 - bu))}
@@ -71,7 +72,7 @@ def main():
     (HERE / "c3_ctfb_null.json").write_text(json.dumps(res, indent=1))
     note = (r"CT-FineBench micro [95\% CI]. null $=$ the system's own reports judged against other studies' CT-FineBench "
             r"questions (one random derangement, the first of the A2/B1 nulls; same scorer, Qwen3-30B-A3B-FP8 judge at "
-            r"temperature 0). NET $=$ score $-$ null; " + C.NET_DEF + r". CIs: study bootstrap ($B{=}1000$) over the "
+            r"temperature 0). NET $=$ score $-$ null; " + C.NET_DEF + r". CIs: patient bootstrap ($B{=}1000$) over the "
             rf"{len(studies):,} studies with questions, score and null on the same draws. Control row: another study's "
             r"reference judged as the report. $^{c}$ concurrent work.")
     C.write_frame("C3_ctfb_null", C.frame(r"C3 --- CT-FineBench chance level, CT-RATE (per-system null)",

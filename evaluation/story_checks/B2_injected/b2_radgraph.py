@@ -1,6 +1,6 @@
 """B2 addendum: F1-RadGraph (radgraph-xl, the repo's F1RadGraph(reward_level="all") scorer, CPU) on up to 100 saved edited
 copies per edit type against its unedited reference; per-report rewards at the three levels (simple / partial / complete). Change =
-reward(edited vs reference) - reward(reference vs itself), x100, study bootstrap B=1000 (same draws as run_b2.py).
+reward(edited vs reference) - reward(reference vs itself), x100, patient-level bootstrap B=1000 (same draws as run_b2.py).
 
     XDG_CACHE_HOME=<writable copy of ~/.cache with radgraph> HF_HUB_OFFLINE=1 PYTHONPATH=<repo> .venv/bin/python b2_radgraph.py
 """
@@ -56,7 +56,7 @@ def main():
         if not ix:
             continue
         n = len(ix)
-        W = np.stack([np.bincount(b, minlength=n) for b in C.boot_idx(n)]).astype(float)
+        W = C.boot_weights([rows[i]["study"] for i in ix])
         for lv, name in enumerate(LEVELS):
             d = np.array([100 * (ed[lv][i] - self_r[rows[i]["study"]][lv]) for i in ix])
             v["delta"][f"F1-RadGraph ({name})"] = {"mean": float(d.mean()), "ci": C.ci((W @ d) / W.sum(1))}

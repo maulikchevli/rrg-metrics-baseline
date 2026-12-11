@@ -1,6 +1,7 @@
 """A1 template-collapse diagnostics: template concentration, lexical diversity, rare-vs-common label recall.
 
-    python3 run_a1.py        (CPU, ~1 min)
+    python3 run_a1.py [--datasets ctrate inhouse]       (CPU, ~1 min; reads the report texts)
+CIs: patient-level bootstrap (common.boot_weights). A run on a subset of cohorts keeps the other cohort's entries.
 """
 import json
 import math
@@ -49,7 +50,7 @@ def rare_common(ds, key, prev_order, k_list):
     """per-label recall; mean over the k rarest / k most common labels (prevalence from the reference labels)."""
     lab = C.labels(ds, key)
     if lab is not None:
-        names, _, yp, yt = lab
+        names, studies, yp, yt = lab
         tp, fp, fn = C.prf_counts(yp, yt)
         src = "per-study labels"
     elif key.startswith("img_n"):          # image scaling rows: aggregate per-class counts from the eval metrics
@@ -66,11 +67,11 @@ def rare_common(ds, key, prev_order, k_list):
         rare, common = prev_order[:k], prev_order[-k:]
         r = float(np.nanmean([rec[x] for x in rare])); c = float(np.nanmean([rec[x] for x in common]))
         d = {"rare": r, "common": c, "delta": c - r}
-        if yp is not None:                       # study-level bootstrap of the three numbers
-            idx = C.boot_idx(len(yp))
+        if yp is not None:                       # patient-level bootstrap of the three numbers
+            W = C.boot_weights(studies)
             ri = [names.index(x) for x in rare]; ci_ = [names.index(x) for x in common]
-            tpb = np.stack([((yp[i] == 1) & (yt[i] == 1)).sum(0) for i in idx])
-            pos = np.stack([(yt[i] == 1).sum(0) for i in idx])
+            tpb = C.bsum(W, (yp == 1) & (yt == 1))
+            pos = C.bsum(W, yt == 1)
             with np.errstate(invalid="ignore", divide="ignore"):
                 rb = tpb / pos
             R, Cm = np.nanmean(rb[:, ri], 1), np.nanmean(rb[:, ci_], 1)
@@ -80,8 +81,13 @@ def rare_common(ds, key, prev_order, k_list):
 
 
 def main():
-    res = {}
-    for ds in ("ctrate", "inhouse"):
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--datasets", nargs="+", default=["ctrate", "inhouse"], choices=["ctrate", "inhouse"])
+    dss = ap.parse_args().datasets
+    old = json.loads((HERE / "a1_collapse.json").read_text()) if (HERE / "a1_collapse.json").exists() else {}
+    res = {ds: old[ds] for ds in ("ctrate", "inhouse") if ds not in dss and ds in old}
+    for ds in dss:
         ref, sy = C.reports(ds)
         keys = sorted(ref)
         # prevalence order from the reference labels (any system's y_true; all share the cohort GT)
@@ -120,7 +126,7 @@ def frame(res):
             r"covered by the 1/5 most frequent reports; T80 $=$ distinct reports needed to cover 80\% of outputs. "
             r"Dist-2 $=$ distinct/total bigrams; effV$_2$ $=2^{H_2}$ (corpus bigram entropy, bits). Rare/common R $=$ mean "
             r"per-label recall over the @K@ rarest/most common labels by reference prevalence; $\Delta=$ common$-$rare "
-            r"[95\% CI, study bootstrap $B{=}1000$; none for rows without per-study labels]. @EXTRA@")
+            r"[95\% CI, patient bootstrap $B{=}1000$; none for rows without per-study labels]. @EXTRA@")
     for i, (ds, title, k, extra) in enumerate((
             ("ctrate", r"A1 --- template collapse on CT-RATE ($n{=}1{,}564$; RadBERT-18)", "5",
              r"Image training-size rows: aggregate per-class counts. Symbolic training-size rows: truncated labels (as the "

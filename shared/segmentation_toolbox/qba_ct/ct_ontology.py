@@ -12,7 +12,7 @@ precision silently collapses to zero and the metric degenerates to text-only).
 - REGION: the RadGenome anatomy PATH (e.g. 'lung/lung/lung upper lobe/left lung upper lobe') is
   canonicalized to (leaf, parents, laterality). Region tags are RadGenome's own leaves on both sides.
 
-Everything here is deterministic + CPU-only, so it is built and validated in Claude's sandbox; only the
+Everything here is deterministic + CPU-only, so it is built and validated on CPU; only the
 NLI scoring pass needs a GPU. Category assignment is coarse (the metric's Category enum has 5 values).
 """
 import re

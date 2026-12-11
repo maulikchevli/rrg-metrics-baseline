@@ -21,7 +21,7 @@ for e, v in res["edits"].items():
         continue
     n = len(rr)
     x = np.array([100 * bleu_4_fixed(r["edited"], r["original"])[0] - 100 * bleu_4_fixed(r["original"], r["original"])[0] for r in rr])
-    W = np.stack([np.bincount(b, minlength=n) for b in C.boot_idx(n)]).astype(float)
+    W = C.boot_weights([r["study"] for r in rr])       # patient level, = run_b2.py's draws for this edit
     if "BLEU-4 (repo fn)" not in v["delta"]:
         v["delta"]["BLEU-4 (repo fn)"] = v["delta"]["BLEU-4"]
     v["delta"]["BLEU-4"] = {"mean": float(x.mean()), "ci": C.ci((W @ x) / W.sum(1))}

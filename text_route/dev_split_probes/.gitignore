@@ -1,0 +1,26 @@
+# Outputs that the scripts here write next to themselves
+ci/
+ctrate/
+emb/
+inhouse/
+logs/
+probes/
+radmatch/
+radmatch_merged/
+reports/
+rows/
+smoke/
+tmp/
+step
+*.pid
+index.json
+summary.json
+patient_level.json
+inhouse_finetune/emb/
+inhouse_finetune/logs/
+inhouse_finetune/probe/
+inhouse_finetune/reports/
+inhouse_finetune/records_*
+inhouse_finetune/step
+inhouse_finetune/*.tsv
+inhouse_finetune/train_ids.csv

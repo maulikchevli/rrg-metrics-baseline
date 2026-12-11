@@ -8,7 +8,7 @@ targets_test.csv (as the existing scorer).
   mP  = matched / emitted numbers, on de-duplicated reports (score_collapsed.collapse, the lead tables' mP rule)
   mR  = matched / the befund's numbers (raw reports)
   mF1 = harmonic of mP and mR;  MAE = mean |difference| over the matched pairs (raw reports)
-Study bootstrap B=1000, seed 20261007. Per-system null of mR: K=500 study permutations (as A3), NET with CI.
+Patient-level bootstrap B=1000, seed 20261007 (common.boot_weights). Per-system null of mR: K=500 study permutations (as A3), NET with CI.
 
     python3 run_e2.py     (CPU, ~2 min on 32 cores)
 """
@@ -62,7 +62,7 @@ def run(key):
     for i in range(len(keys)):
         pr = pairs(ps[i], rs[i])
         rec[i] = [len(pr), len(ps[i]), len(rs[i]), len(pairs(psc[i], rs[i])), len(psc[i]), sum(pr)]
-    W = np.stack([np.bincount(b, minlength=len(keys)) for b in C.boot_idx(len(keys))]).astype(float)
+    W = C.boot_weights(keys)
     pt, bt = metrics(rec.sum(0)), metrics(W @ rec)
     out = {"display": C.display("inhouse", key.replace("_prefix", "").replace("_imgfix", "")), "n": len(keys),
            "emit": int(rec[:, 1].sum())}
@@ -82,7 +82,7 @@ def run(key):
         null[b] = 100 * h.sum() / gt.sum()
         hn += h; gn += gt[p]
     hn /= K; gn /= K
-    Wn = np.stack([np.bincount(b, minlength=n) for b in C.boot_idx(n)]).astype(float)
+    Wn = C.boot_weights([keys[i] for i in idx])
     with np.errstate(invalid="ignore", divide="ignore"):
         ob, nb = 100 * (Wn @ hit) / (Wn @ gt), 100 * (Wn @ hn) / (Wn @ gn)
     obs = 100 * hit.sum() / gt.sum()

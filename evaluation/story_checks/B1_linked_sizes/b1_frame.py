@@ -38,7 +38,7 @@ for i, ds in enumerate(("ctrate", "inhouse")):
             rf"matched within 2\,mm over emitted / reference sizes; F1@20\% relative tolerance; strict $=$ side must agree "
             rf"when both state one; MAE over matched pairs; bin $=$ reference nodules whose matched nodule falls in the "
             rf"same bin ($<$6, 6--8, 8--15, $\geq$15\,mm). null $=$ per-system null ($K{{=}}100$ derangements); " + C.NET_DEF.replace("{", "{{").replace("}", "}}") + rf" [95\% CI, "
-            rf"study bootstrap]. Last column: the existing size-only recall and its null (A3).")
+            rf"patient bootstrap]. Last column: the existing size-only recall and its null (A3).")
     title = (r"B1 --- sizes linked to findings, CT-RATE (pooled lesion classes)" if ds == "ctrate"
              else r"B1 --- sizes linked to findings, in-house (pooled lesion classes)")
     tex = C.frame(title, ["system", "P@2", "R@2", "F1@2", "null", "NET\\%", "strict F1", "F1@20\\%", "MAE", "bin",

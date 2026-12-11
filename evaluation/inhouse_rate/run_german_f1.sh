@@ -74,7 +74,7 @@ export CUDA_HOME="${CUDA_HOME:-/usr/local/cuda-12.8}"
 export PATH="$RATE_REPO/.venv/bin:$CUDA_HOME/bin:$PATH"
 export NO_PROXY=localhost,127.0.0.1 no_proxy=localhost,127.0.0.1
 # All traffic is localhost (sglang) and the model is cached, so NO proxy is ever
-# needed. Some shells (incl. the Claude sandbox) export ALL_PROXY=socks5h://... ;
+# needed. Some shells export ALL_PROXY=socks5h://... ;
 # the OpenAI/httpx client then builds a SOCKS transport EAGERLY at construction and
 # dies "socksio not installed" BEFORE any request — NO_PROXY can't save it. Unset all.
 unset HTTP_PROXY HTTPS_PROXY ALL_PROXY FTP_PROXY GRPC_PROXY RSYNC_PROXY \

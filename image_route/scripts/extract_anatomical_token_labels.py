@@ -23,9 +23,8 @@ Runtime:
     CPU-only. On 32 workers: train (~22k) in ~15-30 min, val (~1.5k) in ~1-2 min.
     Disk: (K=63, N=13824) fp16 = ~1.7 MB / scan; ~46 GB for CT-RATE train.
 
-Sandbox note:
-    /workspace/data/ct_rate_embeddings/ is not writable from Claude's sandbox.
-    Run from a normal shell.
+Note:
+    Run from a shell with write access to /workspace/data/ct_rate_embeddings/.
 """
 from __future__ import annotations
 

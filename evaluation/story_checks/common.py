@@ -187,8 +187,88 @@ def derangements(n: int, K: int, seed: int = SEED) -> np.ndarray:
     return out
 
 
-def boot_idx(n: int, b: int = B, seed: int = SEED) -> np.ndarray:
-    return np.random.default_rng(seed).integers(0, n, size=(b, n))
+# ------------------------------------------------------------------ bootstrap (patient level since 2026-12-02)
+# Every CI is a patient-level bootstrap: draw the cohort's patients with replacement (B = 1000, seed 20261007, patients
+# in sorted order); each drawn patient brings all of their studies; the metric is computed on that resample. Paired
+# comparisons use the same draws for both systems (the same study keys -> the same weights). Study -> patient:
+#   CT-RATE   valid_123_a (study; volume valid_123_a_1.nii.gz) -> valid_123   (1,564 test studies, 1,304 patients)
+#   in-house  accnr -> PatientID of the patients_test.csv                   (2,953 test CTs, 2,064 patients)
+# The study-level draw (rng.integers(0, n, (B, n))) is retired: boot_idx without keys raises.
+INHOUSE_PATIENTS = Path("/workspace/code/shared/segmentation_inhouse/symbolic/data/patients_test.csv")
+_CT_PAT = re.compile(r"^((?:valid|train)_\d+)_[A-Za-z]+$")
+
+
+@lru_cache(None)
+def _inhouse_patients() -> dict:
+    """accnr -> PatientID (columns accnr, PatientID of patients_test.csv; the label columns are not read)"""
+    with open(INHOUSE_PATIENTS, newline="") as f:
+        r = csv.reader(f)
+        head = next(r)
+        ia, ip = head.index("accnr"), head.index("PatientID")
+        return {row[ia]: row[ip] for row in r}
+
+
+def patient_of(key: str) -> str:
+    """study (or CT-RATE volume) key -> patient id"""
+    k = str(key)
+    if k.startswith(("valid_", "train_")):
+        m = _CT_PAT.match(study_key(k))
+        if not m:
+            raise ValueError(f"not a CT-RATE study/volume key: {key!r}")
+        return m.group(1)
+    p = _inhouse_patients().get(k)
+    if p is None:
+        raise KeyError(f"in-house study {k!r} has no patient in {INHOUSE_PATIENTS}")
+    return "ih:" + p
+
+
+@lru_cache(64)
+def _boot_weights(keys: tuple, b: int, seed: int) -> np.ndarray:
+    if len(set(keys)) != len(keys):
+        raise ValueError("boot_weights: study keys must be unique")
+    pats = [patient_of(k) for k in keys]
+    uniq = sorted(set(pats))
+    pos = {p: i for i, p in enumerate(uniq)}
+    col = np.array([pos[p] for p in pats], dtype=np.int64)
+    draws = np.random.default_rng(seed).integers(0, len(uniq), size=(b, len(uniq)))
+    mult = np.stack([np.bincount(d, minlength=len(uniq)) for d in draws]).astype(float)     # (B, patients)
+    W = mult[:, col]                                                                          # (B, studies)
+    W.setflags(write=False)
+    return W
+
+
+def boot_weights(keys, b: int = B, seed: int = SEED) -> np.ndarray:
+    """(B, n) multiplicity of each study (in the order of `keys`) in each patient-level resample. A sum over a resample
+    is W @ x; a resample's study count is W.sum(1) (it varies: a patient brings all of their studies)."""
+    return _boot_weights(tuple(str(k) for k in keys), b, seed)
+
+
+def n_patients(keys) -> int:
+    return len({patient_of(k) for k in keys})
+
+
+def bsum(W: np.ndarray, x) -> np.ndarray:
+    """per-resample sums: x (n, ...) -> (B, ...); equals x[idx].sum(1) of the old index form"""
+    return np.tensordot(W, np.asarray(x, float), axes=(1, 0))
+
+
+def bmean(W: np.ndarray, x) -> np.ndarray:
+    """per-resample means over the resampled studies: x (n, ...) -> (B, ...)"""
+    s = bsum(W, x)
+    return s / W.sum(1).reshape((-1,) + (1,) * (s.ndim - 1))
+
+
+def boot_idx(n: int, keys=None, b: int = B, seed: int = SEED) -> list:
+    """patient-level resamples as a list of B index arrays (ragged: a resample's length varies). Prefer boot_weights
+    for sums. Without keys this raises: the study-level draw is retired (2026-12-02)."""
+    if keys is None:
+        raise TypeError("boot_idx(n) without study keys: the study-level bootstrap is retired; pass keys= (patient level)")
+    keys = list(keys)
+    if len(keys) != n:
+        raise ValueError(f"boot_idx: n={n} but {len(keys)} keys")
+    W = boot_weights(keys, b, seed).astype(np.int64)
+    ar = np.arange(n)
+    return [np.repeat(ar, w) for w in W]
 
 
 def ci(arr) -> tuple[float, float]:

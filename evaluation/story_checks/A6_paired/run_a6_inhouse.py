@@ -2,7 +2,8 @@
 
 Mask pooling (Lesion v3, Anatomical) minus Global (Perceiver), no-FT and FT: side / lobe / segment F1 and lobe F1 given
 detection (unchanged loc scorer, split-form-fixed extractor, computed here from the *_imgfix reports) and CTFB-mic
-(the re-run's cached per-study judge scores). Paired study bootstrap (B=1000, seed 20261007) on common studies.
+(the re-run's cached per-study judge scores). Paired patient-level bootstrap (B=1000, seed 20261007; common.boot_weights,
+the same patient draws for both arms) on common studies. Reads the in-house report texts.
 
     python3 run_a6_inhouse.py
 """
@@ -36,14 +37,14 @@ def main():
     loc = {}
     for k in {x for p in PAIRS for x in p}:
         loc[k] = np.array([[study_counts(gold[s], extract(sy[k].get(s, "")))[m] for m in LOCM.values()] for s in keys], float)
-    idx = C.boot_idx(len(keys))
+    idx = C.boot_weights(keys)
     res = {}
     for a, b in PAIRS:
         out = []
         A, B_ = loc[a], loc[b]
         for i, name in enumerate(LOCM):
             pa, pb = f1(A[:, i].sum(0)), f1(B_[:, i].sum(0))
-            d = f1(A[idx, i].sum(1)) - f1(B_[idx, i].sum(1))
+            d = f1(C.bsum(idx, A[:, i])) - f1(C.bsum(idx, B_[:, i]))
             lo, hi = C.ci(d)
             out.append({"metric": name, "a": float(pa), "b": float(pb), "diff": float(pa - pb), "ci": [lo, hi]})
         fa = json.loads((C.IMGFIX_CI / C.IMGFIX[a] / f"per_scan/inhouse_{C.IMGFIX[a]}_inhouse_ctfb.json").read_text())["per_study"]
@@ -51,8 +52,8 @@ def main():
         st = sorted(s for s in set(fa) & set(fb) if fa[s] and fb[s])
         sa, na = np.array([sum(fa[s]) for s in st]), np.array([len(fa[s]) for s in st])
         sb, nb = np.array([sum(fb[s]) for s in st]), np.array([len(fb[s]) for s in st])
-        ix = C.boot_idx(len(st))
-        d = 100 * sa[ix].sum(1) / na[ix].sum(1) - 100 * sb[ix].sum(1) / nb[ix].sum(1)
+        ix = C.boot_weights(st)
+        d = 100 * C.bsum(ix, sa) / C.bsum(ix, na) - 100 * C.bsum(ix, sb) / C.bsum(ix, nb)
         out.append({"metric": "CTFB-mic", "a": float(100 * sa.sum() / na.sum()), "b": float(100 * sb.sum() / nb.sum()),
                     "diff": float(100 * sa.sum() / na.sum() - 100 * sb.sum() / nb.sum()), "ci": list(C.ci(d)),
                     "n_common_studies": len(st)})
@@ -61,8 +62,8 @@ def main():
         st = sorted(s for s in set(ga) & set(gb) if ga[s].get("Location") and gb[s].get("Location"))
         sa, na = np.array([sum(ga[s]["Location"]) for s in st]), np.array([len(ga[s]["Location"]) for s in st])
         sb, nb = np.array([sum(gb[s]["Location"]) for s in st]), np.array([len(gb[s]["Location"]) for s in st])
-        ix = C.boot_idx(len(st))
-        d = 100 * sa[ix].sum(1) / na[ix].sum(1) - 100 * sb[ix].sum(1) / nb[ix].sum(1)
+        ix = C.boot_weights(st)
+        d = 100 * C.bsum(ix, sa) / C.bsum(ix, na) - 100 * C.bsum(ix, sb) / C.bsum(ix, nb)
         out.append({"metric": "CTFB Location", "a": float(100 * sa.sum() / na.sum()), "b": float(100 * sb.sum() / nb.sum()),
                     "diff": float(100 * sa.sum() / na.sum() - 100 * sb.sum() / nb.sum()), "ci": list(C.ci(d)),
                     "n_common_studies": len(st)})
@@ -82,7 +83,7 @@ def main():
                         ("Global aligned - mirrored (pooling-free control)", ga_, gp),
                         ("lesion v3 aligned - mirrored", la, lp)):
         pa, pb = f1(A.sum(0)), f1(B_.sum(0))
-        lo_, hi_ = C.ci(f1(A[idx].sum(1)) - f1(B_[idx].sum(1)))
+        lo_, hi_ = C.ci(f1(C.bsum(idx, A)) - f1(C.bsum(idx, B_)))
         mc.append({"metric": f"lobe F1: {name}", "a": float(pa), "b": float(pb), "diff": float(pa - pb), "ci": [lo_, hi_]})
         print(f"   {name:52s} {pa:5.1f} - {pb:5.1f} = {pa - pb:+5.1f} [{lo_:+.1f}, {hi_:+.1f}]")
     res["misalignment_control"] = mc
@@ -101,7 +102,7 @@ def main():
             + ("" if C.FT12_FINAL else r"no-FT only (the FT arms are being retrained). ") +
             r"Localization from the "
             r"loc scorer with the split-form-fixed extractor (E1) on the re-run reports; CTFB-mic from the re-run's cached "
-            r"judge scores (studies with questions in both). Paired study-level bootstrap ($B{=}1000$, seed 20261007); [95\% CI].")
+            r"judge scores (studies with questions in both). Paired patient-level bootstrap ($B{=}1000$, seed 20261007); [95\% CI].")
     C.write_frame("A6_paired", C.frame(r"A6 --- mask pooling vs.\ Perceiver on the in-house cohort (re-run image arms)",
                                        ["comparison / metric", "A", "B", r"A$-$B [95\% CI]"], rows, note, height="7.2cm"),
                   "frame2.tex")

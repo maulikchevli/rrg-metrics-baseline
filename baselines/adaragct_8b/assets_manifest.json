@@ -1,0 +1,245 @@
+{
+ "hf_repo": "LiangRenjie/AdaRAG-CT",
+ "hf_rev": "b6a67a1f58107412a83fc0fc5103b97719806607",
+ "files": [
+  {
+   "path": "LICENSE",
+   "size": 1069,
+   "git_oid": "0b3c94076bf44d2633740f28c94259307e24f7c8"
+  },
+  {
+   "path": "README.md",
+   "size": 8595,
+   "git_oid": "88099b2a73bd2153f98c3a3c745e36ee8b1c85bb"
+  },
+  {
+   "path": "data/annotations/valid_organ_reports.json",
+   "size": 10201026,
+   "git_oid": "c2dc214529c30f6259f3899740678ffcdff540c0"
+  },
+  {
+   "path": "data/embeddings/ct_clip/train_embeds.npz",
+   "size": 257298316,
+   "sha256": "a04f0f09b54bf2d3619c6442b83297fc997bc6fd5352ece873bbff64f261e1da"
+  },
+  {
+   "path": "data/embeddings/ct_clip/valid_embeds.npz",
+   "size": 16620911,
+   "sha256": "70f7d5a915ef6bc25d3ddbd00862082e1bfd7788c63cc09bb169ca2db85e7322"
+  },
+  {
+   "path": "data/embeddings/visd_boost/train_embeds.npz",
+   "size": 264115851,
+   "sha256": "f6fce2f1d7f08eddd000efa6d6defc48b82b433bcb1ca0f90ee2a1b487e0e865"
+  },
+  {
+   "path": "data/embeddings/visd_boost/valid_embeds.npz",
+   "size": 16990591,
+   "sha256": "11591057fbec7b4b3812297726e2f274a118e6836d112f123945a18f438a8c81"
+  },
+  {
+   "path": "data/retrieval/best_e2e.pth",
+   "size": 684806446,
+   "sha256": "475fc36931c96c99391cfd4f2a7f332848bb0fdb2e0b45c9fd78d29922903dda"
+  },
+  {
+   "path": "data/retrieval/database/train_sentence_embeds.npz",
+   "size": 488735148,
+   "sha256": "d9220a81e53749427ef174703bc85c31c6525f73d9dc033e87596739e73854ba"
+  },
+  {
+   "path": "data/retrieval/database/train_sentences_multi_label.json",
+   "size": 223233861,
+   "sha256": "030cdba94908bad56445f887f7e35fc0f0cfbe2ddaa2a23bced26c3756da4613"
+  },
+  {
+   "path": "data/retrieval/img2img_top20.json",
+   "size": 390102940,
+   "sha256": "d72fbb1bb6b0c1843b7fde49a98b070282119b6d78a5208e3833639dfc05366d"
+  },
+  {
+   "path": "data/retrieval/visd_boost/LICENSE",
+   "size": 1528,
+   "git_oid": "577c0213ac6ec19a825623d4157feb0fac2b4832"
+  },
+  {
+   "path": "data/retrieval/visd_boost/NOTICE.md",
+   "size": 1622,
+   "git_oid": "52594a73455ad745a3b99e4fe0874bd4a5b2c8bb"
+  },
+  {
+   "path": "data/retrieval/visd_boost/lavis/utils/med.py",
+   "size": 57978,
+   "git_oid": "1f62d666549e12165eefd56040d9ba27eb2087a0"
+  },
+  {
+   "path": "data/retrieval/visd_boost/lavis/utils/model.py",
+   "size": 17750,
+   "git_oid": "790ea35edc9c2473f2060c6ef5859d6c034e939f"
+  },
+  {
+   "path": "data/retrieval/visd_boost/lavis/utils/resnet.py",
+   "size": 6608,
+   "git_oid": "b9b505c5a7d2032bd86995a9e8f1a9b70a1b700a"
+  },
+  {
+   "path": "data/retrieval/visd_boost/lavis/utils/vit.py",
+   "size": 7762,
+   "git_oid": "74b57d4091b2a35ce167cd36ff1e1787122a36ce"
+  },
+  {
+   "path": "data/retrieval/visd_boost/lavis/utils/vit_vae.py",
+   "size": 3614,
+   "git_oid": "b2f9d8df2b6dc34d2557641eeb5e0d142c7134fc"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/adapter_config.json",
+   "size": 742,
+   "git_oid": "706c26910dc91d6f8d022ca3f2161d866a0a47d2"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/adapter_model.safetensors",
+   "size": 4538793792,
+   "sha256": "718e5389010c708f0a861f0dadecba40b1548ba19d519234c91439952ab8fcbd"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/chat_template.jinja",
+   "size": 4614,
+   "git_oid": "33089ace1be88f22a10fe861ad49718d5d886090"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/projector.pt",
+   "size": 180443931,
+   "sha256": "f43f82186b252a0cfe3373dbaf62f96a1891dd75050190761189e534feea594c"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/special_tokens_map.json",
+   "size": 902,
+   "git_oid": "7bcbb7f6a74e116e68cbf441e6992a498d5252cb"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/tokenizer.json",
+   "size": 17212733,
+   "sha256": "2a8e0bfd32e0bdd6f525a48a6b0a1785818ac83b4f851d3d0b93b5e9df582edc"
+  },
+  {
+   "path": "results/adaragct_8b/checkpoint_step_2000/tokenizer_config.json",
+   "size": 53302,
+   "git_oid": "19e602510a41e227e76e75a92fffe4b8e29f3e88"
+  },
+  {
+   "path": "results/adaragct_8b/infer_step_2000.jsonl",
+   "size": 12494978,
+   "sha256": "db9237674ba97d941186668395c79fdf1cf66e03987381eee488816f326e7fb1"
+  },
+  {
+   "path": "results/adaragct_8b/metrics_step_2000.json",
+   "size": 4260,
+   "git_oid": "274e62cb9cabb97d42db114601b1d713d5adcf9f"
+  },
+  {
+   "path": "results/adaragct_8b/train.log",
+   "size": 223732,
+   "git_oid": "bfa3b62290b56648dc7aac842201ddb6525fff40"
+  },
+  {
+   "path": "results/base_8b/checkpoint/chat_template.jinja",
+   "size": 4614,
+   "git_oid": "33089ace1be88f22a10fe861ad49718d5d886090"
+  },
+  {
+   "path": "results/base_8b/checkpoint/config.json",
+   "size": 880,
+   "git_oid": "018ad0d8294639409b4d3967ca591e95b562cba8"
+  },
+  {
+   "path": "results/base_8b/checkpoint/generation_config.json",
+   "size": 184,
+   "git_oid": "125cc74759bc705ab8a0c48d07d7eac083f56011"
+  },
+  {
+   "path": "results/base_8b/checkpoint/model-00001-of-00004.safetensors",
+   "size": 4976796976,
+   "sha256": "d694c70ad604d2d48d5e36c1de8db21ace8def18b668194fc689987ae3874181"
+  },
+  {
+   "path": "results/base_8b/checkpoint/model-00002-of-00004.safetensors",
+   "size": 4999802720,
+   "sha256": "69c45f0a96fbc291deb039c5d02264536d703c7ef5608c39f6afdd4ee8ad16c6"
+  },
+  {
+   "path": "results/base_8b/checkpoint/model-00003-of-00004.safetensors",
+   "size": 4915916176,
+   "sha256": "520900fd2256d5159b7f6019cf887e059a61b5a615c3e8eaf96b7795fed86194"
+  },
+  {
+   "path": "results/base_8b/checkpoint/model-00004-of-00004.safetensors",
+   "size": 1348676376,
+   "sha256": "0a332417d55fce567d0ee3634724944c4974cf6577e70b3a8407cad9a331f82f"
+  },
+  {
+   "path": "results/base_8b/checkpoint/model.safetensors.index.json",
+   "size": 25610,
+   "git_oid": "b6fa03f20bd06e235e45632e6c07d6240cc6e505"
+  },
+  {
+   "path": "results/base_8b/checkpoint/projector.pt",
+   "size": 180443675,
+   "sha256": "f00224049d7a2bc79161929c9ea8c70ec34cd7774e257e3b7eb19c400fff736c"
+  },
+  {
+   "path": "results/base_8b/checkpoint/projector_config.json",
+   "size": 349,
+   "git_oid": "09c8a64bceae4766f6f089485c20fbc9b2ad3484"
+  },
+  {
+   "path": "results/base_8b/checkpoint/special_tokens_map.json",
+   "size": 434,
+   "git_oid": "87316f08fcab2a1fa2049604f6e73c71f1e1bb55"
+  },
+  {
+   "path": "results/base_8b/checkpoint/tokenizer.json",
+   "size": 17212173,
+   "sha256": "2e2bffb3d5edb5c49f17d91bd28e863de2d354ff52d071de70f52991a6738465"
+  },
+  {
+   "path": "results/base_8b/checkpoint/tokenizer_config.json",
+   "size": 52682,
+   "git_oid": "82f1246505424f5cfb71d412db19e12f22039814"
+  },
+  {
+   "path": "results/base_8b/metrics_step_5000.json",
+   "size": 4271,
+   "git_oid": "1fd3c02490d2e6f50f6de5aeb2de8a799cb20afc"
+  },
+  {
+   "path": "results/base_8b/train.log",
+   "size": 154023,
+   "git_oid": "fe7627cdcbd37ae43bf9fc147ae75cefaf0510e0"
+  }
+ ],
+ "github_lfs": [
+  {
+   "repo": "alibaba-damo-academy/ViSD-Boost",
+   "commit": "42d18a9c3d389284ae003326ec32c245f49c3608",
+   "path": "checkpoint.pth",
+   "dest": "visdboost_official/checkpoint.pth",
+   "sha256": "3edccbd1b9a6349cc4a56f2ea74ac4f2728850e389eaaff802971c698c2dba02",
+   "size": 1726637998
+  },
+  {
+   "repo": "alibaba-damo-academy/ViSD-Boost",
+   "commit": "42d18a9c3d389284ae003326ec32c245f49c3608",
+   "path": "checkpoint_vqvae.pth",
+   "dest": "visdboost_official/checkpoint_vqvae.pth",
+   "sha256": "8372bc41cce2a38e56ef7d0dde6e7ee95294133ed7b56d8d5a6d63af933d65a1",
+   "size": 411456526
+  }
+ ],
+ "hub_snapshots": [
+  {
+   "repo": "microsoft/BiomedVLP-CXR-BERT-specialized",
+   "copy_from": "/workspace/.cache/huggingface/hub"
+  }
+ ]
+}

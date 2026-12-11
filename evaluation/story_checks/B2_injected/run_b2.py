@@ -13,8 +13,8 @@ candidate is tried, else the report is skipped for that edit type (counted).
   reorder         swap two random sentences (control)
 Scoring: each edited copy against the unedited reference: RadBERT-18 micro-F1 / macro-F1, CRG (labels of both texts by
 the same RadBERT run), BLEU-4, ROUGE-L (vlm_rrg.eval.report_metrics), location side / lobe / segment F1 (unchanged
-scorer), linked-size R/P/F1 @2 mm (B1). Change = metric(edited) - metric(reference vs itself), 95% CI from a study
-bootstrap (B=1000) over the reports carrying that edit.
+scorer), linked-size R/P/F1 @2 mm (B1). Change = metric(edited) - metric(reference vs itself), 95% CI from a
+patient-level bootstrap (B=1000; common.boot_weights) over the reports carrying that edit.
 
     HF_HOME=/workspace/data/hf_cache HF_HUB_OFFLINE=1 PYTHONPATH=<repo> .venv/bin/python run_b2.py    (CPU, ~10 min)
 """
@@ -251,9 +251,7 @@ def main():
         loc_self = np.array([[study_counts(extract(ref[s]), extract(ref[s]))[k] for k in ("aware_side", "aware_lobe", "aware_seg")] for s in st], float)
         sz = np.stack([study_vec(by_class(extract_sizes(edited[(s, e)][0])), by_class(extract_sizes(ref[s]))) for s in st])
         sz_self = np.stack([study_vec(by_class(extract_sizes(ref[s])), by_class(extract_sizes(ref[s]))) for s in st])
-        if n not in W_cache:
-            W_cache[n] = np.stack([np.bincount(r, minlength=n) for r in C.boot_idx(n)]).astype(float)
-        W = W_cache[n]
+        W = C.boot_weights(st)          # patient level: the studies carrying this edit
 
         def lab(wt):          # wt: (Bn, n) weights -> dict of arrays
             return metrics_from_counts(wt @ tp, wt @ fp, wt @ fn, wt.sum(1) * yt.shape[1], wt @ yt.sum(1))

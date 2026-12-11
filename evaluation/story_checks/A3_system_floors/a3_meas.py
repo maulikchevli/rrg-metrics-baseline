@@ -6,10 +6,11 @@ system and both training-size series. In-house: the same permutation scheme arou
 (ci_inhouse_measurement.py mask recall against the fixed worksheets runs/symbolic_ofix/inhouse/records_test_v2, the same
 matching loop: GT size matched by the nearest predicted number within max(4 mm, 25%)).
 
-NET = observed - mean null. NET interval: study bootstrap (B=1000) of the per-GT-study decomposition
+NET = observed - mean null. NET interval: patient-level bootstrap (B=1000) of the per-GT-study decomposition
 sum(hit_i - mean_k hit_i^(k)) / sum(gt_i) (exact for the point: the GT total is permutation invariant).
 
-    .venv/bin/python a3_meas.py      (CPU)
+    .venv/bin/python a3_meas.py [--datasets ctrate inhouse]     (CPU; in-house reads the report texts)
+A run on a subset of cohorts keeps the other cohort's entries of a3_meas.json as they are.
 """
 import json
 import os
@@ -41,7 +42,7 @@ CT_SOURCES = {
 
 def ct_jsonl(key):
     k = C.ALIAS.get(key, key)
-    if k in C.FIXED_CT:                  # 2026-10-12 re-runs (common.FIXED_CT): the corrected reports, not the original copies
+    if k in C.FIXED_CT:                  # 2026-10-12 re-runs (common.FIXED_CT): the corrected reports, not the copies
         k = C.FIXED_CT[k]
         CT_SOURCES.setdefault(k, EXT / k / "reports.csv")
     if (NORMALIZED_DIR / f"{k}.jsonl").exists():
@@ -61,9 +62,9 @@ def ct_jsonl(key):
     return out
 
 
-def _net(hit, gt, hit_null, idx):
-    obs = 100 * hit[idx].sum(1) / gt[idx].sum(1)
-    nul = 100 * hit_null[idx].sum(1) / gt[idx].sum(1)
+def _net(hit, gt, hit_null, W):
+    obs = 100 * C.bsum(W, hit) / C.bsum(W, gt)
+    nul = 100 * C.bsum(W, hit_null) / C.bsum(W, gt)
     return C.ci(obs - nul), C.ci(obs)
 
 
@@ -98,9 +99,9 @@ def ct_arrays(key):
 
 def ct_system(key):
     keys, hit, gt, hit_null, gtn, null_rec, r = ct_arrays(key)
-    idx = C.boot_idx(len(keys))
-    obs_b = 100 * hit[idx].sum(1) / gt[idx].sum(1)
-    nul_b = 100 * hit_null[idx].sum(1) / gtn[idx].sum(1)
+    W = C.boot_weights(keys)
+    obs_b = 100 * C.bsum(W, hit) / C.bsum(W, gt)
+    nul_b = 100 * C.bsum(W, hit_null) / C.bsum(W, gtn)
     return key, {"emit": int(r["emit"]), "obs_recall": r["recall"], "obs_ci": C.ci(obs_b),
                  "null_recall_mean": float(null_rec.mean()), "null_range": C.ci(null_rec),
                  "net": r["recall"] - float(null_rec.mean()), "net_ci": C.ci(obs_b - nul_b),
@@ -143,9 +144,9 @@ def inhouse_system(key):
         hit_null += h
         gtn += gt[p]
     hit_null /= K; gtn /= K
-    idx = C.boot_idx(n)
-    obs_b = 100 * hit[idx].sum(1) / gt[idx].sum(1)
-    nul_b = 100 * hit_null[idx].sum(1) / gtn[idx].sum(1)
+    W = C.boot_weights(keys)
+    obs_b = 100 * C.bsum(W, hit) / C.bsum(W, gt)
+    nul_b = 100 * C.bsum(W, hit_null) / C.bsum(W, gtn)
     obs = 100 * hit.sum() / gt.sum()
     return key, {"emit": int(sum(len(x) for x in ps)), "obs_recall": obs, "obs_ci": C.ci(obs_b),
                  "null_recall_mean": float(null_rec.mean()), "null_range": C.ci(null_rec),
@@ -156,8 +157,13 @@ def inhouse_system(key):
 
 
 def main():
-    jobs = [("ctrate", k) for k, _, _ in C.systems("ctrate")] + [("inhouse", k) for k, _, _ in C.systems("inhouse")]
-    res = {"ctrate": {}, "inhouse": {}}
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--datasets", nargs="+", default=["ctrate", "inhouse"], choices=["ctrate", "inhouse"])
+    dss = ap.parse_args().datasets
+    jobs = [(ds, k) for ds in dss for k, _, _ in C.systems(ds)]
+    old = json.loads((HERE / "a3_meas.json").read_text()) if (HERE / "a3_meas.json").exists() else {}
+    res = {ds: ({} if ds in dss else old.get(ds, {})) for ds in ("ctrate", "inhouse")}
     with Pool(min(len(jobs), 48)) as pool:
         for (ds, _), (key, r) in zip(jobs, pool.imap(_run, jobs)):
             res[ds][key] = {"display": C.display(ds, key), **r}

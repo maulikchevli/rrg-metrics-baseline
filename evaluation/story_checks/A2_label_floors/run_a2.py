@@ -5,7 +5,8 @@ per-system null : the system's own per-study labels scored against other studies
 
     python3 run_a2.py       (CPU, ~1 min)
 
-NET = score - null. The null point is the mean over the K derangements; the NET interval is a study bootstrap of
+NET = score - null. The null point is the mean over the K derangements; the NET interval is a patient-level bootstrap
+(common.boot_weights) of
 score(b) - null(b), with null(b) from the K-averaged per-study counts (linear in the reference labels, so exact for
 micro counts; for macro-F1/CRG the averaged-count null differs from the per-derangement mean by `null_avgcount_gap`).
 """
@@ -47,15 +48,17 @@ def score(yp, yt):
     return {k: float(v) for k, v in metrics_from_counts(tp, fp, fn, yt.size, yt.sum()).items()}
 
 
-def boot(yp, yt, idx):
+def boot(yp, yt, W):
+    """W: (B, n) patient-level resample weights (common.boot_weights of the studies' keys)"""
     tp, fp, fn = counts(yp, yt)
-    tpb, fpb, fnb = tp[idx].sum(1), fp[idx].sum(1), fn[idx].sum(1)
-    T = np.full(len(idx), yt.shape[0] * yt.shape[1], float)
-    A = yt.astype(float)[idx].sum((1, 2))
+    tpb, fpb, fnb = C.bsum(W, tp), C.bsum(W, fp), C.bsum(W, fn)
+    T = W.sum(1) * yt.shape[1]                                # label slots in the resample (n x C for the full set)
+    A = C.bsum(W, yt.astype(float)).sum(-1)
     return metrics_from_counts(tpb, fpb, fnb, T, A)
 
 
-def run_system(yp, yt):
+def run_system(yp, yt, keys):
+    """keys: the studies of the rows of yp / yt (patient-level bootstrap)"""
     n = len(yp)
     D = C.derangements(n, K)
     null = {k: [] for k in ("macro_f1", "micro_p", "micro_r", "micro_f1", "crg")}
@@ -63,14 +66,14 @@ def run_system(yp, yt):
         for k, v in score(yp, yt[d]).items():
             null[k].append(v)
     ybar = yt[D].astype(float).mean(0)                      # (n, C): K-averaged reference labels paired with study i
-    idx = C.boot_idx(n)
-    ob = boot(yp, yt, idx)
+    W = C.boot_weights(keys)
+    ob = boot(yp, yt, W)
     # averaged-count null per bootstrap draw (A = number of positive reference slots, same under the derangement)
     yp_f = yp.astype(float)
     tp, fp, fn = yp_f * ybar, yp_f * (1 - ybar), (1 - yp_f) * ybar
-    T = np.full(len(idx), yt.size, float)
-    A = ybar[idx].sum((1, 2))
-    nb = metrics_from_counts(tp[idx].sum(1), fp[idx].sum(1), fn[idx].sum(1), T, A)
+    T = W.sum(1) * yt.shape[1]
+    A = C.bsum(W, ybar).sum(-1)
+    nb = metrics_from_counts(C.bsum(W, tp), C.bsum(W, fp), C.bsum(W, fn), T, A)
     n_avg = metrics_from_counts(tp.sum(0), fp.sum(0), fn.sum(0), float(yt.size), ybar.sum())
     obs = score(yp, yt)
     out = {}
@@ -87,7 +90,7 @@ def control(yt, studies):
     pos = {s: i for i, s in enumerate(studies)}
     yp = yt[[pos[pair[s]] for s in studies]]
     obs = score(yp, yt)
-    b = boot(yp, yt, C.boot_idx(len(yt)))
+    b = boot(yp, yt, C.boot_weights(studies))
     return {k: {"score": v, "score_ci": C.ci(b[k])} for k, v in obs.items()}
 
 
@@ -107,7 +110,7 @@ def main():
                 res[ds]["systems"][key] = {"display": disp, "missing": "no per-study labels"}
                 print(f"  {key:32s} no per-study labels"); continue
             _, st, yp, yt_s = lab
-            r = run_system(yp, yt_s)
+            r = run_system(yp, yt_s, st)
             res[ds]["systems"][key] = {"display": disp, "group": g, "n": len(st), **r}
             m, cr = r["macro_f1"], r["crg"]
             print(f"  {key:32s} n={len(st)} macF1 {100 * m['score']:.1f} null {100 * m['null']:.1f} NET {100 * m['net']:.1f} "
@@ -141,7 +144,7 @@ def make_frames(res):
         rows.append(("control", "Control"))
         rows.append(" & ".join([r"\quad{\itshape control row: another study's reference}", f(c["macro_f1"]), "", "",
                                 f(c["micro_f1"]), "", "", f(c["crg"], 1, 3), "", ""]) + r" \\")
-        note = (rf"{lab} labels. Score [95\% CI, study bootstrap $B{{=}}1000$]; null $=$ per-system null: the system's own "
+        note = (rf"{lab} labels. Score [95\% CI, patient bootstrap $B{{=}}1000$]; null $=$ per-system null: the system's own "
                 r"labels scored against other studies' reference labels (mean of $K{=}100$ random derangements); " + C.NET_DEF + r" [95\% CI]. Control row: another study's reference labels as the prediction (the pairing of "
                 r"the localization table's chance row). Micro-P/R in a2\_label\_floors.json. "
                 + (r"Symbolic training-size rows: truncated labels; image training-size rows have no per-study labels." if ds == "ctrate"
